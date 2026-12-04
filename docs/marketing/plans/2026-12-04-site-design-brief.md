@@ -10,7 +10,7 @@ Handoff for whoever designs and builds the reasoncommons.com relaunch: this sess
 
 ## Goal and done-check
 
-reasoncommons.com becomes a beautiful site that is a pleasure to read and easy to comment on, focused on the skill: what it changes, how to start, real trees as proof, and one interactive piece showing how it works.
+reasoncommons.com becomes a beautiful site that is a pleasure to read and easy to comment on. The home page tells the Reason Commons story (a proven method that never spread, made usable by AI); the skills have their own product page. Changed 2026-12-04: the home page was skill-first until then (Rufus: the story, not the skill; the skill-first mockup was "busy and confusing"). This reverses October's "concrete first, vision one level down".
 
 Done when the preview (`fl website --yes`, https://reasoncommons-preview-rufuspollock.flowershow.me) passes `python3 scripts/check-website.py` and `node scripts/phone-check.mjs`, and Rufus has approved it there: one built example of each kind of page, AA contrast in light and dark, and a reduced-motion check. Production is a separate yes.
 
@@ -19,9 +19,9 @@ Done when the preview (`fl website --yes`, https://reasoncommons-preview-rufuspo
 Read [brand.md](../brand/brand.md) "## Core". In short:
 
 - **Line:** Have better discussions. Make better plans.
-- **Story:** people discuss things for years, AI above all, and rarely say where they actually differ. Lay each view out as a tree (the claim or question at the top, what it rests on underneath) and the difference becomes something you can point at. Trees work but never spread: hard to hold in your head, costly to buy. AI removes both: it drafts the tree, holds it and pushes back; you decide what stands. Today it is a skill for your AI agent. Long form: [the vision post](../brand/2026-12-04-post-draft-thinking-tool.md).
-- **Primary reader:** someone who takes part in public discussion about things that matter, AI above all, and wants to know where they really differ from others. Second: teams planning together. [Personas](../brand/2026-12-04-personas.md).
-- **Home page:** [outline](../brand/2026-12-04-home-outline.md): hero; see where views differ; why AI changes this; try it, with the side-by-side illustration; read your sources against the tree; the same shape makes a plan; today and next; footer.
+- **Story:** there is a proven way to think through hard questions, laying out the reasoning as a tree; industry has used it for decades, but rarely anyone else, because it took an expert to build and keep up. AI changes that: it drafts the tree, holds it and pushes back; you decide what stands. Once you have a tree it keeps growing. Use it for your own thinking and your team's. Long form: [the vision post](../brand/2026-12-04-post-draft-thinking-tool.md).
+- **Primary reader:** anyone who keeps discussing something that matters (AI, climate, a decision at work) and wants to see where views agree and differ and what lies underneath, for their own thinking or with a small team. AI is the lead example, not the boundary. [Personas](../brand/2026-12-04-personas.md).
+- **Pages:** [site map](../brand/2026-12-04-site-map.md). Home: [outline](../brand/2026-12-04-home-outline.md), skeleton B (method first): hero with a Diderot-style tree of knowledge; a tree shows the reasoning underneath; an old tool that never spread; what AI changes (one sticky tree through this and the next section); once you have a tree it keeps growing; for your own thinking and your team's; try it. Skills: [outline](../brand/2026-12-04-skills-page-outline.md), a DataDeck-style product page at `/skills` with a sticky ASCII build, install manual at `/skills/install`.
 
 Rufus's own words to hold on to (2026-12-04):
 
@@ -34,8 +34,8 @@ Rufus's own words to hold on to (2026-12-04):
 
 ## Settled and open
 
-- **Settled (Rufus, 2026-12-04):** the line, the story, the primary reader, the home outline's sections and names, the gentle words, AI as the example topic, the input → tree illustration on the home page. The files are still marked "draft" only because the prose will be polished on the page.
-- **Open:** the feel (Rufus picks from mockups), the visual direction, the mark, his AI tree (`91c.14`).
+- **Settled (Rufus, 2026-12-04):** the line, the story, the reader, the site map, home skeleton B and its sections, the skills page as a product page, the gentle words, simple first. The copy is first draft and gets polished on the page.
+- **Open:** the feel (Rufus picks from mockups), the visual direction, the mark, the example prompt, a contact address.
 
 ## Earlier design work (don't reopen)
 
@@ -51,8 +51,9 @@ Read [design-system/README.md](../design-system/README.md). From October:
 
 | Page | Needs |
 |---|---|
-| Home | The hero line; a real AI tree; the input → tree illustration as you scroll; install in one step; honest today/next. |
-| Use the skill (`/skills`) | Install for any agent, paste-the-file route, first prompts, what you leave with. |
+| Home | The story in six short sections; the Diderot-style hero picture; one sticky tree (claim → question → pushback → a source read against it); one call to action to `/skills`. No install block, no buttons, no today/next block. |
+| Skills (`/skills`) | A product page: what the skills do, shown with a small ASCII tree building as you scroll, one view at a time; an example prompt early; three skill cards; install as the call to action. |
+| Install (`/skills/install`) | The manual: install for any agent, paste-the-file route, first prompts, what you leave with. |
 | A tree page | A real tree people can read on a phone, with points of difference marked; comments. |
 | Blog post (the vision post first) | Long reading comfort; inline ASCII trees and figures; comments. |
 | Guide (LTP) | Reference reading; the method named properly. |
@@ -64,12 +65,12 @@ Added 2026-12-04 by the design session, from the ux-patterns archive and Rufus's
 
 - **Simple first** (brand.md, "Simple first"). The full method feels overwhelming; Rufus wants to "run away" from the dense demos. Every page opens with one small tree you take in at a glance (a question, three or four branches, the difference marked), plain ASCII or a simple two-axis sketch; depth comes on request. Dense references (whole-field trees, crowded commentary pages, full argument maps) are for texture, not for how a tree is shown.
 - **Phone first.** Most readers arrive from a shared link, on a phone. Every page is designed at 375px first.
-- **Home.** Proof before pitch: a real tree within the first screen or two, not a diagram of a tree. The hero buttons go to an example tree and to /skills, as the outline says; the install command itself sits in "Try it". Only "Try it" uses the sticky right-hand stage (input → tree as you scroll); the rest of the page is ordinary sections. Avoid the generic landing rhythm (hero, three feature cards, testimonial, CTA).
-- **Use the skill.** A manual, not a sales page: numbered steps, copy buttons, one route per agent, and what you see after each step (a real transcript excerpt). Short enough to follow on a phone.
+- **Home.** The story first, in the first screen: the proven method and what AI changes. One idea per section; at most one small tree per section; the sticky tree runs only through "What AI changes" and "keeps growing". Avoid the generic landing rhythm (hero, three feature cards, testimonial, CTA).
+- **Skills.** Show, don't tell: many readers will never install, so the scrolling build is the product demo. Each scene replaces the last; no method words on the stage. **Install** is a manual, not a sales page: numbered steps, copy buttons, one route per agent, short enough to follow on a phone.
 - **Tree page.** The tree is the page. Reads top-down at 375px without sideways scrolling. Where views differ is marked in the tree itself with a glyph or label as well as a colour (colour alone fails WCAG 1.4.1), with a plain-words legend.
 - **Blog post.** Reading comfort first: a 60–70 character measure and generous body size. Trees and figures sit in the column and never scroll sideways on a phone.
 - **Guide.** Reference reading: contents up front, stable headings to link to, the method named and defined, glossary terms linked.
-- **Interactive explainer (`91c.12`).** A separate page, linked from the home page's "Why AI changes this" slot. DataDeck pattern: text scenes on one side, a sticky stage on the other; on phones the stage sits above each scene. Works without motion (reduced motion shows each scene's end state).
+- **Interactive explainer (`91c.12`).** Later, a separate page; the home page's "What AI changes" section may link to it. DataDeck pattern: text scenes on one side, a sticky stage on the other; on phones the stage sits above each scene. Works without motion (reduced motion shows each scene's end state).
 - **Pages that inherit the theme and must not break:** about and people, changelog, the explainer series, shared commons pages, the glossary, nav and footer, 404.
 - **Everywhere.** One accent colour with a meaning (where views differ), not decoration; status words (today, next) styled the same way site-wide; AA contrast; no tracked-caps eyebrows, gradients or card triads.
 
@@ -79,6 +80,14 @@ Added 2026-12-04 by the design session, from the ux-patterns archive and Rufus's
 - **Comments.** What Flowershow supports is unchecked (`91c.13`). Assume page-level comments today; comments on a branch are next.
 - **Dark mode.** Wanted, but it roughly doubles theme work; confirm with Rufus at specimens.
 - **Research with measurements** (skill step 2) runs on the references Rufus keeps after the mood board, not before.
+
+## Artifacts (log)
+
+Private until shared from each page's Share menu. Republish to the same URL rather than making new ones.
+
+- **Living design brief** (mood board, feel, directions): https://claude.ai/artifact/WT5jZpKEEC2BkVJnMSRH2m
+- **Home skeletons A and B** (crude wireframes; B chosen 2026-12-04): https://claude.ai/artifact/Rvby9kWG37J69prwdFXjnc
+- **Reason Commons home, Cold Type** (design session's skill-first home mockup, superseded 2026-12-04): https://claude.ai/artifact/8ksETqT7GaceSX3rtx32zr
 
 ## Assets to use
 
