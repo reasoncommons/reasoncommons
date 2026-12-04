@@ -1,7 +1,7 @@
 ---
 title: Mood board candidates, December round
 created: 2026-12-04
-status: stage 2a (small board), revised after art-director review; awaiting Rufus's reaction
+status: stage 2a; Rufus found it generic (4 Dec); revised for "simple first" (Darwin in, Talmud out, demos as anti-reference), unpublished; images in 2026-12-04-mood-board/
 ---
 
 # Mood board candidates, December round

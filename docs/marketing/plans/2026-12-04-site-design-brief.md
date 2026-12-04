@@ -88,6 +88,7 @@ Private until shared from each page's Share menu. Republish to the same URL rath
 - **Living design brief** (mood board, feel, directions): https://claude.ai/artifact/WT5jZpKEEC2BkVJnMSRH2m
 - **Home skeletons A and B** (crude wireframes; B chosen 2026-12-04): https://claude.ai/artifact/Rvby9kWG37J69prwdFXjnc
 - **Reason Commons home, Cold Type** (design session's skill-first home mockup, superseded 2026-12-04): https://claude.ai/artifact/8ksETqT7GaceSX3rtx32zr
+- **Living design brief, published state (design session, 2026-12-04):** version 3 has the December brief, "before" shot and mood board (Making Software, Encyclopédie, Talmud, git log, Co-Star, DataDeck; anti: argument map, Kialo) and a link to Cold Type; October removed. Not yet published: the board revised for "simple first" (Talmud swapped for Darwin's "I think" sketch, Encyclopédie marked as texture, the current demos added as an anti-reference) and three hero directions for the feel "a learned diagram, plainly set" (Figured System, Cold Figure, Plain Stage). Their sources are `docs/marketing/design-system/2026-12-04-hero-directions-draft.html` and `…-specs.py`; the board images are in `docs/marketing/design-system/2026-12-04-mood-board/`. They are unchecked and uncritiqued.
 
 ## Assets to use
 
