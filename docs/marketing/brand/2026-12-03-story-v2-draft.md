@@ -19,11 +19,11 @@ Working draft for bead `reasoncommons-91c.9`. Order agreed with Rufus on 2026-12
 
 Every group that tries to do something hard knows this. You talk it through, someone says something sharp, you half-agree, and then it's gone. Next month you have the same conversation again. The people who disagreed still disagree, but nobody can say exactly about what, and when the results come in nobody can find why you chose what you chose.
 
-Reason Commons is a way to think things through so the thinking keeps. You talk as you normally would, on your own or with others. An AI drafts the shape of what you are saying: what you are trying to achieve, what is in the way, where two needs pull against each other, and what to do about it. It argues back when a step doesn't hold. Every point has a name on it, people can correct how their view is put, and nothing counts as agreed until they say so. Disagreements stay visible, pinned to the assumption they turn on.
+Reason Commons is a way to think things through so the thinking lasts. You talk as you normally would, on your own or with others. An AI drafts the shape of what you are saying: what you are trying to achieve, what is in the way, where two needs pull against each other, and what to do about it. It argues back when a step doesn't hold. Every point has a name on it, people can correct how their view is put, and nothing counts as agreed until they say so. Disagreements stay visible, pinned to the assumption they turn on.
 
-What you leave with is not a summary but a working record: what we think, what we will do, why, and where we still differ. Come back and build on it instead of starting over, and check what you expected against what happened.
+You leave with a record you can work from: what you think, what you'll do, why, and where you still differ. Come back and build on it instead of starting over. Later, hold what you expected up against what happened.
 
-Underneath is a method with decades of use in industry that used to need an expert in the room. AI does the drafting and the bookkeeping now; people do the deciding. Today it is a skill for AI agents like Claude Code and Codex. We use it on our own work and have tried it with someone outside the team. Next: drawing a group's existing conversations into the record.
+Underneath is a planning method used for decades that used to need a trained facilitator. AI does the drafting and the bookkeeping now; people do the deciding. Today it is a skill for AI agents like Claude Code and Codex. We use it on our own work and have begun trying it with people outside the team. Next: pulling in the conversations a group already has, in a forum or on Discord.
 
 ## One-liner options (from the story)
 
@@ -31,7 +31,7 @@ Families and honesty checks are in the Fable analysis (session notes, 2026-12-04
 
 - Arguments: **Have better arguments.** · **Have the argument once.** · Find the assumption you're actually arguing about. · Agree on the record. Disagree precisely.
 - Goal and action: **Work out what you're trying to do, and what to do about it.** · Untangle the problem.
-- The record: Think it through so the thinking keeps. · Who said what. What's agreed. What's still open.
+- The record: Think it through so the thinking lasts. · Who said what. What's agreed. What's still open.
 - Thinking with AI: Think it through with an AI that argues back. · AI drafts. You decide.
 - Checking (vision, not yet): Say what you expect. Come back and check.
 - Earlier: Stop having the same argument twice. · Make discussion add up. · Keep it human. Make it add up.
