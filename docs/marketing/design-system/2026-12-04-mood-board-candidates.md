@@ -1,7 +1,7 @@
 ---
 title: Mood board candidates, December round
 created: 2026-12-04
-status: stage 2a (small board), awaiting Rufus's reaction
+status: stage 2a (small board), revised after art-director review; awaiting Rufus's reaction
 ---
 
 # Mood board candidates, December round
@@ -10,9 +10,9 @@ Full candidate list behind the small board on the [living brief](https://claude.
 
 ## Kept (on the board)
 
-- **Encyclopédie, *Système figuré des connaissances humaines* (1751)**: a field set as one tree in type, braces as branches. Public domain, Wikimedia Commons `File:ENC_SYSTEME_FIGURE.jpeg`; detail of the Memory and Reason columns.
-- **Vilna Talmud page**: discussion built up over centuries on one page, every voice in its place. Public domain, `File:VilniusShasPage.jpg`; top of the page.
-- **Darwin, "I think" (Notebook B, 1837)**: a tree drawn while thinking, provisional and owned. Public domain, `File:Darwin_Tree_1837.png`; top of the page.
+- **Encyclopédie, *Système figuré des connaissances humaines* (1751)**: a field set as one tree in type, braces as branches. Public domain, Wikimedia Commons `File:ENC_SYSTEME_FIGURE.jpeg`; detail of Logic (arts of thinking, remembering, communicating).
+- **Talmud, Berakhot 2a (Vilna)**: a discussion on one page, text in the middle and commentaries around it. Public domain, `File:Berakhot2a.jpg`; the whole page.
+- **This repo's `git log --graph`**: a tree of short signed statements in mono; the technical reference. Rendered from this repo's November history in a light terminal style.
 - **Making Software**: technical but warm; one blue, mono labels with leader lines, serif prose. Rufus's own capture in `ux-patterns/assets/makingsoftware-crt-toc.jpg`.
 - **Co-Star**: personality from black and white alone; an instrument beside a reading card. Scrolled to the chart (1100px down).
 - **DataDeck**: the side-by-side sticky stage, a sibling project. Scrolled 1100px.
@@ -21,6 +21,9 @@ Full candidate list behind the small board on the [living brief](https://claude.
 
 ## Held (for widening, depending on the reaction)
 
+- Darwin, "I think" (Notebook B, 1837; public domain, `File:Darwin_Tree_1837.png`): a tree drawn while thinking. Cut after the art-director review to keep the board from leaning antique.
+- A generic AI-product hero (dark glow, sparkle icon) as a stronger anti-reference.
+- A phone-width capture of a reference (e.g. Making Software's contents at 390px).
 - Anthropic research pages: warm paper, serif reading column, mono numbering; Rufus: "great taste". Plain as a still; better as a measured reading reference.
 - wisdomandai.org question trees: our own tree asset; belongs in specimens, not the board.
 - Ink & Switch essays, Distill, Tufte CSS: reading-page models; already on the October board.
