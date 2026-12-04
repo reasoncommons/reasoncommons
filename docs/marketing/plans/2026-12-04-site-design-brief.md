@@ -62,6 +62,7 @@ Read [design-system/README.md](../design-system/README.md). From October:
 
 Added 2026-12-04 by the design session, from the ux-patterns archive and Rufus's October reactions there, then revised after a subagent critique. These are needs, not style: fonts, colours and paper are chosen at the specimens stage, not here.
 
+- **Simple first** (brand.md, "Simple first"). The full method feels overwhelming; Rufus wants to "run away" from the dense demos. Every page opens with one small tree you take in at a glance (a question, three or four branches, the difference marked), plain ASCII or a simple two-axis sketch; depth comes on request. Dense references (whole-field trees, crowded commentary pages, full argument maps) are for texture, not for how a tree is shown.
 - **Phone first.** Most readers arrive from a shared link, on a phone. Every page is designed at 375px first.
 - **Home.** Proof before pitch: a real tree within the first screen or two, not a diagram of a tree. The hero buttons go to an example tree and to /skills, as the outline says; the install command itself sits in "Try it". Only "Try it" uses the sticky right-hand stage (input → tree as you scroll); the rest of the page is ordinary sections. Avoid the generic landing rhythm (hero, three feature cards, testimonial, CTA).
 - **Use the skill.** A manual, not a sales page: numbered steps, copy buttons, one route per agent, and what you see after each step (a real transcript excerpt). Short enough to follow on a phone.

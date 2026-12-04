@@ -52,11 +52,16 @@ Primary: the person who takes part in public discussion about things that matter
 
 Plain, not clever. Gentle words for the key elements: thesis, question, discussion, view; not argument, debate or attack (Rufus, 2026-12-04). Concrete before visionary: a real tree before any sentence about civilisation. Inviting, not asserting: "accepted for now", not "true". Honest about status: today / next, every time. One person with conviction, in Rufus's voice.
 
+### Simple first
+
+The full method can feel overwhelming. Rufus on the demos (2026-12-04): "I just feel overwhelmed … I want to run away." So we always start small and let depth come on request, the way the `ltp-v2` skill does: a short draft at once, a few branches, plain ASCII trees and simple two-axis sketches, one step at a time. On the site, a reader first sees one small tree they can take in at a glance (a question and three or four branches, the point of difference marked), never a full diagram set, a wall of nodes or every LTP stage at once. Depth sits one click away.
+
 ### What we are not
 
 - Not "AI decides". AI proposes and drafts; people accept.
 - Not "use a tool instead of talking". The conversation stays a conversation.
 - Not an app to sign up for. It is a skill for the AI you already use.
 - Not method jargon up front. Name the Logical Thinking Process where we explain how it works; never require its vocabulary.
+- Not overwhelming. Never the whole method, or a dense map, as the first thing anyone sees.
 - Not certainty. Trees hold claims open to challenge.
 - Not "trees of thought" as a label: nobody knows what it means. Describe the tree instead.
