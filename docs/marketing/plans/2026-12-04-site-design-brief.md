@@ -75,15 +75,18 @@ Read [design-system/README.md](../design-system/README.md). From October:
 - Gentle words: thesis, question, discussion, view; not argument, debate, attack.
 - Status honesty: today / next on every claim. Next: pointing it at a pile of posts; others answering in one shared tree; a hosted no-install route.
 
-## Process (skill `designing-look-and-feel`)
+## Process (skill `designing-look-and-feel`, in order)
 
-1. **Feel, shown not told (first deliverable).** Four feel options are in [feel.md](../design-system/feel.md) (Quiet instrument recommended, with Pencil over ink as a note). Rufus will choose only from mockups, so this deliberately departs from the skill's words-first stage 0. Keep each feel to **type, paper, accent and how a tree is drawn**: no wordmark, nav or layout system, so it doesn't become a premature specimen. Content for every panel is the same: the hero from the [home outline](../brand/2026-12-04-home-outline.md) (line, sentence, two buttons) and 6–8 lines of the Q2 "How fast should we go?" tree from wisdomandai.org as an ASCII tree (one author's view; don't wait for the opposing tree). Add the "what we are not" list. Fonts in artifacts load only from Google Fonts, so use IBM Plex Mono (or JetBrains Mono) for trees, not Iosevka. **Gate:** Rufus picks a feel (or a blend); update feel.md with the choice and close `91c.10`.
-2. **Mood board, small.** 4–6 references and 1–2 anti-references, captured at their best moment, take → / leave →, the current site as "before". Look in `~/src/rufuspollock/ux-patterns` first; DataDeck is a sibling to consider.
-3. **Specimens:** 2–3 directions as specimen cards on the same artifact page; Rufus picks.
-4. **Mark:** wordmark options.
-5. **Full pages:** home and one inner page with real copy, then the theme on the preview site; the illustration; comments (`91c.13`); the explainer (`91c.12`).
+Follow the skill at `~/src/rufuspollock/skills/skills/designing-look-and-feel/` (SKILL.md and principles.md; pull the repo first). Don't skip steps: on the slides kit, skipping cost three rounds.
 
-Steps 1 and 2 can go to Rufus together, on the living brief artifact. Named directions come only after the mood board reaction. Republish the same artifact as it grows. Critique each stage with a fresh subagent before showing Rufus; use Fable for brainstorming and outlines.
+1. **Design brief, reviewed.** Turn this file into the skill's brief: goal, who it's for, the kinds of use and what each needs, what's fixed, done-check, with the first questions answered (good practice for each kind of page). Have a fresh subagent critique it, then get Rufus's OK. Most of it is already above.
+2. **Mood board, small (first thing Rufus sees after the brief).** 4–6 real references and 1–2 anti-references, each one large image captured at its beautiful moment, with take → and leave →; the current site as "before". Pictures, not options: name no directions. Look in `~/src/rufuspollock/ux-patterns` first, then siblings (DataDeck, wisdomandai.org, design.seedsofrenaissance.org), then galleries. Real objects count. Have a subagent review it as an art director first. Publish on the living brief artifact. Gate: Rufus reacts and says where to look further.
+3. **Widen, then feel.** Widen where the reaction points. Then settle the feel phrase against the board: the four options in [feel.md](../design-system/feel.md) are inputs, not choices. Rufus has said he needs to see things mocked up to choose, so show each candidate feel as a small specimen (type, paper, accent, how a tree is drawn; the real hero line and a few lines of the Q2 tree), not as words alone.
+4. **Directions and specimens.** 3–5 named directions read from the board on their own section, then 2–3 as specimen cards side by side with a recommendation. Rufus picks or blends. Include one in IBM Plex Mono + Newsreader as asked in October.
+5. **Mark.** Wordmark options at nav and favicon size, starting from the October shortlist (1, 4, 6).
+6. **Full pages.** Home and one inner page with real copy, then the theme on the preview site; the side-by-side illustration; comments (`91c.13`); the explainer (`91c.12`).
+
+Fonts in artifacts load only from Google Fonts (no Iosevka; use Plex Mono or JetBrains Mono). Republish the same artifact as it grows. Critique each stage with a fresh subagent before showing Rufus; use Fable for brainstorming and outlines; follow principles.md (no captions or per-image credits by default).
 
 ## Open
 
