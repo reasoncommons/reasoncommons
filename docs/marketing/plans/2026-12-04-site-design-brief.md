@@ -12,7 +12,7 @@ Handoff for whoever designs and builds the reasoncommons.com relaunch: this sess
 
 reasoncommons.com becomes a beautiful site that is a pleasure to read and easy to comment on, focused on the skill: what it changes, how to start, real trees as proof, and one interactive piece showing how it works.
 
-Done when the preview (`fl website --yes`, https://reasoncommons-preview-rufuspollock.flowershow.me) passes `python3 scripts/check-website.py` and `node scripts/phone-check.mjs`, and Rufus has approved it there. Production is a separate yes.
+Done when the preview (`fl website --yes`, https://reasoncommons-preview-rufuspollock.flowershow.me) passes `python3 scripts/check-website.py` and `node scripts/phone-check.mjs`, and Rufus has approved it there: one built example of each kind of page, AA contrast in light and dark, and a reduced-motion check. Production is a separate yes.
 
 ## The brand, settled (2026-12-04)
 
@@ -57,6 +57,27 @@ Read [design-system/README.md](../design-system/README.md). From October:
 | Blog post (the vision post first) | Long reading comfort; inline ASCII trees and figures; comments. |
 | Guide (LTP) | Reference reading; the method named properly. |
 | Interactive explainer (`91c.12`) | How it works and the vision, datadeck-style. |
+
+## Good practice for each kind of page (stage 1 answers)
+
+Added 2026-12-04 by the design session, from the ux-patterns archive and Rufus's October reactions there, then revised after a subagent critique. These are needs, not style: fonts, colours and paper are chosen at the specimens stage, not here.
+
+- **Phone first.** Most readers arrive from a shared link, on a phone. Every page is designed at 375px first.
+- **Home.** Proof before pitch: a real tree within the first screen or two, not a diagram of a tree. The hero buttons go to an example tree and to /skills, as the outline says; the install command itself sits in "Try it". Only "Try it" uses the sticky right-hand stage (input → tree as you scroll); the rest of the page is ordinary sections. Avoid the generic landing rhythm (hero, three feature cards, testimonial, CTA).
+- **Use the skill.** A manual, not a sales page: numbered steps, copy buttons, one route per agent, and what you see after each step (a real transcript excerpt). Short enough to follow on a phone.
+- **Tree page.** The tree is the page. Reads top-down at 375px without sideways scrolling. Where views differ is marked in the tree itself with a glyph or label as well as a colour (colour alone fails WCAG 1.4.1), with a plain-words legend.
+- **Blog post.** Reading comfort first: a 60–70 character measure and generous body size. Trees and figures sit in the column and never scroll sideways on a phone.
+- **Guide.** Reference reading: contents up front, stable headings to link to, the method named and defined, glossary terms linked.
+- **Interactive explainer (`91c.12`).** A separate page, linked from the home page's "Why AI changes this" slot. DataDeck pattern: text scenes on one side, a sticky stage on the other; on phones the stage sits above each scene. Works without motion (reduced motion shows each scene's end state).
+- **Pages that inherit the theme and must not break:** about and people, changelog, the explainer series, shared commons pages, the glossary, nav and footer, 404.
+- **Everywhere.** One accent colour with a meaning (where views differ), not decoration; status words (today, next) styled the same way site-wide; AA contrast; no tracked-caps eyebrows, gradients or card triads.
+
+### Decisions this brief leaves to later stages
+
+- **Trees on a phone.** Raw ASCII breaks when it wraps. Recommendation: render trees on the site as nested lists drawn with CSS rules in a mono face (wrapping under their branch), keeping the ASCII as the copyable source. Settle it at specimens.
+- **Comments.** What Flowershow supports is unchecked (`91c.13`). Assume page-level comments today; comments on a branch are next.
+- **Dark mode.** Wanted, but it roughly doubles theme work; confirm with Rufus at specimens.
+- **Research with measurements** (skill step 2) runs on the references Rufus keeps after the mood board, not before.
 
 ## Assets to use
 
