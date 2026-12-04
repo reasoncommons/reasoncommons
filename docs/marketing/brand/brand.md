@@ -1,73 +1,69 @@
 ---
 title: Reason Commons brand
 created: 2026-10-18
-status: draft, still under discussion (merged from brand-narrative.md and positioning.md)
+status: core revised 2026-12-04 with Rufus (story, line, personas); appendices are October background
 ---
 
 # Reason Commons brand
 
-Status: draft, still under discussion (2026-10-18). Core is not yet distilled; a fuller brand narrative (audience, vision, mission, proposition) is still to come.
+Status: core revised 2026-12-04 with Rufus. The appendices are October background; where they disagree with the core, the core wins.
 
 Internal. Not site copy: the site is derived from this (plan: [docs/marketing/plans/2026-10-14-brand-and-site-redesign.md](../plans/2026-10-14-brand-and-site-redesign.md)). Built from Rufus's statements of 2026-10-14 and the talk *Where Does Our Thinking Go?*.
 
 ## Core
 
+Revised 2026-12-04 with Rufus for the site relaunch (bead `reasoncommons-91c.9`). The October core is kept in git history; its line, value-proposition table and positioning statement are superseded by what follows.
+
 ### The line
 
-**Keep it human. Make it add up.** Under it: **Every claim gets an address.**
+**Have better discussions. Make better plans.**
 
-Every group that tries to think together hits the same trade: keep it human (quick, exploratory, nobody filling in forms) or make it add up (structure, or the good parts dissolve). The talk names that dilemma; this line deletes the "or". It is true of the skill today: you talk normally and come out with a structure. Runner-up, for contexts about disagreement: **Agree on the record. Disagree precisely.**
+Better discussions come first: see what you think and where you differ. Better plans are the second payoff, for teams. The October line (*Keep it human. Make it add up.*) and *Every claim gets an address* remain usable in body copy.
 
-### The story in one breath
+### The story
 
-There is a forty-year-old way of thinking that works — laying out a goal, what blocks it and what to do about it as trees — and almost nobody uses it, because it was too hard to hold in your head and too expensive to buy. So nobody used it, so nobody knew about it, so it never became common practice. AI breaks that loop. It can draft the trees, hold them and keep them current — and, the real leap, grow them out of a group's ordinary conversation, so discussion finally accumulates. That changes how groups think and work together. And it is not just a vision: the first pieces are skills you can install and use today.
+The long form is the vision post, [The thinking tool most of us never meet](2026-12-04-post-draft-thinking-tool.md). It builds on Rufus's July post *We argue badly, and nothing accumulates* (`website/blog/how-we-can-argue-better-with-claim-trees.md`). In one breath:
+
+Smart people argue for years, about AI for example, and rarely say where they actually differ, so the argument goes round instead of forward. There is an old, proven way through: write each position out as a tree, with the claim or question at the top and what it rests on underneath, so the fork shows and you can point at it. It never spread because holding a tree in your head is hard and paying someone to hold it is expensive. AI removes both: it drafts the tree from what you say, holds it, and argues back, while you decide what stands. You can hand your tree to others and they answer branch by branch; a team can put a goal at the top and plan from it. Today it is a skill for your AI agent; reading a pile of posts into a tree is next.
 
 ### The six ideas in short
 
-1. **Trees of thought exist, and they work.** Trees of change and trees of action, with LTP as the most rigorous form. Most people have never met them.
-2. **They never spread, because of a loop:** hard to hold in your head and costly to buy → nobody used them → nobody knew about them → they never became common practice.
-3. **AI breaks the loop.** It drafts the trees, holds them, and keeps them updated.
-4. **Trees can grow from discourse.** Ordinary conversation gets annotated onto the tree, so discussion accumulates instead of evaporating.
-5. **Two payoffs:** clearer collective thinking, and aligned collaboration within teams.
-6. **It's real:** skills you can install and use today.
+1. **Trees work.** A claim, question or goal at the top and what it rests on underneath, each piece with its own place. Question trees, thesis trees and the Logical Thinking Process (the most thorough form) are all in scope.
+2. **They never spread, because of a loop:** hard to hold in your head and costly to buy → nobody used them → nobody knew about them → nobody made them easier.
+3. **AI breaks the loop.** It drafts the trees, holds them, keeps them current and argues back. People decide.
+4. **Trees are for sharing.** Hand your tree to someone and they answer in it, so disagreement lands on a branch and discussion builds. Next: reading existing discourse (posts, papers, forums) onto the tree; the annotation demo shows the idea.
+5. **Two payoffs:** better discussions (where we differ and why) and better plans (what we do, for teams).
+6. **It's real:** skills you can install today.
 
-### Positioning statement
+### Who it's for
 
-For groups that share a goal and keep losing what they work out — communities, movements, research circles, small organisations — Reason Commons is an open AI skill that turns a conversation into a shared, lasting tree of what the group thinks and what it will do, with every claim attributed and nothing agreed until people accept it. Unlike meeting summaries, one-off AI syntheses (Talk to the City), opinion mapping (Polis) or hand-built debate maps (Kialo), the tree persists, is versioned, and gets better each time the group comes back to it.
+Primary: the person who argues in public about things that matter, AI above all, and wants to know where they actually differ from the other side. Second: teams and organisers planning together. Full table: [personas and value propositions](2026-12-04-personas.md).
 
-### True today, and next
+### Status in one table
 
 | | |
 |---|---|
-| **True today** | Talk a goal, a problem or a plan through with an AI, alone or as a group, and come out with a shared tree: what you are trying to achieve, what has to be true, what is in the way, and what you will do about it. Every claim has an address and a name on it; nothing counts as agreed until people accept it; disagreements are marked where they are, not re-argued from scratch. It runs today as a skill in Claude Code or Codex. We use it on our own work. |
-| **Next (always marked "next")** | Point the same machinery at the conversation a group already has — a forum, a Discord — and have it propose, after the fact, where each contribution lands on the tree: supports this, challenges that, nowhere to put it yet. People decide what merges. Pull requests for discourse. We have prototyped annotating discourse live; Discord integration is next. The vision may run a little ahead of what has shipped — say "we've prototyped", not "you can". |
-
-### Value propositions
-
-| Audience | Promise | Proof today | One action |
-|---|---|---|---|
-| People who'd run it (facilitators, stewards, AI-native builders) | Run a group's thinking through conversation; leave with an attributed, accepted tree and a diagram of what changed. | The skill as shipped; our own public working file; our PRs must cite the reasoning they serve. | Install the skill and try one prompt. Needs Claude Code or Codex. |
-| Mission-aligned newcomers | Stop having the same argument twice. | A real before/after: messy material next to the tree made from it, each claim linked to its source. Second Renaissance tree of change. | Look at a real tree — no install. |
-| Funders and partners | A cheap, open route to structured collective reasoning for groups that could never afford it, built in the open. | Repo, changelog, self-use. No outside-group outcome yet. | Fund a first pilot with a named community and an outcome measure. |
-| LTP / TOC practitioners | A way to keep a client's trees alive between your sessions, and to get the method into communities. | The skill's tree types and challenge handling; the guide and glossary. | Run it on a tree you already keep; tell us where it's wrong. |
-| AI crowd, funders (Trees → AI) | Tree-thinking is the missing structure for humans and AI thinking and planning together. AI proposes, people accept, and the work lives in one structure — not in sprawling chat threads and dozens of markdown files that become a morass as a project grows. | The skill, and our own collaboration file. | See [the idea map](#appendix-a--the-fuller-ideas). |
-| Community stewards (Tree → discourse) | The tree maps the conversation — repetition, agreement, gaps, and "this thread is about claim X from six months ago". | Specified, not yet built; say "next". | None yet. |
-
-Practitioners are allies, not the thing being replaced: never "you no longer need a consultant".
+| **Today** | A skill (`ltp`, and the draft-first `ltp-v2`) for Claude Code, Codex and other agents that support `SKILL.md` skills; or paste the skill file into any AI chat, which works with less. It drafts trees from what you say, argues back, keeps who said what and records only what people accept. We use it on our own work, plus one outside session. |
+| **Demo** | The [annotation demo](../../../website/claim-tree-annotation-demo/index.html): a tree for "Can the world switch to clean energy in time?" with three reports read against it. |
+| **Next** | Pointing it at a pile of posts and getting back each position and where they fork; others answering in a shared tree. Say "next", not "you can". |
+| **Out of the story** | Checking expectations against results (funder pages only). |
 
 ### Tone
 
-Plain, not clever. Concrete before visionary — a real tree before any sentence about civilisation. Inviting, not asserting — "accepted for now", not "true". Honest about status: today / next / the aim, in those words, every time. One person with conviction, in the talk's voice — not a committee.
+Plain, not clever. Concrete before visionary: a real tree before any sentence about civilisation. Inviting, not asserting: "accepted for now", not "true". Honest about status: today / next, every time. One person with conviction, in Rufus's voice.
 
 ### What we are not
 
-- Not "AI decides". AI proposes and files; people accept.
+- Not "AI decides". AI proposes and drafts; people accept.
 - Not "use a tool instead of talking". The conversation stays a conversation.
-- Not an app to sign up for. Say so once, plainly, then show the skill. The Reason Commons app (`Promise-Foundation/reason-commons`) is deprecated; what we offer is skills and integrations (Discord next).
-- Not LTP jargon up front. Name the method for credibility; never require its vocabulary.
-- Not certainty. Trees hold claims open to challenge — the tone asks rather than asserts.
+- Not an app to sign up for. It is a skill for the AI you already use.
+- Not method jargon up front. Name the Logical Thinking Process where we explain how it works; never require its vocabulary.
+- Not certainty. Trees hold claims open to challenge.
+- Not "trees of thought" as a label: nobody knows what it means. Describe the tree instead.
 
 ## Appendix A — the fuller ideas
+
+October background. The "What we foreground where" table below predates the December core and will be redone with the home-page outline.
 
 The spine is ideas 2 → 3: a loop, and AI breaking it. Idea 4 is the leap that makes this more than "cheaper consulting". Idea 6 is the proof.
 
