@@ -18,7 +18,7 @@ Revised 2026-12-04 with Rufus for the site relaunch (bead `reasoncommons-91c.9`)
 
 **Have better discussions. Make better plans.**
 
-Better discussions come first: see what you think and where you differ. Better plans are the second payoff, for teams. The October line (*Keep it human. Make it add up.*) and *Every claim gets an address* remain usable in body copy.
+Better discussions come first: see what you think and where you differ. Better plans are the second payoff, for teams. The October line (*Keep it human. Make it add up.*) and *Every claim gets an address* are retired (Rufus, 2026-12-04): don't use them in headings, body copy or design specimens.
 
 ### The story
 
@@ -63,7 +63,7 @@ Plain, not clever. Gentle words for the key elements: thesis, question, discussi
 
 ## Appendix A — the fuller ideas
 
-October background. The "What we foreground where" table below predates the December core and will be redone with the home-page outline.
+October background, superseded. Its line and framing (*Keep it human. Make it add up.*, *Every claim gets an address*, the four arrows) are retired; don't carry them into anything new. The "What we foreground where" table below predates the December core and will be redone with the home-page outline.
 
 The spine is ideas 2 → 3: a loop, and AI breaking it. Idea 4 is the leap that makes this more than "cheaper consulting". Idea 6 is the proof.
 
