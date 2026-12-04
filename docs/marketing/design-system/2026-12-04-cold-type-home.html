@@ -1,0 +1,367 @@
+<title>Reason Commons home, Cold Type</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&display=swap">
+<style>
+/* Cold Type: people's words in serif, the structure that holds them in mono and hairlines; one amber marks where views differ */
+:root{
+  --paper:#F4F4F1; --ink:#15181D; --muted:#555A63; --rule:#9A9DA3; --faint:#E4E4DF;
+  --fork:#C8641E; --fork-text:#9E4A10;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#121418;--ink:#E7E7E2;--muted:#A3A6AD;--rule:#5D6169;--faint:#22252B;--fork:#E08A4A;--fork-text:#EE9C5E;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#121418;--ink:#E7E7E2;--muted:#A3A6AD;--rule:#5D6169;--faint:#22252B;--fork:#E08A4A;--fork-text:#EE9C5E;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--serif);font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--fork);outline-offset:3px}
+.mono{font-family:var(--mono)}
+.mock{font:400 12px/1 var(--mono);color:var(--muted);border-bottom:1px solid var(--faint);padding-block:8px}
+@media (max-width:720px){.mock .wrap span+span{display:none}.ascii{font-size:11px}.cmd{flex-wrap:wrap;overflow:visible}.cmd code{white-space:normal;overflow-wrap:anywhere}}
+.mock .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* nav */
+nav{border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px;font:400 14px/1 var(--mono)}
+nav .brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:500}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a:hover{color:var(--ink)}
+.mark{width:18px;height:18px;flex:none}
+
+/* sections */
+section{padding-block:clamp(56px,9vw,112px);border-bottom:1px solid var(--faint)}
+.sec-tag{font:400 12px/1 var(--mono);letter-spacing:.04em;color:var(--muted);display:flex;align-items:center;gap:10px;margin:0 0 28px}
+.sec-tag::after{content:"";height:1px;width:48px;background:var(--rule)}
+h1,h2{font-weight:300;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,3.9vw,54px);line-height:1.06}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;max-width:22ch}
+p{margin:0}
+.lede{font-size:clamp(18px,1.6vw,21px);max-width:34ch;color:var(--ink)}
+.body{max-width:60ch;display:grid;gap:14px}
+.muted{color:var(--muted)}
+.links{display:flex;gap:26px;flex-wrap:wrap;font:400 15px/1.4 var(--mono)}
+.links a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.note{font:400 13px/1.55 var(--mono);color:var(--muted);max-width:44ch}
+
+/* the tree: label, brace, children */
+.tree{font-family:var(--serif)}
+.node{display:grid;grid-template-columns:minmax(0,auto) 14px minmax(0,1fr);column-gap:14px;align-items:center}
+.node>.label{max-width:16ch;text-wrap:balance}
+.kids{display:grid;gap:14px;min-width:0}
+.leaf{min-width:0}
+.leaf .says{display:block}
+.l2.leaf{min-width:20ch;max-width:30ch}
+.l0>.label{max-width:12ch}
+.l0>.label{font-size:clamp(24px,2.4vw,32px);line-height:1.15;font-weight:400}
+.l1>.label,.l1.leaf{font-size:21px;line-height:1.25}
+.l2>.label,.l2.leaf{font-size:17px;line-height:1.35}
+.br{display:grid;grid-template-rows:9px 1fr 18px 1fr 9px;align-self:stretch;color:var(--rule);min-height:60px}
+.br i{display:block;border:0 solid currentColor}
+.br .t{margin-left:7px;border-left-width:1px;border-top-width:1px;border-top-left-radius:9px}
+.br .s{margin-left:7px;border-left-width:1px}
+.br .m{display:grid;grid-template-rows:1fr 1fr;width:8px}
+.br .m::before,.br .m::after{content:"";border:0 solid currentColor;border-right-width:1px}
+.br .m::before{border-bottom-width:1px;border-bottom-right-radius:9px}
+.br .m::after{border-top-width:1px;border-top-right-radius:9px;margin-top:-1px}
+.br .b{margin-left:7px;border-left-width:1px;border-bottom-width:1px;border-bottom-left-radius:9px}
+.fork>.br{color:var(--fork)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:400 11.5px/1 var(--mono);letter-spacing:.03em;color:var(--muted);white-space:nowrap;vertical-align:.25em;margin-left:8px}
+.tag::before{content:"";width:18px;height:1px;background:var(--rule)}
+.tag::after{content:"";order:-1;display:none}
+.tag i{width:5px;height:5px;border-radius:50%;background:currentColor;font-style:normal;order:-2;display:none}
+.tag.k-fork{color:var(--fork-text)}
+.tag.k-fork::before{background:var(--fork)}
+.leaf>.tag,.label>.tag{margin-left:0;margin-top:6px;display:flex;vertical-align:0}
+.view-name{display:block;font:400 11.5px/1.3 var(--mono);color:var(--muted);margin-bottom:3px}
+.fork .view-name{color:var(--fork-text)}
+
+/* phone: the same tree, vertical, ASCII rebuilt from rules */
+@media (max-width:720px){
+  .node{display:block}
+  .node>.label{max-width:none;margin-bottom:10px}
+  .node>.br{display:none}
+  .kids{border-left:1px solid var(--rule);padding-left:18px;margin-left:4px;gap:12px}
+  .fork>.kids{border-left-color:var(--fork)}
+  .kids>*{position:relative}
+  .kids>*::before{content:"";position:absolute;left:-18px;top:.75em;width:12px;height:1px;background:var(--rule)}
+  .fork>.kids>*::before{background:var(--fork)}
+  .l0>.label{font-size:24px}
+  .l1>.label,.l1.leaf{font-size:19px}
+  .l2>.label,.l2.leaf{font-size:16.5px}
+}
+
+/* hero */
+.hero{padding-block:clamp(40px,6vw,80px) clamp(40px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);gap:clamp(28px,6vw,88px);align-items:center}
+.hero-text{display:grid;gap:26px;align-content:start}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* where views differ */
+.differ-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:44px}
+.quote{font-size:22px;line-height:1.4;font-style:italic;max-width:36ch}
+.quote cite{display:block;font:normal 400 12px/1.4 var(--mono);color:var(--muted);margin-top:10px}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,250px) minmax(0,1fr);border-top:1px solid var(--rule)}
+.side>div{padding:16px 0;border-bottom:1px solid var(--faint);min-width:0}
+.side .a{padding-right:24px}
+.side .b{padding-left:24px}
+.side .mid{font:400 12px/1.45 var(--mono);color:var(--muted);text-align:center;padding-inline:8px;position:relative;display:grid;align-content:center;justify-items:center;gap:6px}
+.side .mid.f{color:var(--fork-text)}
+.side .mid svg{width:100%;height:16px}
+.side .h{font-size:24px;line-height:1.2}
+.side .h .view-name{font-size:12px}
+.side .row{font-size:18px;line-height:1.4}
+.side .agree{grid-column:1/-1;text-align:center;font-size:18px;padding:18px 0}
+.side .agree .tag{display:inline-flex;margin:0 0 0 8px}
+.legend{margin-top:22px;font:400 12.5px/1.6 var(--mono);color:var(--muted);display:flex;gap:22px;flex-wrap:wrap}
+.legend b{font-weight:500;color:var(--fork-text)}
+@media (max-width:720px){
+  .differ-head{grid-template-columns:minmax(0,1fr);gap:24px}
+  .side{grid-template-columns:minmax(0,1fr)}
+  .side .a,.side .b{padding-inline:0}
+  .side .a{border-bottom:none;padding-bottom:4px}
+  .side .mid{order:0;text-align:left;justify-items:start;padding:14px 0 4px;border-bottom:none}
+  .side .mid svg{display:none}
+  .side .hdr.mid{display:none}
+  .side>div{border-bottom-color:transparent}
+  .side .b{border-bottom:1px solid var(--faint)}
+  .side .hdr.a{padding-bottom:0}
+}
+
+/* why AI */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:start}
+@media (max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.loop{font:400 13.5px/1.75 var(--mono);color:var(--muted);margin:0;white-space:pre;overflow-x:auto;max-width:100%}
+.loop b{font-weight:400;color:var(--ink)}
+.stack{display:grid;gap:36px}
+
+/* try it: scenes beside a sticky stage */
+.try{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px)}
+.scenes{display:grid;gap:0}
+.scene{min-height:45vh;display:grid;align-content:center;gap:12px;padding-block:24px;opacity:.38;transition:opacity .35s}
+.scene.on,.no-js .scene{opacity:1}
+.scene:first-child{min-height:40vh;align-content:start}
+.scene .step{font:400 12px/1 var(--mono);color:var(--muted)}
+.scene h3{font-weight:400;font-size:26px;line-height:1.2;margin:0;max-width:22ch}
+.scene p{max-width:40ch}
+.stage-wrap{position:relative}
+.stage{position:sticky;top:max(24px,env(safe-area-inset-top,0px));border:1px solid var(--rule);background:var(--paper);display:grid}
+.stage .bar{display:flex;justify-content:space-between;font:400 11.5px/1 var(--mono);color:var(--muted);padding:10px 14px;border-bottom:1px solid var(--faint)}
+.ascii{font:400 13.5px/1.7 var(--mono);margin:0;padding:16px 14px 18px;overflow-x:auto;white-space:pre;min-height:300px}
+.ascii span{transition:opacity .3s}
+.ascii .you{color:var(--muted)}
+.ascii .fk{color:var(--fork-text)}
+.ascii [data-s]{opacity:1}
+.js .ascii [data-s].off{opacity:0}
+.stage .set{border-top:1px solid var(--faint);padding:18px 14px 20px}
+.install{margin-top:28px;display:grid;gap:10px}
+.cmd{display:flex;align-items:center;gap:10px;border:1px solid var(--rule);padding:10px 12px;font:400 13.5px/1.4 var(--mono);overflow-x:auto}
+.cmd code{white-space:nowrap;flex:1}
+.cmd button{font:400 12px/1 var(--mono);background:none;border:1px solid var(--rule);color:var(--ink);padding:6px 9px;cursor:pointer}
+@media (max-width:900px){
+  .try{grid-template-columns:minmax(0,1fr)}
+  .stage-wrap{order:-1}
+  .stage{position:static}
+  .scene,.scene:first-child{min-height:0;opacity:1;padding-block:14px}
+  .js .ascii [data-s].off{opacity:1}
+}
+
+/* today and next */
+.tn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--rule)}
+.tn>div{padding:22px 28px 6px 0;display:grid;gap:12px;align-content:start}
+.tn>div+div{padding-left:28px;border-left:1px solid var(--faint)}
+.tn h3{font:500 12.5px/1 var(--mono);margin:0;letter-spacing:.04em}
+.tn ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.tn li{padding-left:22px;position:relative;max-width:44ch}
+.tn li::before{content:"├─";position:absolute;left:0;font:400 13px/1.55 var(--mono);color:var(--rule)}
+.tn li:last-child::before{content:"└─"}
+@media (max-width:720px){.tn{grid-template-columns:minmax(0,1fr)}.tn>div+div{padding-left:0;border-left:none;border-top:1px solid var(--faint)}}
+
+footer{padding-block:40px 56px;font:400 13px/1.7 var(--mono);color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .brand{display:flex;gap:8px;align-items:center;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.scene,.ascii span{transition:none}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mk" viewBox="0 0 24 24"><path d="M11 3 C7.5 3 8 5 8 8 V10 C8 11.4 7 12 5 12 C7 12 8 12.6 8 14 V16 C8 19 7.5 21 11 21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M5 12 H13 L19 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 12 L19 18" fill="none" stroke="var(--fork)" stroke-width="1.6" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="mock"><div class="wrap"><span>Mockup · one-shot direction "Cold Type" · 4 Dec 2026</span><span>Not the live site</span></div></div>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><svg class="mark"><use href="#mk"/></svg>Reason Commons</a>
+  <ul><li><a href="#try">skill</a></li><li><a href="#differ">example</a></li><li><a href="#plan">guide</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-text">
+    <h1>Have better discussions.<br>Make better plans.</h1>
+    <p class="lede">Talk a question through with an AI and get your thinking back as a tree, with the places where your view and others' differ marked.</p>
+    <div class="links"><a href="#differ">see an example →</a><a href="#try">install the skill →</a></div>
+    <p class="note">No app, no sign-up. A skill for Claude Code, Codex and similar agents, or one file you paste into any AI chat.</p>
+  </div>
+  <div class="tree" aria-label="Example tree: How fast should we go with AI?">
+    <div class="node l0">
+      <div class="label">How fast should we go with&nbsp;AI?<span class="tag">question</span></div>
+      <span class="br" aria-hidden="true"><i class="t"></i><i class="s"></i><i class="m"></i><i class="s"></i><i class="b"></i></span>
+      <div class="kids">
+        <div class="node l1 fork">
+          <div class="label">How big is the risk?<span class="tag k-fork">◆ views differ</span></div>
+          <span class="br" aria-hidden="true"><i class="t"></i><i class="s"></i><i class="m"></i><i class="s"></i><i class="b"></i></span>
+          <div class="kids">
+            <div class="leaf l2"><span class="view-name">view: slow and steer</span><span class="says">Real enough to slow down. The uncertainty itself calls for caution.</span></div>
+            <div class="leaf l2"><span class="view-name">view: keep building</span><span class="says">Speculative. The costs of waiting are real.</span></div>
+          </div>
+        </div>
+        <div class="leaf l1"><span class="says">Why is everyone racing?</span><span class="view-name" style="margin-top:4px">nobody wants to fall behind · agreed</span></div>
+        <div class="leaf l1">Who should decide?<span class="tag">open</span></div>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<section id="differ"><div class="wrap">
+  <p class="sec-tag">see where views differ</p>
+  <div class="differ-head">
+    <h2>Write each view out as a short tree, and you can see where they part.</h2>
+    <p class="quote">For anyone who has followed the AI discussion for years and still couldn’t say where people split.</p>
+  </div>
+  <div class="side" aria-label="Two views on how fast to go with AI, point by point">
+    <div class="a hdr h"><span class="view-name">view: slow and steer</span>Pace AI to what we can verify and govern.</div>
+    <div class="mid hdr">point</div>
+    <div class="b hdr h"><span class="view-name">view: keep building</span>Build, and steer as we go.</div>
+
+    <div class="a row">The risks are real, and the uncertainty itself calls for caution.</div>
+    <div class="mid f"><svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 H200" stroke="var(--fork)" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>◆ views differ: how big is the risk?</div>
+    <div class="b row">The worst risks are speculative; the costs of delay are real.</div>
+
+    <div class="a row">The race is a trap nobody chose; together it can be slowed.</div>
+    <div class="mid f"><svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 H200" stroke="var(--fork)" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>◆ views differ: can the race be slowed?</div>
+    <div class="b row">If careful labs slow down, less careful ones lead.</div>
+
+    <div class="a row">Safety comes from verification first: transparency, then narrow red lines.</div>
+    <div class="mid">differs in emphasis</div>
+    <div class="b row">Safety comes from building and testing, not from waiting.</div>
+
+    <div class="agree">Both: the stakes are high and the decision can't wait for certainty.<span class="tag">agreed</span></div>
+  </div>
+  <div class="legend"><span><b>◆ views differ</b> where the two views part: the thing to talk about</span><span>agreed · common ground</span><span>open · nobody has answered yet</span></div>
+</div></section>
+
+<section id="why"><div class="wrap two">
+  <div class="stack">
+    <p class="sec-tag">why AI changes this</p>
+    <h2>Thinking in trees works, but almost nobody does it.</h2>
+    <div class="body">
+      <p>Writing a view out as a tree, the claim at the top and what it rests on underneath, is old and proven. Almost nobody does it, because a tree is hard to hold in your head and costly to pay someone to hold for you.</p>
+      <p>AI removes both costs. It drafts the tree from what you say, keeps it, and asks what each branch rests on. You decide what stands.</p>
+    </div>
+  </div>
+  <div class="tree" style="align-self:center">
+    <div class="node l0">
+      <div class="label">The AI</div>
+      <span class="br" aria-hidden="true"><i class="t"></i><i class="s"></i><i class="m"></i><i class="s"></i><i class="b"></i></span>
+      <div class="kids">
+        <div class="leaf l1">drafts the tree from what you say</div>
+        <div class="leaf l1">holds it, and keeps it current</div>
+        <div class="leaf l1">asks what each branch rests on</div>
+      </div>
+    </div>
+    <div class="node l0" style="margin-top:36px">
+      <div class="label">You</div>
+      <span class="br" aria-hidden="true"><i class="t"></i><i class="s"></i><i class="m"></i><i class="s"></i><i class="b"></i></span>
+      <div class="kids">
+        <div class="leaf l1">decide what stands</div>
+        <div class="leaf l1">keep your name on what you said</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="try"><div class="wrap">
+  <p class="sec-tag">try it on one discussion you keep having</p>
+  <div class="try">
+    <div class="scenes">
+      <div class="scene" data-step="1"><span class="step">1 / 4</span><h3>Start with the question you keep coming back to.</h3><p>Say what you think, roughly. It doesn’t need to be tidy.</p></div>
+      <div class="scene" data-step="2"><span class="step">2 / 4</span><h3>It drafts a short tree straight away.</h3><p>A few branches, not a diagram. Your view on one side, the view you keep running into on the other.</p></div>
+      <div class="scene" data-step="3"><span class="step">3 / 4</span><h3>It asks what each branch rests on.</h3><p>That’s where the views part. Here the two views part over how big the risk is, not over whether AI matters.</p></div>
+      <div class="scene" data-step="4"><span class="step">4 / 4</span><h3>You decide what stands.</h3><p>Accept, change or drop each branch. Then hand the tree to someone who disagrees; answering branch by branch in one shared tree is next.</p>
+        <div class="install">
+          <div class="cmd"><code id="cmd">npx skills add reasoncommons/reasoncommons -s ltp</code><button type="button" id="copy">copy</button></div>
+          <p class="note">For Claude Code, Codex and other agents. Or print the skill as a prompt to paste into any AI chat.</p>
+        </div>
+      </div>
+    </div>
+    <div class="stage-wrap">
+      <div class="stage" aria-label="What the skill shows, step by step">
+        <div class="bar"><span>in your agent</span><span id="stepno">step 4 of 4</span></div>
+<pre class="ascii"><span data-s="1" class="you">&gt; How fast should we go with AI? I think we should
+  slow down, but I can't say why others disagree.</span>
+<span data-s="2">
+How fast should we go with AI?
+├── view: slow and steer
+│   ├── The risk is real enough to slow down</span><span data-s="3" class="fk">   ◆ differ</span><span data-s="2">
+│   └── The race can be slowed, together</span><span data-s="3" class="fk">       ◆ differ</span><span data-s="2">
+└── view: keep building
+    ├── The worst risk is speculative</span><span data-s="3" class="fk">          ◆ differ</span><span data-s="2">
+    └── If careful labs slow, others lead</span><span data-s="3" class="fk">      ◆ differ</span><span data-s="3" class="fk">
+
+? Both views turn on two points: how big the risk
+  is, and whether the race can be slowed at all.</span><span data-s="4" class="you">
+
+&gt; Keep the first. Change "together" to "only with
+  China at the table".</span></pre>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="wrap two">
+  <div class="stack">
+    <p class="sec-tag">the same shape makes a plan</p>
+    <h2>Put a goal at the top instead of a question.</h2>
+    <div class="body"><p>Underneath it go what has to be true, what's in the way, and what to do. Teams use the same tree to plan together, and can see who said each part.</p></div>
+  </div>
+  <div class="tree" style="align-self:center">
+    <div class="node l0">
+      <div class="label">Hold a public evening on AI pace in March<span class="tag">goal</span></div>
+      <span class="br" aria-hidden="true"><i class="t"></i><i class="s"></i><i class="m"></i><i class="s"></i><i class="b"></i></span>
+      <div class="kids">
+        <div class="leaf l1">People from both views come<span class="tag">must be true</span></div>
+        <div class="leaf l1">Nobody owns the invitations yet<span class="tag">in the way</span></div>
+        <div class="leaf l1">Ask two speakers this week<span class="tag">do next</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="status"><div class="wrap">
+  <p class="sec-tag">today and next</p>
+  <div class="tn">
+    <div><h3>today</h3><ul><li>A skill for Claude Code, Codex and other agents, or one file pasted into any AI chat.</li><li>It drafts trees from what you say, asks what they rest on, and keeps who said what.</li><li>We use it on our own work.</li></ul></div>
+    <div><h3>next</h3><ul><li>Point it at a pile of posts and get back each position and where they fork.</li><li>Others answering, branch by branch, in one shared tree.</li><li>A hosted route with nothing to install.</li></ul></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span class="brand"><svg class="mark"><use href="#mk"/></svg>Reason Commons</span>
+  <span>Rufus Pollock and David Joseph · the Guide: how the Logical Thinking Process works · updates by email</span>
+</div></footer>
+
+<script>
+document.documentElement.classList.add('js');
+const scenes=[...document.querySelectorAll('.scene')], parts=[...document.querySelectorAll('.ascii [data-s]')], no=document.getElementById('stepno');
+function show(n){scenes.forEach(s=>s.classList.toggle('on',+s.dataset.step===n));parts.forEach(p=>p.classList.toggle('off',+p.dataset.s>n));no.textContent='step '+n+' of 4'}
+if('IntersectionObserver' in window && matchMedia('(min-width:901px)').matches){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)show(+e.target.dataset.step)}),{rootMargin:'-45% 0px -45% 0px'});
+  scenes.forEach(s=>io.observe(s));
+  const st=document.getElementById('try').getBoundingClientRect();
+  if(st.top>innerHeight) show(4);
+}
+document.getElementById('copy').addEventListener('click',e=>{const t=document.getElementById('cmd').textContent;const b=e.currentTarget;
+  navigator.clipboard.writeText(t).then(()=>{b.textContent='copied'},()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('cmd'));const s=getSelection();s.removeAllRanges();s.addRange(r)})});
+</script>
