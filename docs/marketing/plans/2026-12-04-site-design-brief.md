@@ -41,7 +41,7 @@ Rufus's own words to hold on to (2026-12-04):
 
 Read [design-system/README.md](../design-system/README.md). From October:
 
-- **Living brief artifact:** https://claude.ai/artifact/WT5jZpKEEC2BkVJnMSRH2m (before shots, a mood board, three directions, six marks). **Republish to this URL**, adding December sections at the top; keep the October material below as history.
+- **Living brief artifact:** https://claude.ai/artifact/WT5jZpKEEC2BkVJnMSRH2m (before shots, a mood board, three directions, six marks). **Republish to this URL** with the December work only; take the October sections off the page (they stay in the artifact's old versions). The October brand is retired: see `docs/marketing/brand/archive/`, and don't draw on it.
 - Three October full-page directions were set aside as "too standard" and premature.
 - Logo shortlist: options 1, 4 and 6 (6 for its simplicity).
 - Rufus asked for one direction in IBM Plex Mono + Newsreader (the Way Into AI fonts) with different colours, and for a more technical vibe.
