@@ -24,20 +24,20 @@ Better discussions come first: see what you think and where you differ. Better p
 
 The long form is the vision post, [The thinking tool most of us never meet](2026-12-04-post-draft-thinking-tool.md). It builds on Rufus's July post *We argue badly, and nothing accumulates* (`website/blog/how-we-can-argue-better-with-claim-trees.md`). In one breath:
 
-Smart people discuss things for years, AI for example, and rarely say where they actually differ, so the discussion goes round instead of forward. There is an old, proven way through: write each position out as a tree, with the claim or question at the top and what it rests on underneath, so the fork shows and you can point at it. It never spread because holding a tree in your head is hard and paying someone to hold it is expensive. AI removes both: it drafts the tree from what you say, holds it, and pushes back, while you decide what stands. You can hand your tree to others and they answer branch by branch; a team can put a goal at the top and plan from it. Today it is a skill for your AI agent; reading a pile of posts into a tree is next.
+We often talk past each other, online, in teams and even in our own heads: we don't see where we agree, where we differ or what lies underneath, so we don't move forward. There is an old, proven way through: lay a view out as a tree, the claim or question at the top and the reasoning underneath, so you can see it and explore it. It never spread because it took an expensive expert to build and hold. AI changes that: it drafts the tree from what you say, holds it and pushes back, while you decide what stands. Once you have a tree you can read new sources against it and build on it instead of starting again. Use it today for your own thinking and with your team. (Revised with Rufus, 2026-12-04, evening.)
 
 ### The six ideas in short
 
 1. **Trees work.** A claim, question or goal at the top and what it rests on underneath, each piece with its own place. Question trees, thesis trees and the Logical Thinking Process (the most thorough form) are all in scope.
 2. **They never spread, because of a loop:** hard to hold in your head and costly to buy → nobody used them → nobody knew about them → nobody made them easier.
 3. **AI breaks the loop.** It drafts the trees, holds them, keeps them current and pushes back. People decide.
-4. **Trees are for sharing.** Hand your tree to someone and they answer in it, so disagreement lands on a branch and discussion builds. Next: reading existing discourse (posts, papers, forums) onto the tree; the annotation demo shows the idea.
-5. **Two payoffs:** better discussions (where we differ and why) and better plans (what we do, for teams).
+4. **A tree keeps growing.** Once you have one you can read a new paper or post against it, keep its history and who said what, and build on it next time instead of starting again. Reading a whole pile of discourse onto a tree is next; the annotation demo shows the idea. (Was "trees are for sharing": Rufus doesn't buy "send your tree to someone you disagree with"; people use it for their own thinking and their own team.)
+5. **Two payoffs, useful now:** better discussions (where we agree, where we differ and why) and better plans (what we do), for your own thinking and your small team.
 6. **It's real:** skills you can install today.
 
 ### Who it's for
 
-Primary: the person who takes part in public discussion about things that matter, AI above all, and wants to know where they actually differ from the other side. Second: teams and organisers planning together. Full table: [personas and value propositions](2026-12-04-personas.md).
+Primary: anyone who keeps discussing something that matters (AI, climate, a decision at work) and wants to see where views agree and differ and what lies underneath, for their own thinking or with a small team. AI is the lead example, not the boundary. Second: teams and organisers planning together. Full table: [personas and value propositions](2026-12-04-personas.md).
 
 ### Status in one table
 
@@ -46,6 +46,7 @@ Primary: the person who takes part in public discussion about things that matter
 | **Today** | A skill (`ltp`, and the draft-first `ltp-v2`) for Claude Code, Codex and other agents that support `SKILL.md` skills; or paste the skill file into any AI chat, which works with less. It drafts trees from what you say, pushes back, keeps who said what and records only what people accept. We use it on our own work, plus one outside session. |
 | **Demo** | The [annotation demo](../../../website/claim-tree-annotation-demo/index.html): a tree for "Can the world switch to clean energy in time?" with three reports read against it. |
 | **Next** | Pointing it at a pile of posts and getting back each position and where they fork; others answering in a shared tree. Say "next", not "you can". |
+| **Where status goes** | On feature pages and posts, at the feature. Not as a today/next block on the home page (Rufus, 2026-12-04). |
 | **Out of the story** | Checking expectations against results (funder pages only). |
 
 ### Tone

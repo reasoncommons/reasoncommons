@@ -1,40 +1,44 @@
 ---
 title: Home page outline (relaunch, story-first)
 created: 2026-12-04
-status: draft for Rufus; v2, story-first; Fable draft, revised after critique. Replaces the skill-first v1 (in git history).
+status: v3 for Rufus, skeleton only. Fable drafted three skeletons from a blank slate; this is the recommended one, revised after critique. v1 (skill-first) and v2 (rejected) are in git history.
 ---
 
 # Home page outline
 
-The home page tells the story of the [vision post](2026-12-04-post-draft-thinking-tool.md) in short, and ends on the commons. The skill's offer lives on [/skill](2026-12-04-site-map.md). DataDeck-simple: one idea per section, real examples only, every tree small (a question, three or four branches, the difference marked), depth one click away. Gentle words: view, question, thesis, discussion.
+The home page tells the story in [brand.md](brand.md), in the order of its six ideas. It is not about the skill: that is on the [skills page](2026-12-04-skills-page-outline.md). No today/next block and no commons section: the commons gets its own page later. DataDeck-simple: one idea per section, small trees, depth one click away. Gentle words: view, question, thesis, discussion, explore.
+
+## The spine
+
+We talk past each other and don't move forward. A tree shows what lies underneath, where we agree and where we differ. It used to take an expensive expert; AI changes that. Once you have a tree it keeps growing. Use it now, on your own thinking and with your team.
 
 ## Hero
 
 - **Line:** Have better discussions. Make better plans.
-- **Under it:** People discuss AI for years and rarely say where they actually differ. Reason Commons helps you see where, and work from there.
-- No buttons and no visual: the first tree is the next thing on the page.
+- **Under it (draft):** We often talk past each other and never see where we agree, where we differ or why. Reason Commons uses your AI to lay out what each view rests on, so you can explore it.
+- **Visual:** a small tree that draws itself once: a question, three branches, one branch marked where views part; then it holds. Fallback if the animation is fiddly: a still, Diderot-style picture of a tree of knowledge.
+- **Link:** "See how it works ↓". No buttons.
 
 ## Sections
 
-1. **Where do you differ?** If you can't name the fork, you can't make progress on it. Visual: the post's sketch, two three-line trees side by side ("AI is likely to go badly" / "AI is likely to go well"), the shared first branch greyed, the two forks marked; labelled "illustrative, much simplified". Then one line, "Here's a real one", linking to Rufus's Q2 tree, *Risk and pace*, at wisdomandai.org/paper/question-trees.
-2. **It works, and almost nobody uses it.** Trees are old and proven (consultants, Barbara Minto, Eli Goldratt), and they never spread: hard to hold in your head, costly to pay someone to hold, so nobody used them, so nobody made them easier. Visual: the loop as four short phrases in a circle. Link to the Guide for the method (named only in the link).
-3. **What AI changes.** AI drafts the tree from what you say, holds it as it changes and pushes back; you decide what stands. **The one section with the sticky side-by-side illustration:** on the left, the input; on the right, the tree building as you scroll. Example: the AI appendix of the annotation demo. A claim from the AI discussion ("if anyone builds superhuman AI, everyone dies") becomes a question with four branches; then a real source (METR's May 2026 risk report) is read against it, that last step labelled demo. Plain words only, no method labels on screen.
-4. **Hand it over.** A tree is for sharing: send the tree, not the thread, and the other person answers branch by branch, so a disagreement stays on the branch it turns on. Two sentences on how Rufus and David run this project this way. No link to our own commons from here (too dense for a newcomer). Status: today a shared file; others answering in one hosted tree is next.
-5. **The same shape makes a plan.** Put a goal at the top instead of a question: what has to be true, what's in the way, what to do. Example: on 24 October 2026 Leo Hyams (Cape Institute for Safe AI) worked with the skill, Rufus facilitating, and in one evening drew a goal tree for "the world adapts well to AI", red-teamed twice. Show its goal and first branches once we have the session record; until then one sentence, no visual.
-6. **Today, and next.** Today: a skill for Claude Code, Codex and similar agents, used on our own project. Demo: reading sources against a tree. Next: pointing it at a pile of posts; others answering in one shared tree; a hosted route with nothing to install. **The invitation sits here:** "Try it on one discussion you keep having, then send the tree to the person you keep having it with." One link to /skill, no install command. A second line: get in touch and we'll draw the first tree with you (a working email).
-7. **Towards a commons.** The trees people make can be published, connected and built on, so a group's thinking builds up instead of starting again. Three sentences, no visual, no link until `/commons` exists.
+1. **Go deeper than the headline.** A discussion stuck at "should we stop AI?" has nothing underneath. A tree puts the question at the top and the reasoning below, so you can see where views agree, where they part and why. *This is where one sticky tree starts and carries through sections 1–3:* frame one is the headline claim alone ("if anyone builds superhuman AI, everyone dies"); frame two, the same claim as a question ("Would advanced AI cause human extinction?") with four questions underneath, one marked where views part. Labelled illustration; from the annotation demo's AI appendix.
+2. **This used to take an expert; now your AI does it.** Trees are old and proven (consultants, Barbara Minto, Eli Goldratt) and never spread: hard to hold in your head, expensive to pay someone to hold. AI drafts the tree from what you say, holds it and pushes back; you decide what stands, and it keeps who said what. Same sticky tree, frame three: a line from you, one pushback, a branch changed. (Taken from a real skill run on this question before build; until then, labelled illustration.)
+3. **Once you have a tree, it keeps growing.** Read a new paper or post against it, keep its history, build on it next time instead of starting again. Same sticky tree, frame four: METR's May 2026 risk report attached to one branch (supports access and autonomy; limits robustness). Labelled demo, linking to the annotation demo and the talk.
+4. **Any question, yours or your team's.** It works on whatever you keep discussing: a public question, what you think yourself, a team's goal. Visual: three small roots side by side: the AI question, "Can the world switch to clean energy in time?" (the demo's main tree) and a goal at the top for a team plan.
+5. **Try it.** The one call to action: an example prompt to copy, and "Get the skills" → the skills page. A second line: read the long version (the vision post).
 
-**Footer.** The method named, with the Guide; Rufus and David; the email sign-up (today it sits in the page body, so it moves here explicitly); Glossary, Changelog, Demos.
+**Footer.** The method named, with the Guide; Rufus and David; the email sign-up (moved here from the page body); Glossary, Changelog, Demos.
 
-## Choices
+## The other two skeletons (not recommended)
 
-- Seven sections, down from eight in Fable's draft and nine in v1. Planning keeps its own short section because it is half the line.
-- The sticky illustration uses the AI example rather than the ltp-v2 garden transcript. The garden run moves to /skill, where its method labels (CSF, the stage bar) are less of a problem.
-- No invented opposing tree beside Rufus's: the post's sketch shows the fork, the real tree is one click away.
-- Kept off the home page: install commands, buttons, our own commons demo, "Every claim gets its own place" (too close to the retired line).
-- "Where do you come off?" is gone (Rufus: "a very weird name"); the post's own use of it should soften too.
+- **B, AI first:** opens on "a proven way to think through hard questions used to need an expensive consultant; now the AI you already use can do it", with a Diderot engraving in the hero; the problem comes second. Strong on "AI is the game changer", but reads like every 2026 AI product and the problem lands softly.
+- **C, one question all the way down:** a single sticky tree runs the whole page, from headline to annotated record, with the story told beside each frame. Shows rather than tells, but one AI example throughout reads as an AI-safety tool, and a page-long build is costly on phones.
 
-## Needed
+The recommendation is A (problem first, following the six ideas) with C's sticky tree carried through its middle, which keeps the page to five sections.
 
-- Leo's 24 October session record, to show his goal and first branches (section 5).
-- A contact email for section 6 and /about.
+## Open
+
+- A real skill run on the AI question, for frame three (a short session with `ltp-v2`).
+- Leo's 24 October record, if a team-plan example with a name is wanted in section 4.
+- The example prompt for section 5, tested to produce a small first tree.
+- Whether "we'll draw the first tree with you" is offered (it commits Rufus's time and needs a contact email).
