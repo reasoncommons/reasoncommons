@@ -23,7 +23,7 @@ The build follows the published ltp-v2 garden run ([transcripts](../../../websit
 4. **When two needs pull apart.** It lays out the two sides, names the assumption underneath and suggests one step. Stage: "hand jobs over" against "keep standards", the assumption, then the step (a short checklist of what good looks like, handed over with each job).
 5. **Kept for next time.** Who said what and what is assumed, saved to a plain file in your project. Stage: the step and the line `ltp/reason-commons.yaml · saved`.
 6. **Three skills.** Short cards, no stage:
-   - **ltp-v2:** drafts first, a few branches, plain ASCII, one step at a time; what this page showed. Marked experimental (it is today) unless Rufus drops the label; runs alongside `ltp`.
+   - **ltp-v2:** drafts first, a few branches, plain ASCII, one step at a time; what this page showed. The default (Rufus, 2026-12-04: "not experimental, it's my default"); drop the "experimental" label in `skills/README.md` when the site ships. Runs alongside `ltp`.
    - **ltp:** the full Logical Thinking Process, asking before drafting; link to the Guide.
    - **tree-render:** draws a nested list as a finished diagram in five styles, for a post or a slide (`npx skills add reasoncommons/tree-render`; needs Node 20). One image: the five-style strip.
    - A line: question and thesis trees work in conversation today; a skill of their own is next.

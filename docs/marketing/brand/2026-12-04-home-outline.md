@@ -1,7 +1,7 @@
 ---
 title: Home page outline (relaunch, story-first)
 created: 2026-12-04
-status: v3 for Rufus, skeleton only. Fable drafted three skeletons from a blank slate; this is the recommended one, revised after critique. v1 (skill-first) and v2 (rejected) are in git history.
+status: v3 for Rufus, skeleton only. Update (4 Dec, evening): Rufus leans to B (method first); both are mocked up crudely at https://claude.ai/artifact/Rvby9kWG37J69prwdFXjnc. B's hero draws on the early Foresight story: "There is a method for reasoning on hard problems … used in industry for decades, but rarely beyond, because the graphs are laborious to build and keep up. AI changes that." Fable drafted three skeletons from a blank slate; this is the recommended one, revised after critique. v1 (skill-first) and v2 (rejected) are in git history.
 ---
 
 # Home page outline
