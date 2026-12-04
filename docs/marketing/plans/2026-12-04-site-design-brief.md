@@ -104,7 +104,7 @@ Private until shared from each page's Share menu. Republish to the same URL rath
 - Don't use the words "issue tree(s)" in site copy until the coordinator changes the rule (`reasoncommons-ffm.2`); describe question trees plainly.
 - The method (Logical Thinking Process) named only where the site explains how it works.
 - Gentle words: thesis, question, discussion, view; not argument, debate, attack.
-- Status honesty: today / next on every claim. Next: pointing it at a pile of posts; others answering in one shared tree; a hosted no-install route.
+- Status honesty: never present "next" as built; label demos and illustrations. Status sits at the feature on feature pages and posts, not as a today/next block on the home page. Next: pointing it at a pile of posts; others answering in one shared tree; a hosted no-install route.
 
 ## Process (skill `designing-look-and-feel`, in order)
 
@@ -121,6 +121,6 @@ Fonts in artifacts load only from Google Fonts (no Iosevka; use Plex Mono or Jet
 
 ## Open
 
-- Rufus's own AI tree with points of difference marked (`91c.14`): build from the Q2 tree plus an opposing tree.
+- Rufus's own AI tree (`91c.14`): no longer needed for the home page, which uses the annotation demo's simple question tree; keep for a later post.
 - Whether the new vision post replaces or follows the July post *We argue badly, and nothing accumulates* (recommend: follow it, linking back).
 - The skill's wording is LTP-only; the site will talk about question and thesis trees too.
