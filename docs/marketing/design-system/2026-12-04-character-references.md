@@ -1,7 +1,7 @@
 ---
 title: Character references (options for Rufus)
 created: 2026-12-04
-status: options, not yet reacted to; Fable brainstorm. Facts are from Fable's knowledge and must be checked (and an image found) before anything goes on the board.
+status: Fable brainstorm; checked and turned into the character board on the living brief, 2026-12-04 (awaiting Rufus's reaction). Corrections, credits and cuts are in 2026-12-04-character-board/CREDITS.md.
 ---
 
 # Character references
