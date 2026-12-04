@@ -33,7 +33,7 @@ Session paused here; pick up in fresh sessions from the beads below.
 | Brand | [brand.md](../brand/brand.md) on main (narrative and positioning merged, core plus appendices). Still under discussion: it reads like About-page material and the proposition is not yet distilled. |
 | Proposition | Pain is clear: debates don't go anywhere, discussions don't accumulate, collaboration fractures. Candidate essences: *Make discussion add up* (lean), *Debates that go somewhere*, *A proven way to think together, now as easy as talking*. Trees and the 40-year LTP tradition are the proof, not the promise. |
 | Classic brand narrative | Mostly missing: primary audience, vision (a transformation of how we think together, in groups, organisations and maybe at larger scale), mission, values. |
-| IA and pages | [ia.md](../brand/ia.md) and [pages.md](../brand/pages.md) drafted 2026-10-18. They predate the commons and demo work on the site (PRs #110–#123), so revisit them. |
+| IA and pages | [ia.md](../brand/archive/ia.md) and [pages.md](../brand/archive/pages.md) drafted 2026-10-18. They predate the commons and demo work on the site (PRs #110–#123), so revisit them. |
 | Look and feel | First three directions rejected as standard; feel comes first. See [design-system/README.md](../design-system/README.md) for candidates, logo shortlist and links. |
 | Process | Draft skill `designing-look-and-feel` in `life-itself/skills`: feel, mood board, 2–3 hero-only directions and logo on one living page, then full pages, then preview. |
 
