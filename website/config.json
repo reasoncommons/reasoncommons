@@ -5,31 +5,19 @@
   "favicon": "🌳",
   "logo": "🌳",
   "nav": {
-    "title": "Reason Commons",
+    "title": "Reason Commons · trees of thought",
     "links": [
       {
-        "name": "Introduction",
-        "href": "/explainers"
-      },
-      {
-        "name": "Demos",
-        "href": "/demos"
+        "name": "Skills",
+        "href": "/skills"
       },
       {
         "name": "Guide",
         "href": "/ltp"
       },
       {
-        "name": "Glossary",
-        "href": "/glossary"
-      },
-      {
         "name": "Blog",
         "href": "/blog"
-      },
-      {
-        "name": "Changelog",
-        "href": "/changelog"
       },
       {
         "name": "About",

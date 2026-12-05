@@ -1,48 +1,207 @@
 ---
+title: Reason Commons
+description: Have better discussions. Make better plans. A proven way to think through hard questions, laying the reasoning out as a tree, brought to the AI you already use.
+layout: plain
+showToc: false
+showSidebar: false
 created: 2026-06-06
-status: in-progress
 ---
 
-# Reason Commons
-
-<div class="rc-hero">
-<p class="rc-h1">A better way to think together — and to act on it.</p>
-<p class="rc-lede">Talk a goal, a problem or a plan through with an AI, alone or as a group, and come away with a shared picture of what you are trying to achieve, what stands in the way and what you will do about it. Every contribution keeps its author's name, nothing counts as agreed until people accept it, and the next conversation starts where the last one ended. The point is that our thinking should accumulate.</p>
-<p class="rc-cta-row"><a class="btn-primary btn-primary-lg" href="/explainers">Read the series</a> <a class="btn-secondary" href="/skills">Try the skill</a></p>
-<p class="rc-note">There's no app to sign up for: it runs as a skill in Claude Code, Codex and similar agents.</p>
+<div class="rch">
+<div class="rch-hero">
+<p class="rch-label">Skills for Claude and Codex · updated 5 Dec 2026</p>
+<h1 class="rch-h1"><span>Have better discussions.</span> <span>Make better plans.</span></h1>
+<p class="rch-lede">There is a proven way to think through hard questions: lay out the reasoning as a tree. Industry has used it for decades, but rarely anyone else, because the trees took an expert to build and keep up. AI changes that.</p>
+<p class="rch-lede rch-lede-2">Reason Commons brings the method to the AI you already use.</p>
+<p class="rch-down"><a href="#how">See how it works ↓</a></p>
 </div>
-
-[Read a commons](/demos/reason-commons-in-use/index.html): a shared goal and the reasoning built around it, laid out so anyone can follow it. Ours, the accepted reasoning behind Reason Commons itself, sits beside a clearly labelled fictional example that shows everything a commons can hold, from disagreements to what happened when a change was tried.
-
-On the questions that matter most, we generate plenty of heat and not much light. There is real discussion — on the forum, in long documents, in calls — but it repeats, it scatters, and it doesn't build; you can't point at a 200,000-word strategy and improve one sentence of it. We never build the cathedral, we just make a bigger mess. Trees are a way out: break a goal into the parts it actually rests on, so the whole and the parts stay connected and you can see how a single step — or a single objection — bears on what you're trying to do. Then the hard part, getting freeform discussion connected back to the tree without anyone doing tedious filing. It has to be close to effortless or it won't happen, and AI is what makes that possible now.
-
-<div class="rc-cards rc-cards-2">
-<a class="rc-card" href="/explainers"><span class="rc-card-title">The idea</span><p>Lay out what a goal rests on, what stands in its way and what to do about it, with the whole and the parts kept connected.</p></a>
-<a class="rc-card" href="/about"><span class="rc-card-title">The AI tooling we're building</span><p>AI drafts and revises the trees as you talk, keeps each contribution's author, and proposes changes that only people can accept.</p></a>
-<a class="rc-card rc-card-wide" href="/skills"><span class="rc-card-title">Try it</span><p>Install the ltp skill in Claude Code or Codex and talk a real problem through, alone or with your group.</p></a>
+<div class="rch-plate">
+<p class="rch-label">Trees of thought</p>
+<h2 class="rch-h2">A tree is one of the oldest pictures of thought: one trunk, many branches, everything connected.</h2>
+<img src="/images/home/cohoon-tree-of-life.jpg" width="1138" height="698" alt="A painted tree with green leaves and round red and green fruit: Hannah Cohoon's Tree of Life, 1854." />
+<p class="rch-label rch-credit">The Tree of Life · Hannah Cohoon, 1854</p>
 </div>
-
-## Start here — the three-part series
-
-The way in is a short scrolling series: [why fixes don't stick](/explainers/01-bottleneck/index.html), [why reasoning has to be made visible](/explainers/02-thinking-made-visible/index.html), and [the forty-year-old method that connects them](/explainers/03-five-shapes/index.html). Then watch the method meet a real movement's strategy in [The Forum Doesn't Remember](/explainers/second-renaissance-plain/). Full contents on [the series page](/explainers).
-
-<p class="rc-eyebrow">Demos &amp; experiments — rough, unfinished, illustrative</p>
-
-<div class="rc-cards rc-cards-2">
-<a class="rc-card" href="/talk/2r-research-group/slides.html"><span class="rc-card-tag">Talk</span><span class="rc-card-title">A talk that performs the method</span><p>Five acts; the audience experiences the process before hearing its name.</p></a>
+<div class="rch-section" id="how">
+<p class="rch-label">Where it comes from</p>
+<h2 class="rch-h2">An old tool that never spread</h2>
+<p class="rch-body">For sixty years, people whose job is hard problems have drawn them as trees: the question at the top, and under it the smaller questions it depends on.</p>
+<div class="rch-row">
+<div class="rch-row-text">
+<p class="rch-label">From the 1960s</p>
+<h3 class="rch-h3">Barbara Minto, at McKinsey</h3>
+<p class="rch-body">She taught consultants to set out an argument as a pyramid, with each point resting on the ones beneath it. Her way of writing is still how consulting firms train people to think.</p>
 </div>
-
-## The method underneath
-
-The rigour comes from the [Logical Thinking Process](/ltp) (LTP), part of the Theory of Constraints — a way of laying out a goal, the things blocking it, and the change that gets past them. Our [Guide](/ltp) is a plain-language introduction, with a [reading list](/library) if you want the books.
-
-## About
-
-Reason Commons is a collaboration between **Rufus Pollock** and **David Joseph**. It has three strands: building the AI **tooling**; working with **communities** that already reason hard in public, starting with AI safety and governance, then effective altruism and climate; and trying it out in **Second Renaissance**, which Rufus co-founded. [More about the project and the people →](/about)
-
-<div class="rc-foot">
-<h2>Stay in touch</h2>
-<p>Occasional updates as the tooling and the writing develop — monthly at most.</p>
+<div class="rch-row-pic"><img src="/images/home/minto.jpg" alt="Barbara Minto, smiling, seated in a grey check jacket." loading="lazy" /></div>
+</div>
+<div class="rch-row">
+<div class="rch-row-text">
+<p class="rch-label">From the 1980s</p>
+<h3 class="rch-h3">Eli Goldratt</h3>
+<p class="rch-body">A physicist who went into factories and built a full method for finding what really stands in the way, and what to do about it. His trees link a goal, what blocks it and the change that gets past it.</p>
+</div>
+<div class="rch-row-pic"><img src="/images/home/goldratt.jpg" alt="Eli Goldratt, in a white shirt." loading="lazy" /></div>
+</div>
+<div class="rch-row">
+<div class="rch-row-text">
+<p class="rch-label">Since then</p>
+<h3 class="rch-h3">Big companies, and few others</h3>
+<p class="rch-body">A tree takes an expert with time and patience to build and keep up. So the method stayed with those who could pay for one: a firm reorganising, or a factory fixing its production line.</p>
+</div>
+<div class="rch-row-pic"><img src="/images/home/mckinsey.jpg" alt="About thirty-five men in suits standing outside a brick building: McKinsey colleagues at a conference in 1944." loading="lazy" /><p class="rch-label">McKinsey colleagues at a firm conference, 1944</p></div>
+</div>
+<div class="rch-row rch-row-plain">
+<div class="rch-row-text">
+<h3 class="rch-h3">What a tree shows</h3>
+<p class="rch-body">You see what a question depends on, where you agree and where you differ. Then you can go to the branch that matters instead of going round the headline.</p>
+<p class="rch-links"><a href="/ltp">How the method works, in the Guide →</a></p>
+</div>
+<div class="rch-row-fig">
+<div class="rch-tree">
+<div class="q">How fast should we go with AI?</div>
+<div>├─ What could go wrong? <b class="d">◆</b></div>
+<div>├─ What do we gain by going faster? <b class="d">◆</b></div>
+<div>└─ Who decides, and how? <b class="o">○</b></div>
+</div>
+<p class="rch-label"><b class="d">◆</b> views differ · ○ open · an illustration</p>
+</div>
+</div>
+</div>
+<div class="rch-section">
+<p class="rch-label">What's new</p>
+<h2 class="rch-h2">What AI changes</h2>
+<p class="rch-body">You no longer need the expert. You talk, and your AI drafts the tree and keeps it. You do the reasoning and decide what stands.</p>
+<div class="rch-row">
+<div class="rch-row-text">
+<p class="rch-step"><b>1</b> Say it out loud, however rough</p>
+<p class="rch-body">Dictate what is on your mind, or point it at a document.</p>
+</div>
+<div class="rch-row-fig">
+<p class="rch-label">You say</p>
+<div class="rch-say">
+<p>“I keep going round on AI. Could it actually be bad for us? Some people say it will get out of control. Others say we would just switch it off. I don't know what I think.”</p>
+<p class="rch-or">or: “Read this report and lay out its argument.”</p>
+</div>
+</div>
+</div>
+<div class="rch-row">
+<div class="rch-row-text">
+<p class="rch-step"><b>2</b> It drafts the tree</p>
+<p class="rch-body">A first tree comes back in seconds, in plain text in your chat.</p>
+</div>
+<div class="rch-row-fig">
+<p class="rch-label">It drafts</p>
+<div class="rch-tree">
+<div class="q">Could advanced AI be bad for humanity?</div>
+<div>├─ Could it gain dangerous abilities?</div>
+<div>├─ Would it act against what we want? <b class="d">◆</b></div>
+<div>├─ Would we hand it control? <b class="d">◆</b></div>
+<div>└─ Could we notice and stop it?</div>
+</div>
+</div>
+</div>
+<div class="rch-row">
+<div class="rch-row-text">
+<p class="rch-step"><b>3</b> It asks, and you decide</p>
+<p class="rch-body">Where something is unclear it asks what you mean. Nothing changes until you say so.</p>
+</div>
+<div class="rch-row-fig">
+<p class="rch-label">It asks, you decide</p>
+<div class="rch-tree">
+<div class="ai">AI: By “bad”, do you mean people misusing it, or AI acting on its own?</div>
+<div class="you">You: Both. Keep them apart.</div>
+<div class="q">Could advanced AI be bad for humanity?</div>
+<div>├─ Through people misusing it? <b class="o">○</b></div>
+<div>└─ Through AI acting on its own?</div>
+<div class="i1">├─ Could it gain dangerous abilities?</div>
+<div class="i1">├─ Would it act against what we want? <b class="d">◆</b></div>
+<div class="i1">├─ Would we hand it control? <b class="d">◆</b></div>
+<div class="i1">└─ Could we notice and stop it?</div>
+</div>
+</div>
+</div>
+</div>
+<div class="rch-section">
+<p class="rch-label">Over time</p>
+<h2 class="rch-h2">Once you have a tree, it keeps growing</h2>
+<div class="rch-row">
+<div class="rch-row-text">
+<p class="rch-step"><b>4</b> New reading lands on the branch it bears on</p>
+<p class="rch-body">Read a new paper or post against it. Keep its history and who said what, and build on it next time instead of starting again.</p>
+<p class="rch-links"><a href="/claim-tree-annotation-demo/index.html">See a worked example →</a></p>
+</div>
+<div class="rch-row-fig">
+<p class="rch-label">Three weeks later</p>
+<div class="rch-tree">
+<div class="q">Could advanced AI be bad for humanity?</div>
+<div>├─ Through people misusing it? <b class="o">○</b></div>
+<div>└─ Through AI acting on its own?</div>
+<div class="i1">├─ Could it gain dangerous abilities?</div>
+<div class="i1">├─ Would it act against what we want? <b class="d">◆</b></div>
+<div class="i1">├─ Would we hand it control? <b class="d">◆</b></div>
+<div class="i1">│  + METR risk report, May 2026</div>
+<div class="i1">│  + supports: access and autonomy</div>
+<div class="i1">│  + limits: robustness</div>
+<div class="i1">└─ Could we notice and stop it?</div>
+</div>
+<p class="rch-label"><b class="d">◆</b> views differ · ○ open · an illustration</p>
+</div>
+</div>
+</div>
+<div class="rch-section">
+<p class="rch-label">Who it's for</p>
+<h2 class="rch-h2">For your own thinking, and your team's</h2>
+<p class="rch-body">A question you keep coming back to, a view you want to test, a goal your team is working toward: what has to be true, what's in the way, what to do.</p>
+<div class="rch-kinds">
+<div>
+<div class="rch-tree">
+<div class="q">Could advanced AI be bad for humanity?</div>
+<div>├─ dangerous abilities</div>
+<div>├─ what it wants <b class="d">◆</b></div>
+<div>├─ who is in control <b class="d">◆</b></div>
+<div>└─ can we stop it</div>
+</div>
+<p class="rch-label">A question you keep coming back to</p>
+</div>
+<div>
+<div class="rch-tree">
+<div class="q">Can the world switch to clean energy in time?</div>
+<div>├─ the technology</div>
+<div>├─ the build rate <b class="d">◆</b></div>
+<div>├─ the cost <b class="d">◆</b></div>
+<div>└─ the politics</div>
+</div>
+<p class="rch-label">A view you want to test</p>
+</div>
+<div>
+<div class="rch-tree">
+<div class="q">A garden the whole street looks after</div>
+<div>├─ a site we can use</div>
+<div>├─ people who turn up <b class="d">◆</b></div>
+<div>├─ water and tools</div>
+<div>└─ what's in the way <b class="o">○</b></div>
+</div>
+<p class="rch-label">A goal your team is working toward</p>
+</div>
+</div>
+</div>
+<div class="rch-section" id="try">
+<p class="rch-label">Start</p>
+<h2 class="rch-h2">Try it</h2>
+<p class="rch-body">Paste this into Claude, Codex or another AI agent, with your own question. It tells your AI to read our skill, then asks your question.</p>
+<div class="rch-prompt">
+<p>Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.</p>
+<p>I want to think through: (your question, however rough).</p>
+</div>
+</div>
+<p class="rch-cta"><a class="rch-go" href="/skills">Get the skills →</a> <span><a href="/motivation">The long version</a> · <a href="/blog">Blog</a></span></p>
+<div class="rch-foot">
+<div>
+<p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="/ltp">Read the Guide</a>.</p>
+<p>Made by Rufus Pollock and David Joseph. <a href="/about">About</a>.</p>
+<p class="rch-footnav"><a href="/glossary">Glossary</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Explainers</a></p>
+</div>
+<div>
+<p>Occasional updates, monthly at most.</p>
 <form className="rc-signup" method="post" action="https://mailer.lifeitself.org/interest/v1">
 <label htmlFor="reasoncommons-email">Email address</label>
 <div className="rc-signup-row"><input id="reasoncommons-email" type="email" name="email" autoComplete="email" required /> <button className="btn-secondary" type="submit">Get updates</button></div>
@@ -53,4 +212,6 @@ Reason Commons is a collaboration between **Rufus Pollock** and **David Joseph**
 <input type="hidden" name="source" value="https://reasoncommons.com/" />
 <p className="rc-signup-note">Get future updates from Reason Commons.</p>
 </form>
+</div>
+</div>
 </div>
