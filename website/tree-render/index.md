@@ -6,13 +6,11 @@ showToc: false
 
 # Tree render
 
-Turn a nested list into a clear tree diagram you can put in a report, a slide or a post. Paste the list, see the tree, download the picture. It runs in your browser: nothing to install, and nothing is uploaded.
-
-**[Open Tree render →](/tree-render/app.html)**
+<p><a href="/tree-render/app.html" style="font-family: var(--font-heading); font-size: 23px; font-weight: 500;">Open Tree render →</a></p>
 
 ![Before and after. Left: wordy notes as a nested bullet list. Right: the same argument drawn as a tree, the question on the left and five branches curving right to five short points, each opening with a bold lead.](/images/tree-render/hero-before-after.png)
 
-It is for trees of thought: a question and its answers, a claim and its reasons, a plan and its parts.
+It is for trees of thought: a question and its answers, a claim and its reasons, a plan and its parts. The picture is made to go in a report, a slide or a post.
 
 ## How to use it
 
