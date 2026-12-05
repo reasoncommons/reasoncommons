@@ -131,3 +131,10 @@ His words, lightly trimmed:
 - **Guide:** "the one thing is not centered. Everything seems to be left centered with a blank right column, but that could make sense."
 - **General pages:** "I don't know also what you have just for general pages which are just in the general Flowershow style. And what happens if we want a table of contents."
 - **Overall:** "This design system looks very close. Great job."
+
+## Rufus on draft 3 (2026-12-06)
+
+- **Keep the alternatives:** "it would have been nice to have kept the other logo alternatives around… that was quite useful to compare."
+- **Too symmetric:** "the original logo one option, there was a bit more character to the tree… now it's very, very symmetric."
+- **Copy the painting:** "there's also something so beautiful about the original 1854 one. There's like a patterning in the dots, in the red… the round parts on the tree, or even if you just look at the tree's shape… The fact it's got a bit of ground under it. I would be trying to copy that original image, but strip it back to being a logo."
+- **The rest:** "The rest looks perfect. And frankly, you could ship a lot of this already, but just sort out the logo."
