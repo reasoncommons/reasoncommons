@@ -3,7 +3,7 @@
    with the .rch- prefix dropped so mockup pages can share one file. */
 :root {
   --paper: #f6f6f3; --paper-2: #ecece7; --ink: #1c1c1a; --muted: #66665f; --rule: #d8d8d1;
-  --green: #2c6a3b; --red: #bf4426;
+  --green: #2c6a3b; --red: #b94124;
   --serif: "Literata", "Iowan Old Style", Palatino, Georgia, serif;
   --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -66,6 +66,7 @@ h3 { font-size: 23px; line-height: 1.25; }
 .portrait { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; filter: grayscale(1) contrast(1.03); }
 .plate { width: 100%; mix-blend-mode: multiply; }
 :root[data-theme="dark"] .plate { mix-blend-mode: normal; filter: brightness(0.9); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .plate { mix-blend-mode: normal; filter: brightness(0.9); } }
 .foot { padding: 36px 0 0; font-size: 14.5px; color: var(--muted); }
 .foot a { color: var(--muted); }
 .footnav { display: flex; flex-wrap: wrap; gap: 4px 18px; font-family: var(--mono); font-size: 12px; margin-top: 14px; }

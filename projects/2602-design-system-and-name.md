@@ -3,10 +3,11 @@ title: Design system and name
 description: Settle the name (Reason Commons or Trees of Thought), a logo that replaces the tree emoji, and a small design system of colours, type and page patterns.
 created: '2026-12-05'
 owner: rufus
-status: not-started
+status: in-progress
 tracker: beads
 workspace: ~/src/reasoncommons/reasoncommons
 status_notes:
+- "2026-12-05 — Design system draft 2 published for Rufus: https://claude.ai/artifact/PLobquWVBF1MCjQBzehVt4. Waiting on his pick of a logo direction and the name, and his reaction to the inner-page mockups."
 - "2026-12-05 — Colours and type exist in the shipped site theme. No logo yet. Name undecided. A second, wilder design direction has a board of ten sites with Rufus's reactions (Shantell Martin, Emergence, Dear Data, Works in Progress)."
 ---
 

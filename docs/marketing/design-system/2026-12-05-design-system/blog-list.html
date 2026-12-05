@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog · Reason Commons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
+<link rel="stylesheet" href="system.css">
+<style>
+/* Additions for the blog list (not yet in system.css). */
+.pagehead { padding: 56px 0 44px; }
+.pagehead h1 { margin: 0 0 16px; }
+.lead { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: end; padding: 0 0 64px; border-bottom: 1px solid var(--ink); }
+.lead > * { min-width: 0; }
+.lead img { width: 100%; }
+.lead h2 { font-size: clamp(28px, 3.4vw, 38px); line-height: 1.14; margin: 12px 0 14px; }
+.lead h2 a, .post h3 a { color: var(--ink); text-decoration: none; }
+.lead h2 a:hover, .post h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.links { font-family: var(--mono); font-size: 12.5px; margin-top: 18px; }
+/* A dated list: mono date in a left column, title and one line beside it. */
+.posts { max-width: 820px; padding-top: 28px; }
+.post { display: grid; grid-template-columns: 140px minmax(0, 640px); column-gap: 28px; align-items: baseline; padding: 24px 0; border-bottom: 1px solid var(--rule); }
+.post h3 { margin: 0 0 6px; }
+.post .sum { color: var(--muted); font-size: 16px; }
+@media (max-width: 820px) {
+  .pagehead { padding: 36px 0 28px; }
+  .lead { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-bottom: 40px; }
+  .posts { padding-top: 12px; }
+  .post { grid-template-columns: minmax(0, 1fr); row-gap: 6px; padding: 20px 0; }
+  .post h3 { font-size: 21px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="bar"><a class="name" href="#"><span><b>Reason Commons</b> · trees of thought</span></a><nav><a href="skills.html">Skills</a><a href="guide.html">Guide</a><a href="blog-list.html" aria-current="page">Blog</a><a href="#">About</a></nav></div>
+
+<div class="pagehead">
+<h1>Blog</h1>
+<p class="lede">Essays on how discussions and plans can go better, with worked examples.</p>
+</div>
+
+<div class="lead">
+<a href="blog-post.html"><img src="img/discussions-could-be-better-school-of-athens.jpg" width="1459" height="745" alt="Raphael's School of Athens: philosophers in groups under a great arch, talking, writing and listening."></a>
+<div>
+<p class="label">5 Dec 2026 · Rufus Pollock</p>
+<h2><a href="blog-post.html">Why our discussions could be better</a></h2>
+<p class="body">Two careful writers, three long essays on AI risk, and the one sentence that says what they actually differ on.</p>
+<p class="links"><a href="blog-post.html">Read the essay →</a></p>
+</div>
+</div>
+
+<div class="posts">
+<div class="post">
+<p class="label">16 Nov 2026</p>
+<div>
+<h3><a href="#">Drafting first vs asking first: two versions of one thinking skill</a></h3>
+<p class="sum">The same garden problem run through the original ltp skill and the new ltp-v2, and where each is stronger.</p>
+</div>
+</div>
+<div class="post">
+<p class="label">25 Oct 2026</p>
+<div>
+<h3><a href="#">AI and the problem of proliferating plausible reasoning</a></h3>
+<p class="sum">AI makes good arguments for anything nearly free; what's scarce now is reasoning a group can see, check and agree to rely on.</p>
+</div>
+</div>
+<div class="post">
+<p class="label">13 Oct 2026</p>
+<div>
+<h3><a href="#">Making work add up: using Reason Commons on itself</a></h3>
+<p class="sum">Tracing a lapse in our own practice to its root cause, and shipping the fix in a pull request that obeys it.</p>
+</div>
+</div>
+<div class="post">
+<p class="label">6 Jul 2026</p>
+<div>
+<h3><a href="#">Why don't people use issue trees, even when they help?</a></h3>
+<p class="sum">The barrier is psychological and organisational, not intellectual.</p>
+</div>
+</div>
+<div class="post">
+<p class="label">5 Jul 2026</p>
+<div>
+<h3><a href="#">We argue badly, and nothing accumulates. How could we do better?</a></h3>
+<p class="sum">A courtroom-grade standard for public reasoning, and why its time has come.</p>
+</div>
+</div>
+</div>
+
+<div class="foot">
+<p>Occasional updates, monthly at most. <a href="#">Get updates by email</a>.</p>
+<p>Made by Rufus Pollock and David Joseph. <a href="#">About</a>.</p>
+<p class="footnav"><a href="#">The long version</a> <a href="#">Glossary</a> <a href="#">Changelog</a> <a href="#">Demos</a> <a href="#">Explainers</a></p>
+</div>
+</div>
+</body>
+</html>

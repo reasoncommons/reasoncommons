@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills · Reason Commons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
+<link rel="stylesheet" href="system.css">
+<style>
+/* Additions for the skills page (not yet in system.css). */
+.hero h1 { max-width: 22ch; }
+.lede + .lede { margin-top: 12px; color: var(--ink); }
+.links { font-family: var(--mono); font-size: 12.5px; margin-top: 18px; }
+/* Two columns: words on the left, the thing itself on the right. As on the home page. */
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; padding: 36px 0; border-top: 1px solid var(--rule); }
+.row > * { min-width: 0; }
+.row.first { border-top: 0; padding-top: 12px; }
+.row:last-child { padding-bottom: 0; }
+.row.mid { align-items: center; padding-top: 20px; }
+.rows { margin-top: 32px; }
+.say + .body { margin-top: 16px; }
+.arrow { font-family: var(--serif); font-size: 19px; color: var(--muted); margin: 0 0 10px; }
+/* A command to run: one mono line with a muted $ in front. */
+.cmd { font-family: var(--mono); font-size: 13.5px; line-height: 1.65; background: var(--paper-2); border: 1px solid var(--rule); padding: 12px 16px; overflow-x: auto; white-space: nowrap; }
+.cmd::before { content: "$ "; color: var(--muted); }
+code { font-family: var(--mono); font-size: 0.88em; background: var(--paper-2); padding: 1px 5px; white-space: nowrap; }
+/* Two things side by side, a rule between them. */
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-top: 36px; border-top: 1px solid var(--ink); }
+.cols > div { min-width: 0; padding: 28px 0 4px; }
+.cols > div:first-child { padding-right: 44px; border-right: 1px solid var(--rule); }
+.cols > div:last-child { padding-left: 44px; }
+.cols h3 { margin: 0 0 12px; }
+.cols h3 code { font-size: 0.8em; background: none; padding: 0; color: var(--green); margin-right: 6px; }
+/* A short plain list of links. */
+.more { list-style: none; margin: 20px 0 0; padding: 0; max-width: 62ch; display: grid; gap: 10px; }
+.more a { font-family: var(--serif); font-size: 19px; font-weight: 500; color: var(--ink); text-decoration: none; }
+.more a:hover { color: var(--green); }
+@media (max-width: 820px) {
+  .row { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 28px 0; }
+  .cols { grid-template-columns: minmax(0, 1fr); }
+  .tree { font-size: 11.5px; }
+  .cols > div:first-child { padding-right: 0; border-right: 0; padding-bottom: 28px; border-bottom: 1px solid var(--rule); }
+  .cols > div:last-child { padding-left: 0; }
+  .cmd { font-size: 12px; padding: 10px 12px; white-space: normal; overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="bar"><a class="name" href="#"><span><b>Reason Commons</b> · trees of thought</span></a><nav><a href="skills.html" aria-current="page">Skills</a><a href="guide.html">Guide</a><a href="blog-list.html">Blog</a><a href="#">About</a></nav></div>
+
+<div class="hero">
+<p class="label">Skills · for Claude Code, Codex and similar agents</p>
+<h1>Think a question through as a tree, with the AI you already use.</h1>
+<p class="lede">A skill that helps people and groups work out what they are trying to achieve and what to do about it, in conversation with an AI agent, and keeps that reasoning so it builds up.</p>
+<p class="lede">You do not need to know the method underneath or prepare a document.</p>
+</div>
+
+<div class="section" id="get">
+<p class="label">What you get</p>
+<h2>Say it, however rough. Get a tree back.</h2>
+<div class="row first mid">
+<div>
+<div class="say">“I keep going round on this. Could we really do the same work in four days?”</div>
+<p class="body">Your AI lays out what the question depends on, and asks you one thing at a time. You see where people agree, where they differ and what is still open.</p>
+</div>
+<div>
+<div class="tree">
+<div class="q">Should we move to a four-day week?</div>
+<div>├─ Would the work still get done? <span class="d">◆ we differ</span></div>
+<div>├─ What would it cost us?</div>
+<div>├─ What would people do with the day?</div>
+<div>└─ How would we know it worked? <span class="o">○ open</span></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="section" id="try">
+<h2>Try it now, with nothing to install</h2>
+<p class="body">Paste this into Claude, Codex or another AI agent, with your own question. It tells your AI to read our skill, then asks your question.</p>
+<div class="prompt" style="margin-top:24px">
+<p>Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.</p>
+<p>I want to think through: (your question, however rough).</p>
+</div>
+<p class="body" style="margin-top:20px">You can begin with a goal, a problem, a conflict, a proposed change, an obstacle or a sequence of actions.</p>
+</div>
+
+<div class="section" id="install">
+<p class="label">Three steps</p>
+<h2>Install it</h2>
+<p class="body">Installing is the best option: your agent then has the whole skill to hand, and keeps your tree in a file you can come back to.</p>
+<div class="rows">
+<div class="row first">
+<div>
+<p class="step"><b>1</b> Add the skill to your agent</p>
+<p class="body">Run one command in a terminal. It asks which agents to install the skill into.</p>
+</div>
+<div>
+<div class="cmd">npx skills add reasoncommons/reasoncommons -s ltp</div>
+</div>
+</div>
+<div class="row">
+<div>
+<p class="step"><b>2</b> Start a conversation</p>
+<p class="body">Open your agent in a folder of your choice and say something like this. The agent notes what is said and keeps each person's name with their ideas.</p>
+</div>
+<div>
+<div class="prompt">
+<p>Use the ltp skill to help me think through why customer quotes are late. My name is Alice.</p>
+</div>
+</div>
+</div>
+<div class="row">
+<div>
+<p class="step"><b>3</b> Come back to it</p>
+<p class="body">Open the same folder later and pick up where you stopped. For a group, name people as they contribute; the skill does not guess who spoke.</p>
+</div>
+<div>
+<div class="prompt">
+<p>Use the ltp skill and resume from reason-commons.yaml. Show me the most useful unfinished reasoning to work on next.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="section" id="skills">
+<p class="label">Two skills</p>
+<h2>One asks first. One drafts first.</h2>
+<p class="body">Both help you work out what you are trying to achieve, what is in the way and what to do about it. Pick by how you like to work.</p>
+<div class="cols">
+<div>
+<h3><code>ltp</code> Asks, then records your answer</h3>
+<p class="body">Helps people work through a goal or problem in conversation and turn it into agreed next steps, keeping who said what, what is still unfinished, what was accepted and diagrams of it.</p>
+<p class="body">Use it when you want to think something through with one person or a group. It is the one the steps above install.</p>
+</div>
+<div>
+<h3><code>ltp-v2</code> Drafts, then lets you correct</h3>
+<p class="body">Faster, and still experimental. It drafts your goal straight away from a brief, notes or one sentence, works through the problem in a fixed order, checks its drafts before showing them, and ends on actions to take.</p>
+<p class="body">Use it when you want a quick first draft to correct. Install it alongside <code>ltp</code> by running the same command with <code>-s ltp-v2</code>, then call it by name: <code>/ltp-v2</code> in Claude Code, <code>$ltp-v2</code> in Codex.</p>
+</div>
+</div>
+<p class="links"><a href="#">See the two run on the same problem, side by side →</a></p>
+</div>
+
+<div class="section" id="more">
+<h2>Once you are going</h2>
+<ul class="more">
+<li><a href="#">See the whole tree in your browser →</a></li>
+<li><a href="#">Share it on the Reason Commons site →</a></li>
+<li><a href="#">A short message to send a colleague →</a></li>
+<li><a href="https://github.com/reasoncommons/reasoncommons/tree/main/skills">Read the skill files on GitHub →</a></li>
+</ul>
+</div>
+
+<div class="foot">
+<p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="guide.html">Read the Guide</a>.</p>
+<p>Made by Rufus Pollock and David Joseph. <a href="#">About</a>.</p>
+<p class="footnav"><a href="#">The long version</a> <a href="#">Glossary</a> <a href="#">Changelog</a> <a href="#">Demos</a> <a href="#">Explainers</a></p>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide · Reason Commons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
+<link rel="stylesheet" href="system.css">
+<style>
+/* Additions for the guide's first page (not yet in system.css). */
+.hero h1 { max-width: 18ch; }
+.lede + .lede { margin-top: 12px; }
+.links { font-family: var(--mono); font-size: 12.5px; margin-top: 18px; }
+.row { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: 56px; align-items: start; margin-top: 12px; }
+.row > * { min-width: 0; }
+/* Contents: number, title, one line. The main way in. */
+.contents { list-style: none; margin: 32px 0 0; padding: 0; border-top: 1px solid var(--ink); }
+.contents li { border-bottom: 1px solid var(--rule); }
+.contents a { display: grid; grid-template-columns: 56px minmax(0, 4fr) minmax(0, 7fr); gap: 0 24px; align-items: baseline; padding: 16px 0; color: var(--ink); text-decoration: none; }
+.contents b { font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--green); }
+.contents .t { font-family: var(--serif); font-size: 22px; font-weight: 500; line-height: 1.3; }
+.contents .w { color: var(--muted); }
+.contents a:hover .t { color: var(--green); }
+@media (max-width: 820px) {
+  .row { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .contents a { grid-template-columns: 34px minmax(0, 1fr); padding: 14px 0; }
+  .contents .t { font-size: 20px; }
+  .contents .w { grid-column: 2; margin-top: 2px; }
+  .tree.small { font-size: 10.5px; padding: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="bar"><a class="name" href="#"><span><b>Reason Commons</b> · trees of thought</span></a><nav><a href="skills.html">Skills</a><a href="guide.html" aria-current="page">Guide</a><a href="blog-list.html">Blog</a><a href="#">About</a></nav></div>
+
+<div class="hero">
+<p class="label">Guide · the method underneath</p>
+<h1>The Logical Thinking Process</h1>
+<p class="lede">A way of laying out a goal, the things blocking it and the change that gets past them, as connected trees instead of prose. It comes from the Theory of Constraints, developed by Eliyahu Goldratt and later set out for general problem-solving by H. William Dettmer.</p>
+<p class="lede">You do not need any of this vocabulary to use Reason Commons. This guide is for people who want to know how it works underneath.</p>
+<p class="links"><a href="#contents">Go to the chapters ↓</a></p>
+</div>
+
+<div class="section">
+<h2>Six trees, each answering one question</h2>
+<p class="body">Most hard problems in organisations and movements are not puzzles to be solved once. Usually a few things hold everything else back. Find one of them, and the assumption that keeps it in place, and a modest change in the right spot moves the whole system.</p>
+<p class="body">The method works through six trees in order. Each answers one question any real change has to answer, and every leaf stays connected to the goal above it, so you can always see how a small step relates to the whole.</p>
+</div>
+
+<div class="section">
+<p class="label">A worked example</p>
+<h2>One real organisation, start to finish</h2>
+<div class="row">
+<div>
+<p class="body">The chapters are a complete analysis of one real organisation, the Second Renaissance movement, brought together into a single model with its evidence.</p>
+<p class="body">This is its Goal Tree, in shortened words: the goal at the top, the three things that must hold to reach it, and under each what it needs.</p>
+<p class="links"><a href="#">Read the Goal Tree chapter →</a></p>
+</div>
+<div>
+<div class="tree small">
+<div class="q">Help bring about a wiser, healthier civilisation</div>
+<div>├─ People live by wiser views and practices</div>
+<div>│  ├─ A clear path from first contact to practice</div>
+<div>│  └─ People can go deeper in the practices</div>
+<div>├─ The group learns and changes course from evidence</div>
+<div>│  ├─ We can tell progress from mere activity</div>
+<div>│  └─ The shared maps stay open to challenge</div>
+<div>└─ What works takes root in small groups and spreads</div>
+<div>   ├─ Contributors can grow into stewards</div>
+<div>   └─ Practice groups are supported and look outward</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="section" id="contents">
+<p class="label">Contents</p>
+<h2>The chapters</h2>
+<p class="body">Chapters 02 to 07 are the six trees, each with the question it answers. The <a href="#">glossary</a> defines every term.</p>
+<ol class="contents">
+<li><a href="#"><b>01</b><span class="t">Project model</span><span class="w">The five source documents brought together as one picture of cause and effect.</span></a></li>
+<li><a href="#"><b>02</b><span class="t">Goal Tree</span><span class="w">What must hold for us to reach the goal?</span></a></li>
+<li><a href="#"><b>03</b><span class="t">Current Reality Tree</span><span class="w">Why are we not there now: what chain of cause and effect produces the symptoms we see?</span></a></li>
+<li><a href="#"><b>04</b><span class="t">Evaporating Cloud</span><span class="w">What underlying conflict keeps us stuck, and which assumption under it is false?</span></a></li>
+<li><a href="#"><b>05</b><span class="t">Future Reality Tree</span><span class="w">If we make this change, does it actually produce the outcome, and what new problems does it create?</span></a></li>
+<li><a href="#"><b>06</b><span class="t">Prerequisite Tree</span><span class="w">What has to be in place, and in what order, before the change can happen?</span></a></li>
+<li><a href="#"><b>07</b><span class="t">Transition Tree</span><span class="w">What concrete actions, with observable effects, carry it out?</span></a></li>
+<li><a href="#"><b>08</b><span class="t">Recommended next action</span><span class="w">The one action to take first, and why it comes first.</span></a></li>
+<li><a href="#"><b>09</b><span class="t">Assumptions and open questions</span><span class="w">What the model takes for granted, and what is still unsettled.</span></a></li>
+<li><a href="#"><b>A</b><span class="t">Appendix: coverage and evidence</span><span class="w">What was read, and what supports each part.</span></a></li>
+</ol>
+<p class="links"><a href="#">Three books worth starting with, in the reading list →</a></p>
+</div>
+
+<div class="foot">
+<p>Want to use it, not read about it? <a href="skills.html">Get the skills</a>.</p>
+<p>Made by Rufus Pollock and David Joseph. <a href="#">About</a>.</p>
+<p class="footnav"><a href="#">The long version</a> <a href="#">Glossary</a> <a href="#">Changelog</a> <a href="#">Demos</a> <a href="#">Explainers</a></p>
+</div>
+</div>
+</body>
+</html>

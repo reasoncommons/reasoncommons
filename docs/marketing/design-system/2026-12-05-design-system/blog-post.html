@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why our discussions could be better · Reason Commons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
+<link rel="stylesheet" href="system.css">
+<style>
+/* Additions for the blog post (not yet in system.css). */
+.article { padding-top: 56px; }
+.article .label a { color: var(--muted); }
+.article .leadpic { width: 100%; margin: 32px 0 36px; }
+.prose { font-size: 18px; line-height: 1.68; }
+.prose a { text-decoration-thickness: 1px; }
+.prose .tree { margin-top: 24px; }
+.prose .tree + p { margin-top: 24px; }
+.prose .tree .h { font-weight: 500; }
+.prose .note { font-size: 15px; color: var(--muted); padding-top: 22px; margin-top: 40px; border-top: 1px solid var(--rule); }
+.next { margin-top: 64px; padding: 28px 0 0; border-top: 1px solid var(--ink); }
+.next .go { display: block; margin-top: 8px; color: var(--ink); text-decoration: none; }
+.next .go:hover { color: var(--green); }
+.next .links { font-family: var(--mono); font-size: 12.5px; margin-top: 16px; }
+.article + .foot { max-width: 680px; margin: 56px auto 0; border-top: 1px solid var(--rule); padding-top: 28px; }
+@media (max-width: 820px) {
+  .article { padding-top: 32px; }
+  .article .standfirst { font-size: 19px; }
+  .article .leadpic { margin: 24px 0 28px; }
+  .prose { font-size: 17px; }
+  .prose blockquote { font-size: 18px; padding-left: 16px; }
+  .prose .tree { font-size: 10px; padding: 12px 10px; }
+  .prose .tree .q { white-space: pre-wrap; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="bar"><a class="name" href="#"><span><b>Reason Commons</b> · trees of thought</span></a><nav><a href="skills.html">Skills</a><a href="guide.html">Guide</a><a href="blog-list.html" aria-current="page">Blog</a><a href="#">About</a></nav></div>
+
+<article class="article">
+<p class="label"><a href="blog-list.html">Blog</a> · 5 Dec 2026 · Rufus Pollock</p>
+<h1>Why our discussions could be better</h1>
+<p class="standfirst">Two careful writers, three long essays on AI risk, and the one sentence that says what they actually differ on.</p>
+<img class="leadpic" src="img/discussions-could-be-better-school-of-athens.jpg" width="1459" height="745" alt="Raphael's School of Athens: philosophers in groups under a great arch, talking, writing and listening.">
+
+<div class="prose">
+<p>In September, Scott Alexander challenged Steven Pinker to a public debate about AI. Pinker declined the live event and wrote <a href="https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/">an open letter</a> instead. Alexander answered with <a href="https://www.astralcodexten.com/p/an-open-letter-to-steven-pinker-on">an open letter of his own</a>. In late November Pinker published <a href="https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/">a second essay</a>, listed as a 52-minute read. As I write, on 5 December 2026, <a href="https://www.astralcodexten.com/archive">Alexander's archive</a> shows no full reply to it. The exchange is still running, so this is a snapshot.</p>
+<p>I think it is a good exchange. Both men write with care, and both care about reasoning well. The question is a big one: could advanced AI wipe out humanity, and does talking about that risk help or harm the work of making AI safe? Alexander puts the chance of extinction at about 25 to 30 percent, as <a href="https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/">Pinker quotes him</a>. Pinker finds the extinction stories far-fetched, though he thinks the ordinary dangers of AI are real.</p>
+<p>What caught my eye is one sentence in Pinker's second essay:</p>
+<blockquote>“Alexander and I don't disagree about whether AI can be dangerous, nor whether we should work to make it safer. Our disagreement is over how to analyse the danger: as an impending extinction brought about by an alien superintelligence with its own goals, or as a set of hazards which must be identified and mitigated.”</blockquote>
+<p>That is the clearest statement of what they differ on. It comes two months after the challenge, deep inside the longest piece. A little further on he adds: “Alexander and I agree on more than our exchange might suggest.”</p>
+
+<h2>The same exchange, laid out</h2>
+<p>Here is my own reading of the exchange so far, as a small tree.</p>
+<div class="tree">
+<div class="q">Could AI end humanity, and what should we do about it?</div>
+<div>├─ <span class="h add">Where they agree</span></div>
+<div>│  ├─ AI is dangerous and safety work matters</div>
+<div>│  ├─ Oversight, liability, kill switches</div>
+<div>│  ├─ Newer models are smarter than older ones</div>
+<div>│  └─ A live debate is a poor way to find the truth</div>
+<div>├─ <span class="h d">Where they really differ</span></div>
+<div>│  ├─ Does more intelligence mean far more power?</div>
+<div>│  ├─ Would a built system come to seek control?</div>
+<div>│  ├─ Would people hand AI control of what matters?</div>
+<div>│  ├─ Do long-range risk numbers mean anything?</div>
+<div>│  ├─ Is a chain of steps a fair way to count the risk?</div>
+<div>│  └─ Does talk of doom help or hurt safety work?</div>
+<div>└─ <span class="h o">Where they talk past each other</span></div>
+<div>   ├─ Tone: who insulted whom</div>
+<div>   ├─ Certainty: Pinker argues against 100 percent,</div>
+<div>   │  and Alexander holds 25 to 30</div>
+<div>   ├─ Old scenarios that Alexander says nobody holds</div>
+<div>   └─ Whether to hold a live debate at all</div>
+</div>
+<p>The first branch is large. In <a href="https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/">his first letter</a> Pinker writes that “the dangers of AI are real”, and lists what he backs: “independent oversight, mandatory investigations of accidents, liability for damage, humans in the loop, kill switches”. In the essays these points of agreement are scattered, not gathered.</p>
+<p>The middle branch is where the real work is: six questions that could be taken one at a time. On one of them, the chain of steps, Alexander has not yet published an answer.</p>
+<p>The third branch takes up a large share of the words. Alexander's letter lists eleven complaints about how Pinker has described people who worry about AI. Pinker's first letter opens with an apology and a defence of his word choices. None of this bears on the six questions.</p>
+
+<h2>It is mostly not about reasoning</h2>
+<p>It would be easy to conclude that they need a better method. After reading the research for this post, I don't think that is the main lesson.</p>
+<p>Much of what goes wrong in a discussion is feeling and habit: pride, tone, wanting to win, wanting to be treated fairly. Alexander and Pinker are as good at reasoning as anyone, and a large part of their exchange is still about who insulted whom. A diagram does not fix that.</p>
+<p>The best study I found says something similar. In 2023 the Forecasting Research Institute put <a href="https://forecastingresearch.org/s/AIcollaboration.pdf">11 AI sceptics and 11 experts worried about AI</a> together for eight weeks. Each side could state the other's case well, so the problem was not a failure to understand. And minds barely moved. The sceptics' median chance of an AI catastrophe by 2100 went from 0.10 percent to 0.12 percent. The worried group's went from 25 percent to 20 percent.</p>
+<p>So I won't claim that laying a discussion out makes people agree. In the best study we have, it mostly didn't.</p>
+
+<h2>Where laying it out does help</h2>
+<p>The same study found something else. The two groups had been arguing about the next few years of AI progress. But the best near-term question the researchers could find would close only about 5 percent of the gap. The real difference was about the long run, and about how to reason: the sceptics leaned on the view that the world usually changes slowly, and the worried group was more willing to trust arguments with several steps. There was hidden agreement too. Both groups put the chance of powerful AI by 2100 near 90 percent.</p>
+<p>These people had come to work it through together. What the structure gave them was a clear view of where they actually differed. I think that is where a tree is most useful: for people already discussing in good faith, who want to see where they really differ.</p>
+<p>Sometimes that is enough to end the conflict. In 2010 Kahneman and Deaton reported that happiness stops rising with income at about $75,000 a year. In 2021 Killingsworth reported that it keeps rising. Then Kahneman and Killingsworth <a href="https://www.pnas.org/doi/10.1073/pnas.2208661120">worked on it together</a>, with Barbara Mellers as referee. <a href="https://www.eurekalert.org/news-releases/981848">They found</a> that happiness flattens for an unhappy minority, about the least happy fifth, and keeps rising for most others. Both results were right, about different people. Thirteen years of apparent conflict ended once the two sides worked out together what exactly they differed on.</p>
+<p>Sometimes one question turns out to be two. In 2023 a Cochrane review was widely reported as showing that masks do not work. Cochrane's editor-in-chief <a href="https://www.cochrane.org/about-us/news/statement-physical-interventions-interrupt-or-reduce-spread-respiratory-viruses-review">then said</a> that it had tested programmes to promote mask wearing, and could not say whether a mask protects the person wearing it. Two branches had been treated as one.</p>
+
+<h2>What we don't know</h2>
+<p>I want to be straight about the limits.</p>
+<p>Finding where you differ is not the same as agreeing. When Kahneman first tried working with his opponents, <a href="https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2001---do-frequency-representations-eliminate-conjunction-effects.pdf">the paper</a> said: “The authors did not agree when they began the collaboration, nor do they agree now.” The paper says such work should be judged by whether it yields “surprising results, insightful discussions, and testable hypotheses”. I think that is the right bar: a better disagreement, not an end to it.</p>
+<p>The evidence for drawing out arguments is about something else. Courses built on it go with better reasoning in students, in <a href="https://www.reasoninglab.com/wp-content/uploads/2013/10/TvG-Using-argument-mapping-to-improve-critical-thinking-skills-2015.pdf">Tim van Gelder's pooled studies</a> and in <a href="https://doi.org/10.1038/s41539-018-0038-5">a Princeton seminar</a>. But neither was a randomised trial, and both are about one person learning over a term. They are not about two people who disagree.</p>
+<p>And that is the gap. We found no good study that tests whether a map helps two people who disagree to resolve it. We have not tested our own work against ordinary discussion either. I would like to.</p>
+<p>A tree also has limits of its own. It will not make anyone want to understand the other side. It will not settle a difference of values. And drawing it is a judgement: you may well disagree with mine above.</p>
+
+<h2>A small thing to try</h2>
+<p>A tree does not replace the essays. But prose runs in a line, and a discussion has branches. Readers, and the writers too, have to hold the shape in their heads. A tree holds it for them.</p>
+<p>Drawing one used to be slow. AI can now do the drawing and the bookkeeping from what you say or write. You decide what stands.</p>
+<p>So pick a discussion you care about, one where both sides want to get somewhere. Lay it out: where you agree, where you really differ, where you are talking past each other. Then spend your time on the middle branch.</p>
+<p>Our discussions are often good already. I think they could be better.</p>
+<p>If you want to try it, <a href="skills.html">the skills are here</a>.</p>
+<p class="note">The tree above is my own reading of the four pieces, made by hand. If I have either writer's view wrong, tell me and I will correct it.</p>
+</div>
+
+<div class="next">
+<p class="label">Earlier · 16 Nov 2026</p>
+<a class="go" href="#">Drafting first vs asking first: two versions of one thinking skill →</a>
+<p class="links"><a href="blog-list.html">← All essays</a></p>
+</div>
+</article>
+
+<div class="foot">
+<p>Made by Rufus Pollock and David Joseph. <a href="#">About</a>.</p>
+<p class="footnav"><a href="#">The long version</a> <a href="#">Glossary</a> <a href="#">Changelog</a> <a href="#">Demos</a> <a href="#">Explainers</a></p>
+</div>
+</div>
+</body>
+</html>

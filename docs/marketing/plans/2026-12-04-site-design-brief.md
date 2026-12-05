@@ -83,6 +83,8 @@ Added 2026-12-04 by the design session, from the ux-patterns archive and Rufus's
 
 ## Artifacts (log)
 
+- **Design System** (draft 2, 2026-12-05: four logo sketches, the name decision, colour, type, parts, four inner-page mockups; source in `docs/marketing/design-system/2026-12-05-design-system/`): https://claude.ai/artifact/PLobquWVBF1MCjQBzehVt4
+
 Private until shared from each page's Share menu. Republish to the same URL rather than making new ones.
 
 - **Living design brief** (current work only; newest section at the top): https://claude.ai/artifact/WT5jZpKEEC2BkVJnMSRH2m. Version 5 (2026-12-05) holds the character board plus a brief in short taken from this file (story-first home, skeleton B, skills product page).
