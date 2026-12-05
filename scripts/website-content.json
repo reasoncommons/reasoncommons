@@ -12,9 +12,9 @@
     },
     {
       "source": "skills/README.md",
-      "destination": "website/skills/README.md",
+      "destination": "website/skills/install/README.md",
       "format": "markdown",
-      "frontmatter": "title: Skills\ndescription: Install the skill in Claude Code or Codex and think a question through as a tree."
+      "frontmatter": "title: Install and use the skills\ndescription: The full manual. Install a skill in Claude Code or Codex, start a conversation, come back to it, see it in your browser and share it."
     },
     {
       "source": "ltp/ltp-model.yaml",

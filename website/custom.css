@@ -652,3 +652,48 @@ a.rc-card:hover {
   .list-component.list-component--grid[data-view="grid"] .list-component-item--featured { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-bottom: 0; }
 }
 @media (max-width: 600px) { .list-component.list-component--grid[data-view="grid"] { grid-template-columns: minmax(0, 1fr); gap: 36px; } }
+
+/* Hand-made pages (Skills, the Guide's first page): layout: plain, wrapped in
+   <div class="rch rc2">, built from the home page's .rch-* parts plus these. */
+.rc2-col { max-width: 680px; margin: 0 auto; padding-top: 56px; }
+.rc2-col .rch-h1 { font-size: clamp(32px, 4.4vw, 46px); margin: 14px 0 16px; text-wrap: balance; }
+.rc2 .rch-h1 .heading-link, .rc2 .rch-h2 .heading-link, .rc2 .rch-h3 .heading-link { display: none; }
+.rc2 p.rch-lede + p.rch-lede { margin-top: 12px; }
+.rc2 .rc2-section { padding: 60px 0; border-bottom: 1px solid var(--rch-rule); scroll-margin-top: 64px; }
+.rc2-col > .rc2-section:first-of-type { border-top: 1px solid var(--rch-rule); margin-top: 52px; }
+.rc2 .rc2-section > .rch-h2 { margin-top: 0; max-width: 28ch; }
+.rc2 .rch-tree > div { white-space: pre; }
+.rc2 .rch-say + .rch-tree { margin-top: 14px; }
+.rc2 .rch-say + p.rch-body, .rc2 .rch-tree + p.rch-body, .rc2 .rch-prompt + p.rch-body { margin-top: 20px; }
+.rc2 p.rch-body + .rch-prompt { margin-top: 22px; }
+.rc2 .rch-prompt { max-width: none; }
+.rc2-steps { margin-top: 32px; }
+.rc2-steps > div + div { margin-top: 40px; }
+.rc2 .rc2-steps .rch-prompt { margin-top: 14px; }
+.rc2-skills { margin-top: 30px; }
+.rc2-skill + .rc2-skill { margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--rch-rule); }
+.rc2 .rc2-skill .rch-h3 { margin: 0 0 10px; }
+.rc2 code { font-family: var(--rch-mono); font-size: 0.88em; background: var(--rch-paper-2); color: inherit; padding: 1px 5px; border: 0; border-radius: 0; white-space: nowrap; }
+.rc2 code::before, .rc2 code::after { content: none; }
+.rc2 .rc2-skill .rch-h3 code { font-size: 0.78em; font-weight: 400; background: none; padding: 0; color: var(--rch-muted); margin-right: 8px; }
+.rc2 ul.rc2-more { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+.rc2 ul.rc2-more li { margin: 0; padding: 0; }
+.rc2 ul.rc2-more a { color: var(--color-foreground); text-decoration: underline; text-decoration-color: var(--rch-rule); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.rc2 ul.rc2-more a:hover { text-decoration-color: var(--color-foreground); }
+.rc2-foot { padding: 36px 0 0; font-size: 14.5px; color: var(--rch-muted); }
+.rc2-foot p + p { margin-top: 8px; }
+.rc2-foot a { color: var(--rch-muted); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.rc2-foot p.rch-footnav a { color: var(--color-foreground); }
+@media (max-width: 820px) {
+  .rc2-col { padding-top: 32px; }
+  .rc2 .rc2-section { padding: 44px 0; }
+  .rc2-col > .rc2-section:first-of-type { margin-top: 36px; }
+  .rc2 .rch-tree { font-size: 11.5px; }
+}
+
+/* The manual at /skills/install still opens with three link boxes: square, flat. */
+.rendered-mdx .rc-card { border-radius: 0; border-color: var(--rch-rule); background-color: var(--rch-paper-2); }
+.rendered-mdx a.rc-card, .rendered-mdx a.rc-card:hover { transform: none; text-decoration: none; }
+.rendered-mdx a.rc-card:hover { border-color: var(--color-foreground); }
+.rendered-mdx .rc-card .rc-card-title { font-family: var(--font-heading); font-weight: 500; color: var(--color-foreground); }
+.rendered-mdx .rc-card p { margin: 0; font-size: 15px; color: var(--rch-muted); }

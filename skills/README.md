@@ -42,7 +42,7 @@ Previously installed `reason-commons`? Install `ltp` and remove the old skill fr
 
 ## Try the faster version: ltp-v2
 
-`ltp-v2` is an experimental, draft-first version. It drafts your goal straight away from a brief, notes or one sentence, works through the problem in a fixed order, critiques its drafts before showing them, pushes back, and ends on actions to take. Trees are plain text that fits a chat window, and it keeps a readable summary next to its saved state. See [how the two compare](/blog/ltp-v2-side-by-side).
+`ltp-v2` is an experimental, draft-first version. It drafts your goal straight away from a brief, notes or one sentence, works through the problem in a fixed order, critiques its drafts before showing them, asks when something is unclear, and ends on actions to take. Trees are plain text that fits a chat window, and it keeps a readable summary next to its saved state. See [how the two compare](/blog/ltp-v2-side-by-side).
 
 Install it alongside `ltp`, which it borrows its file format and checker from:
 
@@ -140,4 +140,4 @@ The explainer-writing skill has moved to its own repository: [Scrollable Explain
 
 ## Canonical packages and public guide
 
-Installable packages and their helpers/tests remain under `skills/`. The public `/skills` guide is exported from this file by `python3 scripts/export-website.py`; its package links point to canonical repository sources. Finished website content lives under `website/`.
+Installable packages and their helpers/tests remain under `skills/`. The public manual at `/skills/install` is exported from this file by `python3 scripts/export-website.py`; its package links point to canonical repository sources. Finished website content lives under `website/`.
