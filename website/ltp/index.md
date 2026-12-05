@@ -1,40 +1,89 @@
 ---
+# Hand-made front page of the Guide (design: docs/marketing/design-system/2026-12-05-design-system/guide.html).
+# The chapters are listed twice below (at the side and in the body): add a new chapter to both.
+# Keep each HTML element on one line and leave no blank lines inside the block.
 title: The Logical Thinking Process — a guide
 description: A plain-language introduction to the Logical Thinking Process (LTP), the Theory-of-Constraints method that Reason Commons builds on.
+layout: plain
+showToc: false
+showSidebar: false
 ---
 
-# The Logical Thinking Process — a guide
-
-The **Logical Thinking Process** (LTP) is the method underneath Reason Commons. It comes from the **Theory of Constraints**, developed by Eliyahu Goldratt and later codified for general problem-solving by H. William Dettmer. It is the most thorough, best-realised way we know of doing what this project is about: laying out a goal, the things blocking it, and the change that gets past them — as connected trees rather than prose.
-
-You do not need any of this vocabulary to use Reason Commons. The site keeps LTP's rigour and hides its jargon. This page is for people who want to know what is under the hood, or who arrived searching for it. The [glossary](/glossary) defines every term and acronym.
-
-## The core idea
-
-Most hard problems in organisations and movements are not puzzles to be solved once; they are **systems** with a small number of binding constraints. If you can find the constraint and the assumption that holds it in place, a modest change in the right spot moves the whole system. LTP is a disciplined way to find that spot and agree on it.
-
-It works through a sequence of trees, each answering one question any real change has to answer:
-
-| Tree | Question it answers |
-|---|---|
-| **Goal Tree** | What are the enduring conditions that must hold for us to reach the goal? |
-| **Current Reality Tree** | Why are we not there now — what chain of cause and effect produces the symptoms we see? |
-| **Evaporating Cloud** | What underlying conflict keeps us stuck, and which assumption under it is false? |
-| **Future Reality Tree** | If we make this change, does it actually produce the outcome — and what new problems does it create? |
-| **Prerequisite Tree** | What has to be in place, and in what order, before the change can happen? |
-| **Transition Tree** | What concrete actions, with observable effects, carry it out? |
-
-The first trees are the **tree of change** — where the goal is, what is in the way, why. The last are the **tree of action** — what to do about it, in order. Every leaf stays connected to the claim or goal above it, so you can always see how a small step relates to the whole.
-
-## A worked example
-
-The pages in this section are a complete LTP analysis of one real organisation — the [Second Renaissance](/explainers/second-renaissance-plain/) movement — reconciled into a single evidence-backed model:
-
-- [Project model](/ltp/01-project-model) — the five source documents rebuilt as one causal model
-- [Goal Tree](/ltp/02-goal-tree) · [Current Reality Tree](/ltp/03-current-reality-tree) · [Evaporating Cloud](/ltp/04-evaporating-clouds)
-- [Future Reality Tree](/ltp/05-future-reality-tree) · [Prerequisite Tree](/ltp/06-prerequisite-tree) · [Transition Tree](/ltp/07-transition-tree)
-- [Recommended next action](/ltp/08-next-action) · [Assumptions and open questions](/ltp/09-assumptions-and-questions) · [Coverage and evidence](/ltp/00-coverage-and-evidence)
-
-## Read more
-
-The [reading list](/library) has the three books worth starting with — a short executive summary, the definitive reference, and the business novel that started it all.
+<div class="rch rc2">
+<div class="rc2-with-toc">
+<div class="rch-hero">
+<p class="rch-label">Guide · the method underneath</p>
+<h1 class="rch-h1">The Logical Thinking Process</h1>
+<p class="rch-lede">A way of laying out a goal, the things blocking it and the change that gets past them, as connected trees instead of prose. It comes from the Theory of Constraints, developed by Eliyahu Goldratt and later set out for general problem-solving by H. William Dettmer.</p>
+<p class="rch-lede">You do not need any of this vocabulary to use Reason Commons. This guide is for people who want to know how it works underneath.</p>
+<p class="rch-down"><a class="rch-go" href="/ltp/01-project-model">Start with chapter 1</a></p>
+</div>
+<aside class="rc2-toc">
+<p class="rch-label">On this page</p>
+<ul>
+<li><a href="#idea">Six trees, six questions</a></li>
+<li><a href="#example">A worked example</a></li>
+<li><a href="#contents">The chapters</a></li>
+</ul>
+<p class="rch-label">Chapters</p>
+<ul>
+<li><a href="/ltp/01-project-model">01 Project model</a></li>
+<li><a href="/ltp/02-goal-tree">02 Goal Tree</a></li>
+<li><a href="/ltp/03-current-reality-tree">03 Current Reality Tree</a></li>
+<li><a href="/ltp/04-evaporating-clouds">04 Evaporating Cloud</a></li>
+<li><a href="/ltp/05-future-reality-tree">05 Future Reality Tree</a></li>
+<li><a href="/ltp/06-prerequisite-tree">06 Prerequisite Tree</a></li>
+<li><a href="/ltp/07-transition-tree">07 Transition Tree</a></li>
+<li><a href="/ltp/08-next-action">08 Recommended next action</a></li>
+<li><a href="/ltp/09-assumptions-and-questions">09 Assumptions and open questions</a></li>
+<li><a href="/ltp/00-coverage-and-evidence">A Coverage and evidence</a></li>
+</ul>
+</aside>
+<div class="rc2-section" id="idea">
+<h2 class="rch-h2">Six trees, each answering one question</h2>
+<p class="rch-body">Most hard problems in organisations and movements are not puzzles to be solved once. Usually a few things hold everything else back. Find one of them, and the assumption that keeps it in place, and a modest change in the right spot moves the whole system.</p>
+<p class="rch-body">The method works through six trees in order. Each answers one question any real change has to answer, and every leaf stays connected to the goal above it, so you can always see how a small step relates to the whole.</p>
+</div>
+<div class="rc2-section" id="example">
+<p class="rch-label">A worked example</p>
+<h2 class="rch-h2">One real organisation, start to finish</h2>
+<p class="rch-body">The chapters are a complete analysis of one real organisation, the <a href="/explainers/second-renaissance-plain/">Second Renaissance</a> movement, brought together into a single model with its evidence.</p>
+<p class="rch-body">This is its Goal Tree, in shortened words: the goal at the top, the three things that must hold to reach it, and under each what it needs.</p>
+<div class="rch-tree rc2-tree-small">
+<div class="q">Help bring about a wiser, healthier civilisation</div>
+<div>├─ People live by wiser views and practices</div>
+<div>│  ├─ A clear path from first contact to practice</div>
+<div>│  └─ People can go deeper in the practices</div>
+<div>├─ The group learns and changes course from evidence</div>
+<div>│  ├─ We can tell progress from mere activity</div>
+<div>│  └─ The shared maps stay open to challenge</div>
+<div>└─ What works takes root in small groups and spreads</div>
+<div>   ├─ Contributors can grow into stewards</div>
+<div>   └─ Practice groups are supported and look outward</div>
+</div>
+<p class="rch-links"><a href="/ltp/02-goal-tree">Read the Goal Tree chapter →</a></p>
+</div>
+<div class="rc2-section" id="contents">
+<h2 class="rch-h2">The chapters</h2>
+<p class="rch-body">Chapters 02 to 07 are the six trees, each with the question it answers. The <a href="/glossary">glossary</a> defines every term.</p>
+<ol class="rc2-contents">
+<li><a href="/ltp/01-project-model"><b>01</b><span class="t">Project model</span><span class="w">The five source documents brought together as one picture of cause and effect.</span></a></li>
+<li><a href="/ltp/02-goal-tree"><b>02</b><span class="t">Goal Tree</span><span class="w">What must hold for us to reach the goal?</span></a></li>
+<li><a href="/ltp/03-current-reality-tree"><b>03</b><span class="t">Current Reality Tree</span><span class="w">Why are we not there now: what chain of cause and effect produces the symptoms we see?</span></a></li>
+<li><a href="/ltp/04-evaporating-clouds"><b>04</b><span class="t">Evaporating Cloud</span><span class="w">What underlying conflict keeps us stuck, and which assumption under it is false?</span></a></li>
+<li><a href="/ltp/05-future-reality-tree"><b>05</b><span class="t">Future Reality Tree</span><span class="w">If we make this change, does it actually produce the outcome, and what new problems does it create?</span></a></li>
+<li><a href="/ltp/06-prerequisite-tree"><b>06</b><span class="t">Prerequisite Tree</span><span class="w">What has to be in place, and in what order, before the change can happen?</span></a></li>
+<li><a href="/ltp/07-transition-tree"><b>07</b><span class="t">Transition Tree</span><span class="w">What concrete actions, with observable effects, carry it out?</span></a></li>
+<li><a href="/ltp/08-next-action"><b>08</b><span class="t">Recommended next action</span><span class="w">The one action to take first, and why it comes first.</span></a></li>
+<li><a href="/ltp/09-assumptions-and-questions"><b>09</b><span class="t">Assumptions and open questions</span><span class="w">What the model takes for granted, and what is still unsettled.</span></a></li>
+<li><a href="/ltp/00-coverage-and-evidence"><b>A</b><span class="t">Appendix: coverage and evidence</span><span class="w">What was read, and what supports each part.</span></a></li>
+</ol>
+<p class="rch-links"><a href="/library">Three books worth starting with, in the reading list →</a></p>
+</div>
+</div>
+<div class="rc2-foot rc2-foot-rule">
+<p>Want to use it, not read about it? <a href="/skills">Get the skills</a>.</p>
+<p>Made by Rufus Pollock and David Joseph. <a href="/about">About</a>.</p>
+<p class="rch-footnav"><a href="/motivation">The long version</a> <a href="/glossary">Glossary</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Explainers</a> <a href="/tree-render">Tree render</a></p>
+</div>
+</div>
