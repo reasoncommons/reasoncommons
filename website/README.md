@@ -25,7 +25,7 @@ created: 2026-06-06
 <p class="rch-label">Where it comes from</p>
 <h2 class="rch-h2">An old tool that never spread</h2>
 <p class="rch-body">For sixty years, people whose job is hard problems have drawn them as trees: the question at the top, and under it the smaller questions it depends on.</p>
-<div class="rch-row">
+<div class="rch-row rch-row-people">
 <div class="rch-row-text">
 <p class="rch-label">From the 1960s</p>
 <h3 class="rch-h3">Barbara Minto, at McKinsey</h3>
@@ -33,7 +33,7 @@ created: 2026-06-06
 </div>
 <div class="rch-row-pic"><img src="/images/home/minto.jpg" alt="Barbara Minto, smiling, seated in a grey check jacket." loading="lazy" /></div>
 </div>
-<div class="rch-row">
+<div class="rch-row rch-row-people">
 <div class="rch-row-text">
 <p class="rch-label">From the 1980s</p>
 <h3 class="rch-h3">Eli Goldratt</h3>
@@ -41,30 +41,15 @@ created: 2026-06-06
 </div>
 <div class="rch-row-pic"><img src="/images/home/goldratt.jpg" alt="Eli Goldratt, in a white shirt." loading="lazy" /></div>
 </div>
-<div class="rch-row">
+<div class="rch-row rch-row-people">
 <div class="rch-row-text">
 <p class="rch-label">Since then</p>
 <h3 class="rch-h3">Big companies, and few others</h3>
 <p class="rch-body">A tree takes an expert with time and patience to build and keep up. So the method stayed with those who could pay for one: a firm reorganising, or a factory fixing its production line.</p>
 </div>
-<div class="rch-row-pic"><img src="/images/home/mckinsey.jpg" alt="About thirty-five men in suits standing outside a brick building: McKinsey colleagues at a conference in 1944." loading="lazy" /><p class="rch-label">McKinsey colleagues at a firm conference, 1944</p></div>
+<div class="rch-row-pic"><img src="/images/home/mckinsey.jpg" alt="About thirty-five men in suits standing outside a brick building: McKinsey colleagues at a conference in 1944." loading="lazy" /></div>
 </div>
-<div class="rch-row rch-row-plain">
-<div class="rch-row-text">
-<h3 class="rch-h3">What a tree shows</h3>
-<p class="rch-body">You see what a question depends on, where you agree and where you differ. Then you can go to the branch that matters instead of going round the headline.</p>
-<p class="rch-links"><a href="/ltp">How the method works, in the Guide →</a></p>
-</div>
-<div class="rch-row-fig">
-<div class="rch-tree">
-<div class="q">How fast should we go with AI?</div>
-<div>├─ What could go wrong? <b class="d">◆</b></div>
-<div>├─ What do we gain by going faster? <b class="d">◆</b></div>
-<div>└─ Who decides, and how? <b class="o">○</b></div>
-</div>
-<p class="rch-label"><b class="d">◆</b> views differ · ○ open · an illustration</p>
-</div>
-</div>
+<p class="rch-links rch-links-end"><a href="/ltp">How the method works, in the Guide →</a></p>
 </div>
 <div class="rch-section">
 <p class="rch-label">What's new</p>
@@ -148,6 +133,24 @@ created: 2026-06-06
 </div>
 </div>
 <div class="rch-section">
+<p class="rch-label">What you get</p>
+<h2 class="rch-h2">A tree shows where you agree, and where you differ</h2>
+<div class="rch-row rch-row-plain">
+<div class="rch-row-text">
+<p class="rch-body">You see what a question depends on, laid out in one place. Then you can go to the branch that matters instead of going round the headline.</p>
+</div>
+<div class="rch-row-fig">
+<div class="rch-tree">
+<div class="q">How fast should we go with AI?</div>
+<div>├─ What could go wrong? <b class="d">◆</b></div>
+<div>├─ What do we gain by going faster? <b class="d">◆</b></div>
+<div>└─ Who decides, and how? <b class="o">○</b></div>
+</div>
+<p class="rch-label"><b class="d">◆</b> views differ · ○ open · an illustration</p>
+</div>
+</div>
+</div>
+<div class="rch-section">
 <p class="rch-label">Who it's for</p>
 <h2 class="rch-h2">For your own thinking, and your team's</h2>
 <p class="rch-body">A question you keep coming back to, a view you want to test, a goal your team is working toward: what has to be true, what's in the way, what to do.</p>
@@ -164,7 +167,7 @@ created: 2026-06-06
 </div>
 <div>
 <div class="rch-tree">
-<div class="q">Can the world switch to clean energy in time?</div>
+<div class="q">Can the world switch to clean energy in the next 10 years?</div>
 <div>├─ the technology</div>
 <div>├─ the build rate <b class="d">◆</b></div>
 <div>├─ the cost <b class="d">◆</b></div>
@@ -174,10 +177,10 @@ created: 2026-06-06
 </div>
 <div>
 <div class="rch-tree">
-<div class="q">A garden the whole street looks after</div>
-<div>├─ a site we can use</div>
-<div>├─ people who turn up <b class="d">◆</b></div>
-<div>├─ water and tools</div>
+<div class="q">How do we make more sales next quarter?</div>
+<div>├─ more people hear of us <b class="d">◆</b></div>
+<div>├─ more of them buy</div>
+<div>├─ each one buys more</div>
 <div>└─ what's in the way <b class="o">○</b></div>
 </div>
 <p class="rch-label">A goal your team is working toward</p>
@@ -193,12 +196,12 @@ created: 2026-06-06
 <p>I want to think through: (your question, however rough).</p>
 </div>
 </div>
-<p class="rch-cta"><a class="rch-go" href="/skills">Get the skills →</a> <span><a href="/motivation">The long version</a> · <a href="/blog">Blog</a></span></p>
+<p class="rch-cta"><a class="rch-go" href="/skills">Get the skills →</a></p>
 <div class="rch-foot">
 <div>
 <p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="/ltp">Read the Guide</a>.</p>
 <p>Made by Rufus Pollock and David Joseph. <a href="/about">About</a>.</p>
-<p class="rch-footnav"><a href="/glossary">Glossary</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Explainers</a></p>
+<p class="rch-footnav"><a href="/motivation">The long version</a> <a href="/glossary">Glossary</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Explainers</a></p>
 </div>
 <div>
 <p>Occasional updates, monthly at most.</p>

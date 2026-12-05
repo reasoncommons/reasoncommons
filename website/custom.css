@@ -328,7 +328,7 @@ a.rc-card:hover {
   letter-spacing: 0.04em;
   color: var(--rch-muted);
 }
-.rch-hero { padding: 56px 0 52px; border-top: 1px solid var(--color-foreground); border-bottom: 1px solid var(--rch-rule); }
+.rch-hero { padding: 56px 0 52px; border-bottom: 1px solid var(--rch-rule); }
 .rch .rch-h1 {
   font-family: var(--font-heading);
   font-weight: 500;
@@ -361,8 +361,8 @@ a.rc-card:hover {
 .rch p.rch-body + p.rch-body { margin-top: 12px; }
 .rch-plate { padding: 72px 0 64px; border-bottom: 1px solid var(--rch-rule); }
 .rch-plate .rch-h2 { max-width: 30ch; margin-bottom: 36px; }
-.rch-plate img { width: 100%; max-width: 980px; margin: 0 auto; mix-blend-mode: multiply; }
-.rch p.rch-credit { max-width: 980px; margin: 10px auto 0; text-align: right; }
+.rch-plate img { width: 100%; margin: 0; mix-blend-mode: multiply; }
+.rch p.rch-credit { margin: 10px 0 0; }
 [data-theme="dark"] .rch-plate img { mix-blend-mode: normal; filter: brightness(0.9); }
 .rch-section { padding: 80px 0; border-bottom: 1px solid var(--rch-rule); }
 .rch-row {
@@ -376,6 +376,8 @@ a.rc-card:hover {
 }
 .rch-row + .rch-row { margin-top: 0; }
 .rch-row > * { min-width: 0; }
+.rch-row-people { grid-template-columns: minmax(0, 1fr) 300px; padding: 36px 0; }
+.rch p.rch-links-end { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--rch-rule); }
 .rch-row-pic img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; filter: grayscale(1) contrast(1.03); }
 .rch-row-pic .rch-label { margin-top: 8px; }
 .rch-row-plain { align-items: start; }
@@ -425,6 +427,20 @@ a.rc-card:hover {
   .rch-plate { padding: 48px 0 44px; }
   .rch-section { padding: 52px 0; }
   .rch-row, .rch-foot, .rch-kinds { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .rch-row-people .rch-row-pic { max-width: 240px; }
   .rch-row { padding: 32px 0; margin-top: 32px; }
   .rch-tree { font-size: 12px; padding: 12px 14px; }
 }
+
+/* Top bar, as on the design brief: the name in bold with "trees of thought"
+   beside it, small mono links, and one fine ink rule under it. */
+.site-navbar { font-family: var(--font-body); background-color: var(--color-background); border: 0; box-shadow: none; }
+.site-navbar-inner { max-width: 1068px; width: calc(100% - 32px); padding: 0; border-bottom: 1px solid var(--color-foreground); }
+.site-navbar-site-logo { display: none; }
+.site-navbar-site-name { font-family: var(--font-body); font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--color-foreground); }
+.site-navbar-site-name::after { content: " · trees of thought"; font-weight: 400; }
+.site-navbar-links-container { flex-grow: 0; gap: 18px; margin-right: 18px; }
+.site-navbar-link { font-family: var(--rch-mono); font-size: 12px; letter-spacing: 0.04em; text-transform: none; color: var(--rch-muted); }
+.site-navbar-link:hover { color: var(--color-accent); }
+.site-navbar-social-links-container { display: none; }
+.site-navbar .search-button { font-family: var(--rch-mono); font-size: 12px; }
