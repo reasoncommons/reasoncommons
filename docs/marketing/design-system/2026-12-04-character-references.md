@@ -101,3 +101,11 @@ Not repeated: Système figuré, Talmud page, `git log --graph`, Making Software,
 **C. Cabinet of curiosity.** Humboldt, af Klint, Public Domain Review (plus the Système figuré you already have). Old plates, serif type, cream paper, soft washes; the pitch that this is an old, proven way of thinking. Rich and distinctive, risk of looking like a journal rather than a tool.
 
 **D. The working drawing.** Lombardi, Massin, Chris Ware, Are.na. Pencil and mono on off-white, voices shown by type, arrows drawn by hand; the site as a notebook still in progress. Honest and quietly clever, pairs naturally with your ASCII trees; risk of feeling unfinished or too techy.
+
+## Rufus's reaction to the board, 2026-12-05
+
+- **Loves as pictures:** Darwin's notebook, the Marshall Islands stick chart, Klee, Humboldt and Bonpland. Less grabbed by Cohoon as a picture, though the colouring is beautiful. Unsure how far any of them should shape the design itself.
+- **The feel:** keep the type and colours of the living brief artifact (Literata headings, Figtree/Plex text, mono labels with the blue `##`, paper and one blue). It has an architect's, draftsman's feel. Working phrase: "the architecture of thought". Architecture as craft and humanity as well as engineering; Christopher Alexander comes to mind. Thought is human: AI supports a reasoned structure, it doesn't make it cold.
+- **Anti-reference:** Making Software. Cold, engineering, abstract. Gaines is fine because it is an artist's work, but don't go that mathematical.
+- **New idea:** a story page, separate from the home page, that tells the history of tree pictures and trees of knowledge with these images, annotated as on the board. Gaines, Talmud, Massin and the rest can live there.
+- "The architecture of thought" is a design idea for now, not site copy (front-facing words are learned from use).
