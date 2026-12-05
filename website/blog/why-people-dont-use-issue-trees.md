@@ -3,9 +3,12 @@ title: Why don't people use issue trees, even when they help?
 created: 2026-07-06
 date: 2026-07-06
 authors: ["rufus-pollock"]
+image: /blog/images/why-people-dont-use-issue-trees-durer-melencolia.jpg
 ---
 
 # Why don't people use issue trees, even when they help?
+
+![Albrecht Dürer, Melencolia I (detail), 1514](/blog/images/why-people-dont-use-issue-trees-durer-melencolia.jpg)
 
 The biggest barrier to adopting structured thinking tools — SCQH, issue trees, hypothesis trees, LTP trees — is that they are psychologically and organisationally confronting rather than intellectually difficult.
 

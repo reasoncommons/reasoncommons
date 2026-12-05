@@ -1,0 +1,10 @@
+# Blog lead image credits (2026-12-05)
+
+Lead images added to the blog posts that lacked one. All are public domain or CC0, downloaded from Wikimedia Commons at 1920px, cropped and resized, and saved in `website/blog/images/`.
+
+| Post | Image file | Artist | Title | Year | Holding collection | Source URL | Licence |
+|------|-----------|--------|-------|------|--------------------|------------|---------|
+| `how-we-can-argue-better-with-claim-trees.md` | `how-we-can-argue-better-with-claim-trees-darwin-tree.jpg` | Charles Darwin | Tree sketch ("I think"), Notebook B on the transmutation of species, page 36 (detail) | 1837 | Cambridge University Library (MS DAR 121) | https://commons.wikimedia.org/wiki/File:Darwin_Tree_1837_cropped.png | Public domain |
+| `ltp-v2-side-by-side.md` | `ltp-v2-side-by-side-hokusai-egrets.jpg` | Katsushika Hokusai, after Niwa Yoshinobu | Egrets, from Denshin kaishu: Ippitsu gafu (Album of Drawings at One Stroke); Commons calls the book "Quick Lessons in Simplified Drawing" | 1823 | Not stated on the file page (scan from Visipix.com); the Met holds a copy of the book, 2013.728 | https://commons.wikimedia.org/wiki/File:Egrets_from_Quick_Lessons_in_Simplified_Drawing,_Hokusai,_1823.jpg | Public domain |
+| `making-work-add-up.md` | `making-work-add-up-humboldt-naturgemalde.jpg` | Alexander von Humboldt and Aimé Bonpland | Geographie der Pflanzen in den Tropen-Ländern; ein Naturgemälde der Anden (detail: the plate without its border and title) | 1807 | Zentralbibliothek Zürich | https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Ideen_zu_einer_Geographie_der_Pflanzen_nebst_einem_Naturgem%C3%A4lde_der_Tropenl%C3%A4nder_-_000012142.jpg | Public domain |
+| `why-people-dont-use-issue-trees.md` | `why-people-dont-use-issue-trees-durer-melencolia.jpg` | Albrecht Dürer | Melencolia I (detail) | 1514 | The Metropolitan Museum of Art, New York (43.106.1); https://www.metmuseum.org/art/collection/search/336228 | https://commons.wikimedia.org/wiki/File:Melencolia_I_MET_DP820348.jpg | CC0 |

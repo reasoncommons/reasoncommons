@@ -3,9 +3,12 @@ title: "Making work add up: using Reason Commons on itself"
 created: 2026-10-13
 date: 2026-10-13
 authors: [ "David Joseph" ]
+image: /blog/images/making-work-add-up-humboldt-naturgemalde.jpg
 ---
 
 # Making work add up: using Reason Commons on itself
+
+![Alexander von Humboldt and Aimé Bonpland, Naturgemälde der Anden (detail), 1807](/blog/images/making-work-add-up-humboldt-naturgemalde.jpg)
 
 Several months ago, Rufus and I started collaborating on a shared vision: making collaboration itself easier by tackling a particularly elusive bottleneck, which is getting a team's work to add up. To put it less vaguely: how can a group that shares a goal make sure the work its members do stays aligned with that goal?
 

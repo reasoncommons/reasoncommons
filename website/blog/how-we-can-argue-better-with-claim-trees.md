@@ -3,9 +3,12 @@ title: We argue badly, and nothing accumulates. How could we do better?
 created: 2026-07-05
 date: 2026-07-05
 authors: ["rufus-pollock"]
+image: /blog/images/how-we-can-argue-better-with-claim-trees-darwin-tree.jpg
 ---
 
 # We argue badly, and nothing accumulates. How could we do better?
+
+![Charles Darwin, tree sketch from Notebook B (detail), 1837](/blog/images/how-we-can-argue-better-with-claim-trees-darwin-tree.jpg)
 
 Millions of people argue every day about the things that matter most — climate change, what to do about AI, how we might build a better world. Some of it is sharp, even insightful. And almost none of it accumulates.
 

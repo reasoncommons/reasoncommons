@@ -3,9 +3,12 @@ title: "Drafting first vs asking first: two versions of one thinking skill"
 created: 2026-11-16
 date: 2026-11-16
 authors: ["rufus-pollock"]
+image: /blog/images/ltp-v2-side-by-side-hokusai-egrets.jpg
 ---
 
 # Drafting first vs asking first: two versions of one thinking skill
+
+![Katsushika Hokusai, Egrets, from Album of Drawings at One Stroke, 1823](/blog/images/ltp-v2-side-by-side-hokusai-egrets.jpg)
 
 **The new `ltp-v2` skill drafts and lets you correct; the original `ltp` asks and then records your answer. On the same small problem, v2 reached a list of actions in four turns. The original was still checking the assumption those actions depend on.**
 
