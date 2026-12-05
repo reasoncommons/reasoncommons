@@ -116,3 +116,18 @@ Not repeated: Système figuré, Talmud page, `git log --graph`, Making Software,
 - **Rufus:** a bit cold now he sees it; the pictures don't blend in. The `##` marker was a minor thing he didn't especially want. He wants the beauty and humanity of the old tree pictures infused into the page somehow. AI assists; humans do the reasoning.
 - **Sylvie (key):** it looks like an archive. The old pictures say "archive project", not "trees of reasoning". The name Reason Commons doesn't tell her what it is; "trees of thought" or "logical trees" would say more. Take the image of a tree and really play with it, for example a tree growing out of the ground, but it is thought. Warmer needs colour. The old pictures can go on the story page.
 - **What follows:** mockup C drops the old pictures and the `##`, and makes our own drawn, growing tree the main picture, on warm paper with green and one terracotta mark. The name question is Rufus's to decide; C tries "trees of thought" as a small line beside the name.
+
+## Rufus on the design system draft 2 (2026-12-06)
+
+His words, lightly trimmed:
+
+- **Green:** "I don't think the green is for links or the emphasis. I think that wants to be red, I have to say, or something else. It just doesn't look great as green… I think the green and the red look great in the trees. I just don't know what we use for, for example, links. Maybe links in pages can be green."
+- **Buttons:** "when we have things like get the skills, those want to be buttons… I don't know if the green button will work or a black button… just black and white… I don't think that just pure link looks very good."
+- **Fonts:** "we're just sticking. We don't need font alternatives."
+- **Logo:** "I like C, but I think you want more branches. So I'm wondering about something more like A. But I think the tips want to be painted… you have to have the green and red. Maybe you only have 3 branches, and you make the blobs quite big, at least when you made the very small sized one… I do think the branch need to be more symmetrical… almost like option A, but where you dropped the first little branch on the left… and you had the 3 main ones that look fairly equal with different colored blobs. 2 could be green and 1 could be red… Maybe the red would be in the middle."
+- **Name:** "I agree on the naming for now." (Keep "Reason Commons · trees of thought".)
+- **Blog:** "the design of the blogs looks good… in the blog listing whether we could show images. I think images are really just great to see them all the time… the option in Flowershow for the kind of Substack style layout, the more like newspaper layout. I think that's kind of better."
+- **Skills page:** "not bad, though a little bit busy… whether it's worth using the 2 column there or having it… just 1 column. And if you want examples of what happens, it's in the same column."
+- **Guide:** "the one thing is not centered. Everything seems to be left centered with a blank right column, but that could make sense."
+- **General pages:** "I don't know also what you have just for general pages which are just in the general Flowershow style. And what happens if we want a table of contents."
+- **Overall:** "This design system looks very close. Great job."

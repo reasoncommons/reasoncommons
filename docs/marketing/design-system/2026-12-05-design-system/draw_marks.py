@@ -55,36 +55,31 @@ def sym(id, ink, paint):
 
 out = ['<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>']
 
-# A · the sketch: a leaning pen tree, five strokes and two cross-bars, one painted tip
-r = random.Random(11)
-A = [
- [(29.5, 60, 7.4), (30.5, 51, 6.8), (33, 43.5, 6.2), (32, 37, 5.6)],
- [(32.6, 42, 5.4), (25, 34.5, 4.8), (19.5, 30, 4.2), (12, 15.5, 3.2)],
- [(32, 38, 5.0), (34.5, 28, 4.2), (32.5, 19, 3.6), (34, 8.5, 3.0)],
- [(32.6, 40.5, 5.2), (41.5, 33.5, 4.6), (46, 31.5, 4.0), (53.5, 20.5, 3.2)],
- [(21, 31.5, 3.6), (14, 32.5, 3.2), (6.5, 29, 2.8)],
- [(8.2, 17.6, 2.8), (15.6, 13.2, 2.8)],
- [(4.6, 25.6, 2.6), (7.6, 32.6, 2.6)],
-]
-out.append(sym('m-a', [stroke(p, r) for p in A], [(blob(55.6, 15.2, 5.4, r), 'green')]))
+# Round two (6 Dec): three fairly equal branches in ink, each tip a dab of paint: green, red, green.
+def tree(id, seed, strokes, blobs):
+    r = random.Random(seed)
+    out.append(sym(id, [stroke(p, r) for p in strokes], [(blob(x, y, rad, r), c) for x, y, rad, c in blobs]))
 
-# B · the branch, by hand: the ├ and └ of a text tree, with a dab of green and a dab of red
-r = random.Random(5)
-B = [
- [(13.5, 6.5, 6.0), (14.8, 20, 6.4), (13.6, 34, 6.0), (14.4, 47.5, 5.6)],
- [(14.6, 21.5, 5.6), (24, 22.8, 5.2), (34.5, 21.4, 4.6)],
- [(14.2, 47.2, 5.6), (24.5, 46, 5.2), (34.5, 47.4, 4.6)],
-]
-out.append(sym('m-b', [stroke(p, r) for p in B], [(blob(48.5, 21.5, 8.2, r), 'green'), (diamond(48.5, 46.5, 10.6, r), 'red')]))
-
-# C · ink and paint: a three-stroke fork carrying two round fruits, painted a little off the line
-r = random.Random(23)
-C = [
- [(30.5, 60.5, 7.6), (32, 50, 7.0), (31, 41, 6.4)],
- [(31.2, 43.5, 6.0), (24.5, 34, 5.2), (21.5, 22.5, 4.2)],
- [(31.5, 44.5, 6.0), (40, 37, 5.2), (44.5, 28, 4.2)],
-]
-out.append(sym('m-c', [stroke(p, r) for p in C], [(blob(18.6, 13.2, 10.2, r), 'green'), (blob(48.4, 18.4, 9.4, r), 'red')]))
+TRUNK = [(31.5, 61, 7.4), (32.4, 52.5, 6.8), (31.7, 44.5, 6.2)]
+LEFT = [(31.5, 46, 5.6), (24.5, 38.5, 5.0), (19, 31.5, 4.4), (15.8, 23.5, 3.6)]
+MID = [(32, 45.5, 5.6), (33.1, 36, 5.0), (31.6, 27, 4.2), (32.4, 19.5, 3.6)]
+RIGHT = [(32.4, 46, 5.6), (39.8, 39, 5.0), (45.4, 32, 4.4), (48.4, 24, 3.6)]
+FRUIT = [(14.2, 15.4, 7.6, 'green'), (32.6, 10.6, 7.6, 'red'), (50.2, 15.8, 7.6, 'green')]
+tree('m-1', 31, [TRUNK, LEFT, MID, RIGHT], FRUIT)
+# the same with one small bare twig low on the left, as in the first sketch
+tree('m-2', 31, [TRUNK, LEFT, MID, RIGHT, [(25.5, 39.8, 3.6), (18.5, 41.5, 3.0), (12, 39.5, 2.5)]], FRUIT)
+# a wider, lower crown, nearer Cohoon's tree
+tree('m-3', 44, [[(31.6, 61, 7.4), (32.3, 54, 6.8), (31.8, 48.5, 6.2)],
+                 [(31.5, 50, 5.6), (22.5, 44, 5.0), (15, 37.5, 4.4), (10.5, 29.5, 3.6)],
+                 [(32, 49.5, 5.6), (33, 39, 5.0), (31.6, 29.5, 4.2), (32.3, 22, 3.6)],
+                 [(32.4, 50, 5.6), (41.5, 44, 5.0), (49, 37.5, 4.4), (53.5, 29.5, 3.6)]],
+     [(9.4, 20.8, 7.8, 'green'), (32.5, 12.6, 7.8, 'red'), (54.6, 21, 7.8, 'green')])
+# the cut for a browser tab: shorter, thicker branches and much bigger fruit
+tree('m-s', 7, [[(32, 62, 9.5), (32, 47, 8.6)],
+                [(31.5, 49, 8.0), (23, 40, 7.2), (17, 31, 6.4)],
+                [(32, 48, 8.0), (32.2, 30, 6.4)],
+                [(32.5, 49, 8.0), (41, 40, 7.2), (47, 31, 6.4)]],
+     [(11.8, 21.5, 10.2, 'green'), (32, 12.4, 10.2, 'red'), (52.2, 21.5, 10.2, 'green')])
 
 out.append('<symbol id="m-e" viewBox="0 0 64 64"><text x="32" y="50" text-anchor="middle" font-family="Literata, Georgia, serif" font-weight="500" font-size="54" fill="currentColor">R</text></symbol>')
 out.append('</defs></svg>')

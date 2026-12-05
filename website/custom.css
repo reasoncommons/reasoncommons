@@ -471,3 +471,23 @@ a.rc-card:hover {
 @media (min-width: 900px) { .layout-inner:has(.changelog) { max-width: 1068px; width: calc(100% - 32px); grid-template-columns: minmax(0, 1fr); } }
 .changelog { max-width: none; }
 .changelog-entry-body { max-width: 44rem; }
+
+/* 6 Dec 2026: green and red belong to the trees. Buttons are ink; a link standing
+   on its own is ink with a fine underline; green stays for links in running text. */
+.rch a.rch-go, .rch .rch-down a {
+  display: inline-block; font-family: var(--font-body); font-size: 16px; font-weight: 500; line-height: 1.2; letter-spacing: 0;
+  background: var(--color-foreground); color: var(--color-background); border: 1px solid var(--color-foreground);
+  padding: 13px 22px; text-decoration: none;
+}
+.rch a.rch-go:hover { background: transparent; color: var(--color-foreground); }
+.rch .rch-down a { background: transparent; color: var(--color-foreground); }
+.rch .rch-down a:hover { background: var(--color-foreground); color: var(--color-background); }
+.rch p.rch-down { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+.rch .rch-down a.rch-go { background: var(--color-foreground); color: var(--color-background); }
+.rch .rch-down a.rch-go:hover { background: transparent; color: var(--color-foreground); }
+.rch p.rch-links a, .rch p.rch-footnav a { color: var(--color-foreground); text-decoration: underline; text-decoration-color: var(--rch-rule); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.rch p.rch-links a:hover { text-decoration-color: var(--color-foreground); }
+.rch-step b { color: var(--rch-muted); }
+.rch ul.rch-list li::marker { color: var(--rch-muted); }
+.rch-prompt { border-left-color: var(--color-foreground); }
+.rch-sum span { border-bottom-color: var(--color-foreground); }

@@ -13,7 +13,7 @@ created: 2026-06-06
 <h1 class="rch-h1"><span>Have better discussions.</span> <span>Make better plans.</span></h1>
 <p class="rch-lede">There is a proven way to think through hard questions: lay out the reasoning as a tree. Industry has used it for decades, but rarely anyone else, because the trees took an expert to build and keep up. AI changes that.</p>
 <p class="rch-lede rch-lede-2">Reason Commons brings the method to the AI you already use.</p>
-<p class="rch-down"><a href="#how">See how it works ↓</a></p>
+<p class="rch-down"><a class="rch-go" href="/skills">Get the skills</a> <a href="#how">See how it works</a></p>
 </div>
 <div class="rch-plate">
 <p class="rch-label">Trees of thought</p>
@@ -209,7 +209,7 @@ created: 2026-06-06
 <p>I want to think through: (your question, however rough).</p>
 </div>
 </div>
-<p class="rch-cta"><a class="rch-go" href="/skills">Get the skills →</a></p>
+<p class="rch-cta"><a class="rch-go" href="/skills">Get the skills</a></p>
 <div class="rch-foot">
 <div>
 <p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="/ltp">Read the Guide</a>.</p>

@@ -55,13 +55,21 @@ h3 { font-size: 23px; line-height: 1.25; }
 /* Something a person says. */
 .say { background: var(--paper-2); border: 1px solid var(--rule); padding: 18px 20px; font-family: var(--serif); font-style: italic; font-size: 18px; line-height: 1.5; }
 /* Something to copy and paste. */
-.prompt { max-width: 760px; background: var(--paper-2); border: 1px solid var(--rule); border-left: 3px solid var(--green); padding: 18px 20px; font-family: var(--mono); font-size: 13.5px; line-height: 1.65; overflow-wrap: anywhere; }
+.prompt { max-width: 760px; background: var(--paper-2); border: 1px solid var(--rule); border-left: 3px solid var(--ink); padding: 18px 20px; font-family: var(--mono); font-size: 13.5px; line-height: 1.65; overflow-wrap: anywhere; }
 .prompt p + p { margin-top: 12px; }
 /* A numbered step. */
 .step { font-family: var(--serif); font-size: 22px; font-weight: 500; line-height: 1.3; margin: 0 0 8px; }
-.step b { font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--green); margin-right: 10px; vertical-align: 3px; }
-/* The one big link on a page. */
-.go { font-family: var(--serif); font-size: 23px; font-weight: 500; }
+.step b { font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--muted); margin-right: 10px; vertical-align: 3px; }
+/* Buttons: the one main thing to do on a screen is a solid ink button; a second choice is an outline. Square corners. */
+.btn { display: inline-block; font-family: var(--sans); font-size: 16px; font-weight: 500; line-height: 1.2; background: var(--ink); color: var(--paper); border: 1px solid var(--ink); padding: 13px 22px; text-decoration: none; }
+.btn:hover { background: transparent; color: var(--ink); }
+.btn-quiet { background: transparent; color: var(--ink); }
+.btn-quiet:hover { background: var(--ink); color: var(--paper); }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+/* Links: green only inside running text. A link standing on its own (a "more" line, a list of pages) is ink with a fine underline. */
+.link, .links a, .footnav a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.link:hover, .links a:hover { text-decoration-color: var(--ink); }
+.links { font-family: var(--mono); font-size: 12.5px; margin-top: 18px; }
 /* Portraits: grey, cropped 4:3. Paintings: full colour, laid into the paper. */
 .portrait { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; filter: grayscale(1) contrast(1.03); }
 .plate { width: 100%; mix-blend-mode: multiply; }
@@ -80,7 +88,7 @@ h3 { font-size: 23px; line-height: 1.25; }
 .prose h2 { font-size: 27px; margin-top: 48px; }
 .prose h3 { font-size: 21px; margin-top: 34px; }
 .prose ul, .prose ol { padding-left: 1.2em; margin: 18px 0 0; display: grid; gap: 6px; }
-.prose li::marker { color: var(--green); }
+.prose li::marker { color: var(--muted); }
 .prose blockquote { margin: 24px 0 0; padding: 2px 0 2px 20px; border-left: 2px solid var(--ink); font-family: var(--serif); font-style: italic; font-size: 19px; }
 .prose code { font-family: var(--mono); font-size: 0.86em; background: var(--paper-2); padding: 1px 5px; }
 .prose table { border-collapse: collapse; width: 100%; font-size: 15px; }
