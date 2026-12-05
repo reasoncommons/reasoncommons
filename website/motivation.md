@@ -1,3 +1,8 @@
+---
+title: Motivation
+description: Why groups keep losing what they work out, and what Reason Commons is meant to change.
+---
+
 <!-- Generated from motivation.md; edit that canonical source and run python3 scripts/export-website.py. -->
 
 # Motivation

@@ -463,3 +463,8 @@ a.rc-card:hover {
   .rch-pair { grid-template-columns: minmax(0, 1fr); gap: 36px; margin-top: 32px; }
   .rch p.rch-sum { font-size: 19px; }
 }
+
+/* Changelog: use the same width as the top bar's rule, not the reading column. */
+@media (min-width: 900px) { .layout-inner:has(.changelog) { max-width: 1068px; width: calc(100% - 32px); grid-template-columns: minmax(0, 1fr); } }
+.changelog { max-width: none; }
+.changelog-entry-body { max-width: 44rem; }

@@ -75,6 +75,9 @@ def export(root: Path, check: bool = False) -> list[str]:
         content = source.read_bytes()
         if item['format'] == 'markdown':
             content = public_markdown(root, manifest, item['source'], content.decode()).encode()
+            # Site-only frontmatter (page title, description) the canonical source does not carry.
+            if item.get('frontmatter'):
+                content = f"---\n{item['frontmatter']}\n---\n\n".encode() + content
         if destination.exists() and destination.read_bytes() == content:
             continue
         changed.append(item['destination'])

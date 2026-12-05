@@ -1,3 +1,8 @@
+---
+title: Skills
+description: Install the skill in Claude Code or Codex and think a question through as a tree.
+---
+
 <!-- Generated from skills/README.md; edit that canonical source and run python3 scripts/export-website.py. -->
 
 # LTP skill

@@ -7,12 +7,14 @@
     {
       "source": "motivation.md",
       "destination": "website/motivation.md",
-      "format": "markdown"
+      "format": "markdown",
+      "frontmatter": "title: Motivation\ndescription: Why groups keep losing what they work out, and what Reason Commons is meant to change."
     },
     {
       "source": "skills/README.md",
       "destination": "website/skills/README.md",
-      "format": "markdown"
+      "format": "markdown",
+      "frontmatter": "title: Skills\ndescription: Install the skill in Claude Code or Codex and think a question through as a tree."
     },
     {
       "source": "ltp/ltp-model.yaml",

@@ -50,5 +50,6 @@
       "href": "https://github.com/reasoncommons/reasoncommons"
     }
   ],
-  "showEditLink": true
+  "showEditLink": true,
+  "showSidebar": false
 }
