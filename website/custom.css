@@ -299,7 +299,7 @@ a.rc-card:hover {
   --rch-paper-2: #ecece7;
   --rch-muted: #66665f;
   --rch-rule: #d8d8d1;
-  --rch-differ: #bf4426;
+  --rch-differ: #b94124;
   --rch-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 [data-theme="dark"] {

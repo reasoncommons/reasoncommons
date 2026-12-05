@@ -19,7 +19,6 @@ created: 2026-06-06
 <p class="rch-label">Trees of thought</p>
 <h2 class="rch-h2">A tree is one of the oldest pictures of thought: one trunk, many branches, everything connected.</h2>
 <img src="/images/home/cohoon-tree-of-life.jpg" width="1138" height="698" alt="A painted tree with green leaves and round red and green fruit: Hannah Cohoon's Tree of Life, 1854." />
-<p class="rch-label rch-credit">The Tree of Life · Hannah Cohoon, 1854</p>
 </div>
 <div class="rch-section" id="how">
 <p class="rch-label">Where it comes from</p>
