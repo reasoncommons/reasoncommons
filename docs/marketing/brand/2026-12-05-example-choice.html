@@ -1,0 +1,417 @@
+<title>Choosing the Core Example</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,650&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one reading column; each story is a self-contained card with four stops (says, tree, question, later). */
+:root {
+  --bg: #f3f5f2;
+  --surface: #ffffff;
+  --fg: #1d2622;
+  --muted: #5b6862;
+  --line: #d7ddd8;
+  --accent: #1f6b5c;
+  --accent-soft: #e2efea;
+  --warn: #8a5a12;
+  --warn-soft: #f7eedc;
+  --tree-bg: #eef1ee;
+  --display: "Literata", Georgia, serif;
+  --body: "Public Sans", system-ui, -apple-system, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141a17; --surface: #1c2420; --fg: #e3e9e5; --muted: #9aa8a1; --line: #2f3a35;
+    --accent: #6cc3ad; --accent-soft: #1f3530; --warn: #e2b664; --warn-soft: #362c1a; --tree-bg: #222b27;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141a17; --surface: #1c2420; --fg: #e3e9e5; --muted: #9aa8a1; --line: #2f3a35;
+  --accent: #6cc3ad; --accent-soft: #1f3530; --warn: #e2b664; --warn-soft: #362c1a; --tree-bg: #222b27;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 var(--body); }
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 32px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 650; text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: 1.9rem; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.15rem; }
+p { margin: 0; }
+.lede { color: var(--muted); font-size: 1.05rem; }
+.stack { display: grid; gap: 12px; }
+.rec { background: var(--accent-soft); border-radius: 10px; padding: 18px 20px; display: grid; gap: 10px; }
+.rec ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.label { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.note { background: var(--warn-soft); border-radius: 10px; padding: 18px 20px; display: grid; gap: 10px; }
+.note .label { color: var(--warn); }
+.note ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: grid; gap: 16px; }
+.card header { display: grid; gap: 4px; }
+.role { font-size: 0.78rem; font-weight: 600; color: var(--accent); }
+.says { font-family: var(--display); font-style: italic; font-size: 1.02rem; border-left: 3px solid var(--line); padding-left: 12px; }
+.step { display: grid; gap: 6px; min-width: 0; }
+pre { margin: 0; background: var(--tree-bg); border-radius: 8px; padding: 12px 14px; overflow-x: auto; font: 12.5px/1.5 var(--mono); }
+.qa { font-size: 0.95rem; display: grid; gap: 4px; }
+.qa b { font-weight: 600; }
+.verdict { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 0.92rem; }
+.verdict div { display: grid; gap: 2px; min-width: 0; }
+.verdict .good b { color: var(--accent); }
+.verdict .weak b { color: var(--warn); }
+.src { font-size: 0.82rem; color: var(--muted); }
+a { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+details { font-size: 0.9rem; }
+summary { cursor: pointer; color: var(--muted); }
+details pre { margin-top: 8px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 0.8rem; }
+td.y { color: var(--accent); }
+td.n { color: var(--warn); }
+.key { font: 12.5px/1.5 var(--mono); color: var(--muted); }
+@media (max-width: 520px) { .verdict { grid-template-columns: 1fr; } h1 { font-size: 1.6rem; } .card { padding: 14px; } pre { font-size: 11.5px; padding: 10px; } }
+</style>
+
+<div class="wrap">
+
+<header class="stack">
+  <p class="label">Reason Commons · examples · 5 Dec 2026</p>
+  <h1>Which story should carry the site?</h1>
+  <p class="lede">Six candidates for the example on the home page and in the explainer. Each one goes through the four steps the site shows: what someone says out loud, the first tree, one question back, and a report that lands later.</p>
+</header>
+
+<section class="rec">
+  <p class="label">My recommendation</p>
+  <p><b>Core: "Should we move to a four-day week?"</b> It is the only candidate that is a discussion and a plan, light, and backed by a strong public report. Anyone who works has a view, and a real trial report lands on it cleanly, limits and all.</p>
+  <ul>
+    <li>Supporting: sales next quarter (a team goal), clean energy (a view to test), advanced AI (a question you keep coming back to).</li>
+    <li>Runner-up core: "How many days should we be in the office?" Its run was the sharpest of the six, but the subject is sore in many workplaces.</li>
+  </ul>
+</section>
+
+<section class="stack">
+  <h2>Side by side</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Story</th><th>Discussion and plan</th><th>Public report</th><th>Tone</th></tr></thead>
+    <tbody>
+      <tr><td>Four-day week</td><td class="y">Both</td><td class="y">Strong</td><td class="y">Light</td></tr>
+      <tr><td>Office days</td><td class="y">Both</td><td class="y">Strong</td><td class="n">Sore for some</td></tr>
+      <tr><td>Sales next quarter</td><td class="n">Plan</td><td class="n">Weak</td><td class="y">Light</td></tr>
+      <tr><td>Move out of the city</td><td class="y">Both</td><td class="n">Weak</td><td class="y">Warm</td></tr>
+      <tr><td>Clean energy</td><td class="n">Discussion</td><td class="y">Strong</td><td class="y">Hopeful</td></tr>
+      <tr><td>Advanced AI</td><td class="n">Discussion</td><td class="y">Strong</td><td class="n">Heavy</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="stack">
+  <h2>How these were made</h2>
+  <p>Every tree here comes from a real run of the <code>ltp-v2</code> skill: a fresh agent read the skill and followed it, three turns each. I wrote the person's side (their opening words, their answer, the report they bring). The trees keep the skill's wording but are cut to four branches and redrawn in the site's style, and where a report lands is tidied; open "Full first draft" to see what the skill actually showed. Every report figure was checked against its source.</p>
+  <p class="key">+ supports  - limits  ? not covered  ~ reframes</p>
+</section>
+
+
+<!-- 1. Four-day week -->
+<article class="card">
+  <header>
+    <span class="role">Recommended core · a team decision</span>
+    <h3>Should we move to a four-day week?</h3>
+  </header>
+  <p class="says">"We keep talking about a four-day week. Half the team loves the idea. Others think we'd never get everything done, and I worry about customers on a Friday. I don't know if it's a good idea, or how we'd even try it."</p>
+  <div class="step">
+    <p class="label">First tree</p>
+<pre>The team gets real time back, while
+customers and the work that matters are
+served at least as well as now
+├─ Customers get help every weekday,
+│  Friday included
+├─ We know which work really matters,
+│  and cut or reshape the rest
+├─ Time off stays off
+└─ The team, sceptics included, backs it</pre>
+  </div>
+  <div class="qa">
+    <p class="label">One question back</p>
+    <p><b>AI:</b> When people say "four-day week", do they mean fewer hours, or the same hours in four days?</p>
+    <p><b>You:</b> Fewer hours, same pay, and a trial first. We're a twelve-person design studio; clients expect a same-day reply, Fridays included.</p>
+  </div>
+  <div class="step">
+    <p class="label">A report lands, weeks later</p>
+<pre>The team gets real time back, while ...
+│  + UK pilot, 2023: revenue broadly
+│    the same (+1.4%, firms that gave
+│    figures); 71% of staff less burnt
+│    out; 56 of 61 firms kept going
+│  - firms chose to join; no control
+│    group
+└─ Customers get help every weekday
+   ? the report says nothing on this:
+     still the open risk</pre>
+  </div>
+  <div class="verdict">
+    <div class="good"><b>Strong</b>Discussion and plan in one; everyone gets it; light; the report supports the idea in general and says nothing on the branch that worries them.</div>
+    <div class="weak"><b>Watch</b>Must stay one team's own decision, never a campaign. The skill reframed it as a goal, which the site would need to show or soften.</div>
+  </div>
+  <p class="src">Report: Autonomy, <a href="https://autonomy.work/portfolio/uk4dwpilotresults/">The results are in: the UK's four-day week pilot</a>, Feb 2023 (Cambridge and Boston College researchers). 61 companies, about 2,900 staff, June to December 2022.</p>
+  <details><summary>Full first draft from the skill</summary>
+<pre>G  The team gets real time back, while
+   customers and the work that matters
+   are served at least as well as now
+
+CSF1 Customers get the help they need
+     every weekday, Friday included
+CSF2 We know which work really matters,
+     and have cut or reshaped the rest
+CSF3 Time off stays off: work doesn't
+     creep into the free day or stretch
+     the other four
+CSF4 Cover and workload are shared
+     fairly, so nobody quietly carries
+     more
+CSF5 The team, sceptics included, backs
+     the new way of working
+CSF6 We can afford whatever we choose
+     (assumption: no extra hires)
+
+(G = goal, CSF = critical success
+factor: the skill's own labels. It also
+offered two other goal wordings, a
+critique table and three questions.)</pre>
+  </details>
+</article>
+
+<!-- 2. Office days -->
+<article class="card">
+  <header>
+    <span class="role">Runner-up core · a team decision</span>
+    <h3>How many days should we be in the office?</h3>
+  </header>
+  <p class="says">"We're a team of twenty and we need an office policy by January. Some people want everyone in three days a week, some want to stay fully remote. Nobody can say what the office is actually for."</p>
+  <div class="step">
+    <p class="label">First tree</p>
+<pre>By January, we know what time together
+is for, and have a working pattern that
+delivers it
+├─ Time together goes on the work that
+│  most needs it
+├─ Nobody loses out in work, voice or
+│  prospects because of where they work
+├─ It fits people's lives
+└─ New and junior people learn the work
+   and get known quickly</pre>
+  </div>
+  <div class="qa">
+    <p class="label">One question back</p>
+    <p><b>AI:</b> Who decides: you, a small group, or the whole team? And do you have an office now; when does the lease end?</p>
+    <p><b>You:</b> Three of us decide, after hearing from everyone. The lease ends in March.</p>
+  </div>
+  <div class="step">
+    <p class="label">A study lands, weeks later</p>
+<pre>├─ Nobody loses out because of where
+│  they work
+│  + Trip.com trial, 2024: no difference
+│    in performance reviews or promotions
+├─ It fits people's lives
+│  + two home days cut quits by a third
+└─ Time together goes on the work...
+   ? not touched; and it tested two home
+     days against five in, not fully
+     remote, which is the real choice</pre>
+  </div>
+  <div class="verdict">
+    <div class="good"><b>Strong</b>The best run of the six: "what is the office for?" is exactly the hidden question. A randomised trial in Nature to read against it.</div>
+    <div class="weak"><b>Watch</b>Tired and sore in many workplaces; speaks only to office workers; nearer to a policy fight than a friendly difference.</div>
+  </div>
+  <p class="src">Study: Bloom, Han and Liang, <a href="https://www.nature.com/articles/s41586-024-07500-2">Hybrid working from home improves retention without damaging performance</a>, Nature, June 2024. 1,612 graduate staff; quits fell from 7.2% to 4.8%. One firm, mostly Shanghai; a co-author chairs Trip.com.</p>
+</article>
+
+<!-- 3. Sales -->
+<article class="card">
+  <header>
+    <span class="role">Supporting · a team goal</span>
+    <h3>How do we make more sales next quarter?</h3>
+  </header>
+  <p class="says">"Sales have been flat for three quarters and we need growth next quarter. Marketing says we need more leads. Sales says we lose too many deals we already have. I'm not sure where to put our effort."</p>
+  <div class="step">
+    <p class="label">First tree</p>
+<pre>Revenue grows next quarter, and can keep
+growing after it
+├─ Enough qualified opportunities come in
+├─ We win enough of the deals we have
+├─ Enough deals close within the quarter
+└─ Existing customers stay and buy more</pre>
+  </div>
+  <div class="qa">
+    <p class="label">One question back</p>
+    <p><b>AI:</b> What growth do you need next quarter? A rough figure is enough.</p>
+    <p><b>You:</b> About 10% on last quarter. Renewals are about a third of revenue; we sell software subscriptions.</p>
+  </div>
+  <div class="step">
+    <p class="label">A finding lands, weeks later</p>
+<pre>└─ Existing customers stay and buy more
+   + Bain, 2001: in financial services,
+     5% more retention gives 25%+ more
+     profit
+   - profit, not revenue; years, not one
+     quarter; another industry
+   - our maths: renewals up 5% adds
+     about 1.7% revenue, not 10%</pre>
+  </div>
+  <div class="verdict">
+    <div class="good"><b>Strong</b>The classic planning question; sits right after "big companies have used this for decades"; the AI does real arithmetic.</div>
+    <div class="weak"><b>Watch</b>All plan, little discussion. Little public reading lands on it: the much-quoted "25% to 95%" figure has no primary source we could find.</div>
+  </div>
+  <p class="src">Finding: Fred Reichheld, <a href="https://media.bain.com/Images/BB_Prescription_cutting_costs.pdf">Prescription for cutting costs</a>, Bain &amp; Company brief, October 2001.</p>
+</article>
+
+<!-- 4. Move out of the city -->
+<article class="card">
+  <header>
+    <span class="role">Not in the set · a personal decision</span>
+    <h3>Should we move out of the city?</h3>
+  </header>
+  <p class="says">"My partner and I keep talking about moving out of the city. My partner wants space and quiet. I worry about my job and our friends. We've gone round in circles for a year."</p>
+  <div class="step">
+    <p class="label">First tree</p>
+<pre>We decide together where we'll live for
+the next few years, and we both stand
+behind it
+├─ My partner gets what space and quiet
+│  would give them
+├─ Our work holds up wherever we live
+├─ Our close friendships stay strong
+└─ We agree how and by when we'll decide</pre>
+  </div>
+  <div class="qa">
+    <p class="label">One question back</p>
+    <p><b>AI:</b> What would space and quiet give your partner? Ask them, in their words.</p>
+    <p><b>You:</b> Proper rest, and room for a workshop. And my job is hybrid: two days a week in the city.</p>
+  </div>
+  <div class="step">
+    <p class="label">A survey lands, weeks later</p>
+<pre>├─ Our work holds up wherever we live
+│  + ONS, 2014: 61-90 minute commutes
+│    worst for well-being
+│  - small effect (0.17 out of 10);
+│    daily commuters; shows a link,
+│    not a cause
+│  ~ becomes: office-day journeys under
+│    about an hour, not long bus rides</pre>
+  </div>
+  <div class="verdict">
+    <div class="good"><b>Strong</b>Warm and familiar; the skill made a good move: after a year of circling, the decision itself becomes the goal.</div>
+    <div class="weak"><b>Watch</b>Nothing to do with work, so it jars after the industry story; half the goal belongs to someone not in the chat.</div>
+  </div>
+  <p class="src">Survey: Office for National Statistics, <a href="http://web.archive.org/web/20150809154714/http://www.ons.gov.uk/ons/rel/wellbeing/measuring-national-well-being/commuting-and-personal-well-being--2014/art-commuting-and-personal-well-being.html">Commuting and personal well-being, 2014</a> (archived copy). About 60,000 people.</p>
+</article>
+
+<!-- 5. Clean energy -->
+<article class="card">
+  <header>
+    <span class="role">Supporting · a view you want to test</span>
+    <h3>Can the world switch to clean energy fast enough?</h3>
+  </header>
+  <p class="says">"I keep reading that the world can switch to clean energy in ten years, and also that it's hopeless. I want to work out what I actually think."</p>
+  <div class="step">
+    <p class="label">First tree</p>
+<pre>Have my own grounded view of how fast the
+world can switch to clean energy, and
+whether that is fast enough
+├─ I know what each claim means by
+│  "switch": power or all energy, by when
+├─ I understand what sets the pace
+├─ I can tell evidence from assumptions,
+│  on both sides
+└─ I know how sure I am, and what would
+   change my mind</pre>
+  </div>
+  <div class="qa">
+    <p class="label">One question back</p>
+    <p><b>AI:</b> Fast enough for what? I'd suggest the climate targets the articles cite, 1.5 or 2 degrees.</p>
+    <p><b>You:</b> For the targets, yes. I just want to know what I think.</p>
+  </div>
+  <div class="step">
+    <p class="label">A report lands, weeks later</p>
+<pre>├─ What each claim means by "switch"
+│  ~ this is power capacity only, against
+│    tripling by 2030, not 1.5 itself
+└─ What sets the pace
+   + 5,500 GW new by 2030; almost 940 GW
+     a year by then
+   - "still falls short of tripling"
+   - grid investment is lagging</pre>
+  </div>
+  <div class="verdict">
+    <div class="good"><b>Strong</b>Hopeful, rich in public reports, and the annotation demo already uses it. The AI catches that the report measures something narrower than the headline claim.</div>
+    <div class="weak"><b>Watch</b>Nobody can act on it on Monday: a discussion, not a plan. The goal ("a grounded view") reads abstract.</div>
+  </div>
+  <p class="src">Report: International Energy Agency, <a href="https://www.iea.org/reports/renewables-2024/executive-summary">Renewables 2024</a>, October 2024.</p>
+</article>
+
+<!-- 6. AI -->
+<article class="card">
+  <header>
+    <span class="role">Supporting · a question you keep coming back to</span>
+    <h3>Could advanced AI be bad for humanity?</h3>
+  </header>
+  <p class="says">"Could advanced AI be bad for humanity? I keep coming back to it. People I respect say it's a real danger; others say it's hype. I want to see where I actually stand."</p>
+  <div class="step">
+    <p class="label">First tree</p>
+<pre>I know where I stand on whether advanced
+AI could be bad for humanity, and why
+├─ I know which kinds of "bad" I mean
+├─ I know the strongest case for each
+│  view, and where they split
+├─ I know how much weight the people I
+│  respect deserve here
+└─ I know what would change my mind</pre>
+  </div>
+  <div class="qa">
+    <p class="label">One question back</p>
+    <p><b>AI:</b> Which kinds of "bad" worry you most: misuse, losing control, power piling up, jobs?</p>
+    <p><b>You:</b> Humans losing control of it, and power piling up with a few companies.</p>
+  </div>
+  <div class="step">
+    <p class="label">A report lands, weeks later</p>
+<pre>├─ Where the views split
+│  ~ found one: how soon abilities arrive
+│    + 100 experts: broad consensus that
+│      today's AI can't slip out of
+│      human control; on the next few
+│      years, opinion "varies greatly"
+└─ How much weight people deserve
+   ~ when 100 experts split, a split among
+     people you respect is normal
+   ? power piling up: not touched</pre>
+  </div>
+  <div class="verdict">
+    <div class="good"><b>Strong</b>Our own field and a real, recurring question. The run found a third position ("modest chance, but severe enough to watch") that sits outside danger versus hype.</div>
+    <div class="weak"><b>Watch</b>Too intense as the core, and no plan in it. The report is from January 2025; its newer editions should be read before use.</div>
+  </div>
+  <p class="src">Report: <a href="https://arxiv.org/abs/2501.17805">International AI Safety Report</a>, January 2025, chaired by Yoshua Bengio; 100 contributing experts.</p>
+</article>
+
+<section class="note">
+  <details>
+  <summary><b>What the runs showed about the skill</b></summary>
+  <ul>
+    <li><b>It always drafts a goal, not a question.</b> "Should we move to a four-day week?" became "The team gets real time back, while customers and the work that matters are served at least as well as now". That is often the most useful thing it did, but it is not the question-at-the-top tree the site shows.</li>
+    <li><b>First replies are heavy.</b> Five or six branches, three wordings of the goal, a critique table, three questions. The site promises "a question and three or four branches".</li>
+    <li><b>No marks for "views differ" or "still open".</b> The site's ◆ and ○ do not exist in the skill. One run invented a "?" for "not yet known".</li>
+    <li><b>No rule for a report that arrives later.</b> All six improvised the same sensible thing: attach it to the branches it bears on, say what it supports and what it cannot show, change no status on outside evidence alone.</li>
+  </ul>
+  </details>
+</section>
+
+
+<section class="rec">
+  <p class="label">What I need from you</p>
+  <p><b>1. Pick the core story.</b> I recommend the four-day week. Once you pick, I'll write the four worked examples and the change list for the home page, skills page and explainer.</p>
+  <p><b>2. May the site show tidied trees?</b> The real skill always drafts a goal with five or six branches, never the small four-branch question tree the site shows (details in the fold above). I recommend yes for now: tidied from real runs and labelled as such, with a lighter first reply for the skill as a follow-up task. Backup: hold the site changes until the skill is lighter.</p>
+</section>
+
+</div>
