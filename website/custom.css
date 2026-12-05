@@ -437,6 +437,9 @@ a.rc-card:hover {
 .site-navbar { font-family: var(--font-body); background-color: var(--color-background); border: 0; box-shadow: none; }
 .site-navbar-inner { max-width: 1068px; width: calc(100% - 32px); padding: 0; border-bottom: 1px solid var(--color-foreground); }
 .site-navbar-site-logo { display: none; }
+.site-navbar-site-title { flex-grow: 1 !important; }
+.site-navbar-search-container { flex-grow: 0 !important; }
+.site-navbar-links-container { flex-grow: 0 !important; }
 .site-navbar-site-name { font-family: var(--font-body); font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--color-foreground); }
 .site-navbar-site-name::after { content: " · trees of thought"; font-weight: 400; }
 .site-navbar-links-container { flex-grow: 0; gap: 18px; margin-right: 18px; }
