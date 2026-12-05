@@ -1,5 +1,6 @@
 ---
 title: We argue badly, and nothing accumulates. How could we do better?
+description: "A courtroom-grade standard for public reasoning, and why its time has come."
 created: 2026-07-05
 date: 2026-07-05
 authors: ["rufus-pollock"]

@@ -1,5 +1,6 @@
 ---
 title: Why our discussions could be better
+description: "Two careful writers, three long essays on AI risk, and the one sentence that says what they actually differ on."
 created: 2026-12-05
 date: 2026-12-05
 authors: ["rufus-pollock"]

@@ -1,5 +1,6 @@
 ---
 title: "Making work add up: using Reason Commons on itself"
+description: "Tracing a lapse in our own practice to its root cause, and shipping the fix in a pull request that obeys it."
 created: 2026-10-13
 date: 2026-10-13
 authors: [ "David Joseph" ]

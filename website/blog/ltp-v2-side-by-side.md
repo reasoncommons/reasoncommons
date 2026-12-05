@@ -1,5 +1,6 @@
 ---
 title: "Drafting first vs asking first: two versions of one thinking skill"
+description: "The same garden problem run through the original ltp skill and the new ltp-v2, and where each is stronger."
 created: 2026-11-16
 date: 2026-11-16
 authors: ["rufus-pollock"]

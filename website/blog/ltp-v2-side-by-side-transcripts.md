@@ -1,5 +1,6 @@
 ---
 title: "Drafting first vs asking first: transcripts"
+draft: true
 created: 2026-11-16
 date: 2026-11-16
 authors: ["rufus-pollock"]

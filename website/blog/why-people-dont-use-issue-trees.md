@@ -1,5 +1,6 @@
 ---
 title: Why don't people use issue trees, even when they help?
+description: "The barrier is psychological and organisational, not intellectual."
 created: 2026-07-06
 date: 2026-07-06
 authors: ["rufus-pollock"]

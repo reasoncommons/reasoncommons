@@ -1,5 +1,6 @@
 ---
 title: "Transcripts: the remote-work framing test"
+draft: true
 date: 2026-10-25
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "AI and the problem of proliferating plausible reasoning"
+description: "AI makes good arguments for anything nearly free; what's scarce now is reasoning a group can see, check and agree to rely on."
 created: 2026-10-25
 date: 2026-10-25
 authors: [ "Rufus Pollock", "David Joseph" ]
