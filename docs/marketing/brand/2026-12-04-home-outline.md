@@ -40,5 +40,5 @@ Source of the hero's idea: the early Foresight story (product repo, `foresight/s
 ## Open
 
 - The example prompt for section 6, tested.
-- A contact address for "write to us" and /about.
+- Contact address for "write to us" and /about: hello@lifeitself.org for now (Rufus, 2026-12-06).
 - Leo's 24 October record, if a named team example is wanted in section 5 later.

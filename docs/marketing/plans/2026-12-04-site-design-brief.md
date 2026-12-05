@@ -35,7 +35,7 @@ Rufus's own words to hold on to (2026-12-04):
 ## Settled and open
 
 - **Settled (Rufus, 2026-12-04):** the line, the story, the reader, the site map, home skeleton B and its sections, the skills page as a product page, the gentle words, simple first. The copy is first draft and gets polished on the page.
-- **Open:** the feel (Rufus picks from mockups), the visual direction, the mark, the example prompt, a contact address.
+- **Open:** the feel (Rufus picks from mockups), the visual direction, the mark, the example prompt. Contact address: hello@lifeitself.org for now (Rufus, 2026-12-06).
 
 ## Earlier design work (don't reopen)
 
