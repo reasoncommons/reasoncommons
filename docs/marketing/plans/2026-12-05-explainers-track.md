@@ -1,7 +1,7 @@
 ---
 title: Explainers track (sub-session goal)
 created: 2026-12-05
-status: active (step 1 script draft 4 in docs/marketing/animations/2026-12-05-whole-story-script.md, waiting for Rufus); session `reasoncommons-explainers`, worktree `.worktrees/rc-explainers`, bead `reasoncommons-91c.23` (and `.28`)
+status: active (step 1 script draft 5 in docs/marketing/animations/2026-12-05-whole-story-script.md, waiting for Rufus); session `reasoncommons-explainers`, worktree `.worktrees/rc-explainers`, bead `reasoncommons-91c.23` (and `.28`)
 ---
 
 # Explainers track
