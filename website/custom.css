@@ -591,10 +591,10 @@ a.rc-card:hover {
 .post-header .post-eyebrow { order: 1; flex: 0 0 auto; margin: 0; }
 .post-header .post-eyebrow a { color: var(--rch-muted); text-decoration: underline; text-decoration-color: var(--rch-rule); text-underline-offset: 3px; }
 .post-header .post-byline { order: 2; flex: 0 1 auto; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0; margin: 0; padding: 0; border: 0; }
-.post-header .post-byline-meta { order: 1; display: flex; gap: 0; margin: 0; padding: 0; font-size: 11.5px; }
-.post-header .post-byline-authors { order: 2; display: flex; gap: 0; margin: 0; padding: 0; }
+.post-header .post-byline-meta { order: 1; display: flex; gap: 0; margin: 0 !important; padding: 0; font-size: 11.5px; }
+.post-header .post-byline-authors { order: 2; display: flex; gap: 0; margin: 0 !important; padding: 0; }
 .post-header .post-byline-meta::before, .post-header .post-byline-authors::before { content: "·"; margin: 0 0.9ch; color: var(--rch-muted); font-family: var(--rch-mono); font-size: 11.5px; }
-.post-header .post-byline-names { display: inline; margin: 0; }
+.post-header .post-byline-names { display: inline; margin: 0 !important; }
 .post-header .page-header-author-name-wrapper + .page-header-author-name-wrapper::before { content: " and "; white-space: pre; }
 .post-header .page-header-author-name { text-decoration: none; }
 .post-header .page-header-title { order: 3; margin: 14px 0 0; }
