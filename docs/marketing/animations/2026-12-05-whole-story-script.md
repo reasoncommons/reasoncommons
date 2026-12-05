@@ -1,92 +1,48 @@
 ---
 title: Whole-story explainer, voiceover script
 created: 2026-12-05
-status: draft 3 (narrative rewrite after Rufus's notes), for Rufus's OK; nothing recorded
+status: draft 4, from Rufus's spoken draft of 5 Dec; for his OK; nothing recorded
 ---
 
 # Whole-story explainer: voiceover script
 
-One continuous script for Rufus to read in one take (and for the cloned voice to read as one request), told as a story in flowing sentences. The only pause marks are `//`, a short pause between passages. Beside each passage: the words on screen, which carry the story with the sound off, and the picture.
+Told as one story, for Rufus to read in one take (and for the cloned voice to read as one request). Built on Rufus's spoken draft of 5 Dec 2026. About 296 words, a little under two minutes at the clone's pace.
 
-The example question appears once, in square brackets, so it can be swapped when the examples track settles.
+The examples (AI, next quarter's sales) can be swapped when the examples track settles.
 
-About 280 words. At the clone's pace in version 2 (about two and a half words a second) with short pauses between passages, that is about one minute fifty.
+## Script
 
-## The script
+Look at almost any discussion, online or off. What to do about AI. How to get more sales next quarter. There is often a lot of heat, and not much light. AI will be amazing. AI could be a disaster. We should spend more on marketing. No, we should fix the product. We trade the headlines back and forth, round and round, and rarely get to what actually divides us.
 
-**1. How we talk**
+Whether it's you alone, a team or a whole society, why don't we do better?
 
-> Think of the last time you talked about a big question, like whether advanced AI could be bad for humanity. If it went like most of ours, we circled the headline, traded conclusions, and never quite reached what lay underneath. Our discussions could be better. //
+There is an old, proven way. Over the last fifty years, people have learned to lay the reasoning out as a tree, with the question at the top and what it rests on underneath. Instead of circling the headline, you walk down the tree to the exact place where you differ. Usually that is one small branch, and that you can work on.
 
-*Words on screen:* "Could advanced AI be bad for humanity?" · "We go round the headline" · "Our discussions could be better"
+Barbara Minto built one version at McKinsey in the 1960s. Eli Goldratt, the author of *The Goal*, built a much more powerful one, as part of his theory of constraints.
 
-*Picture:* the question alone in the middle; speech marks around it; thin ink lines circle it without reaching it.
+The catch was, it was hard. It took days with an expert facilitator, or consultants with the time and budget to do it properly. So mostly, only big companies used it.
 
-**2. A proven way, and why a tree helps**
+AI has changed that. At Reason Commons we have brought these techniques together and taught them to AI, so it can be the expert facilitator for you and your team. You say something rough, or hand it a document, and it drafts the tree. It clarifies what you mean and keeps track of who said what. You do the reasoning, and you decide. And the tree keeps growing, so next time you build on it instead of starting again.
 
-> There is an old, proven way to do better. You lay the reasoning out as a tree, with the question at the top and what it rests on underneath. Then you walk down it together, to the exact place where you differ. Usually it is one small branch, and that is something you can actually work on. //
+Reason Commons. Have better discussions. Make better plans.
 
-*Words on screen:* "Lay the reasoning out as a tree" · "Go down to where you differ" · "One small branch you can work on"
+## Words and pictures on screen
 
-*Picture:* the question rises; four branches write in line by line; a pointer steps down, a green dab where you agree, a red one where you differ; the other branches fade.
+The words on screen tell the story with the sound off. Most of the drawing from version 2 carries over.
 
-**3. The pedigree**
-
-> People have reasoned this way for a long time. Socrates tested views by asking what they rested on. At McKinsey, Barbara Minto taught consultants to build their thinking as a pyramid, and Eli Goldratt gave managers trees for finding root causes and planning change. //
-
-*Words on screen:* "Socrates · Athens, c. 400 BC" · "Barbara Minto · McKinsey, from 1963" · "Eli Goldratt · thinking processes, 1990s" · "Consulting firms still use it today"
-
-*Picture:* a single timeline line draws across, with a small stop for each name as it is spoken, and a last stop marked "today".
-
-**4. It took an expert**
-
-> But it always took an expert and a lot of time, so it mostly stayed with big companies, and most of us never met it. //
-
-*Words on screen:* "It took an expert" · "So only big companies used it"
-
-*Picture:* a frame with a pen figure tending a tree; a calendar filling up beside it.
-
-**5. Now, AI, and you**
-
-> Now that has changed. Bring together the method, an AI that knows it, and you, and anyone can do this. You say something rough, or hand it a document, and it drafts the tree. It clarifies what you mean and keeps track of who said what, while you do the reasoning and decide how it grows. //
-
-*Words on screen:* "The method + an AI that knows it + you" · "Say something rough. It drafts the tree." · "It clarifies and keeps track" · "You reason. You decide."
-
-*Picture:* the frame fades and the pen nib draws itself; three marks (tree, nib, a person) join with plus signs; then rough fragments and a sheet arrive, the nib writes the tree, a question mark by one branch makes its wording plainer, initials appear at branch ends, and your hand-drawn ticks land.
-
-**6. What opens up, and it keeps growing**
-
-> And now you can see where you agree, where you differ and why, and what to do next. And the tree keeps growing, so next week's conversation builds on this one, instead of starting again. //
-
-*Words on screen:* "Where you agree" · "Where you differ, and why" · "What to do next" · "It keeps growing"
-
-*Picture:* the tree leafs out, green leaves where views agree and red fruit where they differ; "explore this next"; a final "what to do" branch with a tick; a new date and a new branch growing.
-
-**7. Close**
-
-> That is Reason Commons. It works with the AI you already use. Have better discussions. Make better plans.
-
-*Words on screen:* "Reason Commons" · "Works with the AI you already use, for you and your team" · "Have better discussions. Make better plans." · the address
-
-*Picture:* the tree fades to a wash of paint; the name, a fine rule, the line, the address.
-
-## Pedigree: sources
-
-Fact-checked 5 Dec 2026. [read] means the page was opened and checked; [search only] means it was not.
-
-| Line | Source | Note |
+| Passage | Words on screen | Picture |
 |---|---|---|
-| Socrates tested views by asking what they rested on | [Stanford Encyclopedia of Philosophy, "Socrates"](https://plato.stanford.edu/entries/socrates/) [read] | His questioning tested views for consistency. He did not draw trees, so the script says only that he questioned. |
-| Barbara Minto, McKinsey, the pyramid (date on screen only) | [Wikipedia, "Barbara Minto"](https://en.wikipedia.org/wiki/Barbara_Minto) [read]; [McKinsey Alumni interview](https://www.mckinsey.com/alumni/news-and-insights/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it) [search only] | Joined 1963, the firm's first woman MBA hire; developed the Pyramid Principle into a course taught across its offices. Book year (1985 or 1987) left out on purpose. |
-| Eli Goldratt, 1990s, trees for root causes and change | [Wikipedia, "Thinking processes (theory of constraints)"](https://en.wikipedia.org/wiki/Thinking_processes_(theory_of_constraints)) [read] | Current reality tree, future reality tree and others; *The Goal* is 1984, the thinking processes came in the 1990s. Dettmer's *The Logical Thinking Process* (2007) is what our skill builds on. |
-| Consulting firms still use it today (on screen only) | [Umbrex on McKinsey problem solving](https://umbrex.com/resources/mckinsey-problem-solving/) [search only] | Widely described by practitioners; no primary firm page found. |
+| Heat, not light | "What should we do about AI?" · "How do we get more sales next quarter?" · "Lots of heat, not much light" | The question in the middle; short opposing lines pop up around it in two hands ("amazing" / "a disaster", "more marketing" / "fix the product"); ink lines circle the question without reaching it. |
+| Why don't we do better? | "You · a team · a society" · "Why don't we do better?" | The circling lines slow; groups of speech marks, one alone, then a few, then many. |
+| A tree | "Lay the reasoning out as a tree" · "Go down to where you differ" · "One small branch you can work on" | The question rises; four branches write in; a pointer steps down, a green dab where you agree, a red one where you differ; the rest fade. |
+| The pedigree | "Barbara Minto · McKinsey, 1960s" · "Eli Goldratt · *The Goal*, theory of constraints" | The timeline with two stops. Optional: a pen-and-ink Socrates head at the far left before them, with no voiceover. |
+| It took an expert | "Days with an expert facilitator" · "So only big companies used it" | A frame with a pen figure tending a tree; a calendar filling up. |
+| AI changes that | "Reason Commons teaches the method to AI" · "Say something rough. It drafts the tree." · "It clarifies and keeps track" · "You reason. You decide." · "It keeps growing" | The pen nib draws itself; fragments and a sheet arrive, the nib writes the tree, a question mark makes one branch's wording plainer, initials at branch ends, your ticks; then the leafing-out in green and red and a new branch with a new date. |
+| Close | "Reason Commons" · "Have better discussions. Make better plans." · the address | The tree fades to a wash of paint; the name, a fine rule, the line, the address. |
 
-**Cut on purpose:** "the most successful firms and thinkers use it". No source names them, so it would be puffery. **Possible addition:** "Around 1300, Ramon Llull drew all of knowledge as a tree, with roots, a trunk and branches" ([Wikipedia](https://en.wikipedia.org/wiki/Tree_of_Science_(Ramon_Llull)), search only). A literal tree and a lovely picture, at the cost of five seconds.
+## Checks on the facts
 
-## With the sound off
-
-The words on screen are short phrases that tell the story by themselves; they appear in time with the voice and stay up long enough to read.
-
-## Swapping the example
-
-The question appears in words once (passage 1) and on screen throughout. To swap it, change that phrase and the tree's four branches; nothing else in the script names the example.
+- **Minto at McKinsey in the 1960s:** true. She joined in 1963 and developed the Pyramid Principle there ([Wikipedia](https://en.wikipedia.org/wiki/Barbara_Minto)). The script says "one version", not "first", because tree diagrams of reasoning are much older.
+- **Goldratt, *The Goal*, theory of constraints:** true. *The Goal* is 1984; his tree-based thinking processes came in the 1990s ([Wikipedia](https://en.wikipedia.org/wiki/Thinking_processes_(theory_of_constraints))). Dettmer's *The Logical Thinking Process* (2007) is what our skill builds on.
+- **Left out: "based on complexity theory".** The theory of constraints comes from Goldratt's physics training and systems thinking, not complexity theory, so that claim would be open to challenge.
+- **"Over the last fifty years":** fair, from Minto in the 1960s to now.
