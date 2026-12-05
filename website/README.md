@@ -23,38 +23,46 @@ created: 2026-06-06
 </div>
 <div class="rch-section" id="how">
 <p class="rch-label">Where it comes from</p>
-<h2 class="rch-h2">An old tool that never spread</h2>
+<h2 class="rch-h2">An old approach, long proven</h2>
 <p class="rch-body">For sixty years, people whose job is hard problems have drawn them as trees: the question at the top, and under it the smaller questions it depends on.</p>
-<div class="rch-row rch-row-people">
-<div class="rch-row-text">
+<div class="rch-pair">
+<div>
+<img src="/images/home/minto.jpg" alt="Barbara Minto, smiling, seated in a grey check jacket." loading="lazy" />
 <p class="rch-label">From the 1960s</p>
 <h3 class="rch-h3">Barbara Minto, at McKinsey</h3>
 <p class="rch-body">She taught consultants to set out an argument as a pyramid, with each point resting on the ones beneath it. Her way of writing is still how consulting firms train people to think.</p>
 </div>
-<div class="rch-row-pic"><img src="/images/home/minto.jpg" alt="Barbara Minto, smiling, seated in a grey check jacket." loading="lazy" /></div>
-</div>
-<div class="rch-row rch-row-people">
-<div class="rch-row-text">
+<div>
+<img src="/images/home/goldratt.jpg" alt="Eli Goldratt, in a white shirt." loading="lazy" />
 <p class="rch-label">From the 1980s</p>
 <h3 class="rch-h3">Eli Goldratt</h3>
 <p class="rch-body">A physicist who went into factories and built a full method for finding what really stands in the way, and what to do about it. His trees link a goal, what blocks it and the change that gets past it.</p>
 </div>
-<div class="rch-row-pic"><img src="/images/home/goldratt.jpg" alt="Eli Goldratt, in a white shirt." loading="lazy" /></div>
-</div>
-<div class="rch-row rch-row-people">
-<div class="rch-row-text">
-<p class="rch-label">Since then</p>
-<h3 class="rch-h3">Big companies, and few others</h3>
-<p class="rch-body">A tree takes an expert with time and patience to build and keep up. So the method stayed with those who could pay for one: a firm reorganising, or a factory fixing its production line.</p>
-</div>
-<div class="rch-row-pic"><img src="/images/home/mckinsey.jpg" alt="About thirty-five men in suits standing outside a brick building: McKinsey colleagues at a conference in 1944." loading="lazy" /></div>
 </div>
 <p class="rch-links rch-links-end"><a href="/ltp">How the method works, in the Guide →</a></p>
 </div>
 <div class="rch-section">
+<p class="rch-label">The catch</p>
+<h2 class="rch-h2">But only big companies could use it</h2>
+<div class="rch-row rch-row-plain rch-row-first">
+<div class="rch-row-text">
+<p class="rch-body">A tree takes an expert to build, and the expert takes time.</p>
+<ul class="rch-list">
+<li>You need someone trained in the method.</li>
+<li>Building one tree takes days of careful questions.</li>
+<li>Keeping it up to date as things change is more work again.</li>
+</ul>
+<p class="rch-body">So the method stayed with those who could pay for it: a firm reorganising, a factory fixing its production line. Even there it was kept for the big occasions, not used day to day.</p>
+</div>
+<div class="rch-row-pic"><img src="/images/home/mckinsey.jpg" alt="About thirty-five men in suits standing outside a brick building: McKinsey colleagues at a conference in 1944." loading="lazy" /></div>
+</div>
+</div>
+<div class="rch-section">
 <p class="rch-label">What's new</p>
 <h2 class="rch-h2">What AI changes</h2>
-<p class="rch-body">You no longer need the expert. You talk, and your AI drafts the tree and keeps it. You do the reasoning and decide what stands.</p>
+<p class="rch-body">An AI can now learn this method and apply it with you. That is the change: not AI on its own, but a proven technique, an AI that knows it, and you.</p>
+<p class="rch-sum"><span>the method</span> <b>+</b> <span>an AI that knows it</span> <b>+</b> <span>you</span></p>
+<p class="rch-body">Your AI drafts the tree and keeps it up to date. You do the reasoning, and you decide how it develops.</p>
 <div class="rch-row">
 <div class="rch-row-text">
 <p class="rch-step"><b>1</b> Say it out loud, however rough</p>
