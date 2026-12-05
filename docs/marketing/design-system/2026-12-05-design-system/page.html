@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Reason Commons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
+<link rel="stylesheet" href="system.css">
+<style>
+/* Additions for a general page (not yet in system.css). */
+/* A reading column on the left, "On this page" in the right column. */
+.with-toc { display: grid; grid-template-columns: minmax(0, 680px) 230px; justify-content: space-between; column-gap: 56px; }
+.with-toc > * { grid-column: 1; min-width: 0; }
+.toc { grid-column: 2; grid-row: 1 / span 9; align-self: start; position: sticky; top: 28px; margin-top: 60px; padding-left: 20px; border-left: 1px solid var(--rule); }
+.toc ul { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 7px; }
+.toc ul + .label { margin-top: 26px; }
+.toc .links { margin-top: 10px; }
+.pagehead { padding-top: 56px; }
+.pagehead h1 { font-size: clamp(32px, 4.4vw, 46px); margin: 0 0 16px; }
+.standfirst { font-family: var(--serif); font-style: italic; font-size: 21px; line-height: 1.45; color: var(--muted); }
+.prose { font-size: 18px; line-height: 1.68; margin-top: 36px; }
+.prose h2, .prose h3 { scroll-margin-top: 24px; }
+.prose li { padding-left: 4px; }
+.prose ol { gap: 12px; }
+.prose .btns { margin-top: 44px; }
+@media (max-width: 820px) {
+  .with-toc { grid-template-columns: minmax(0, 1fr); }
+  .toc { grid-column: 1; grid-row: auto; position: static; margin: 28px 0 0; padding: 14px 0 16px; border-left: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .pagehead { padding-top: 32px; }
+  .standfirst { font-size: 19px; }
+  .prose { font-size: 17px; margin-top: 28px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="bar"><a class="name" href="#"><span><b>Reason Commons</b> · trees of thought</span></a><nav><a href="skills.html">Skills</a><a href="guide.html">Guide</a><a href="blog-list.html">Blog</a><a href="page.html" aria-current="page">About</a></nav></div>
+
+<div class="with-toc">
+<div class="pagehead">
+<h1>About</h1>
+<p class="standfirst">What Reason Commons is, the three strands of the work, who is behind it, and how to follow along.</p>
+</div>
+
+<aside class="toc">
+<p class="label">On this page</p>
+<ul class="links">
+<li><a href="#strands">Three strands</a></li>
+<li><a href="#who">Who is behind it</a></li>
+<li><a href="#follow">Follow along and get involved</a></li>
+<li><a href="#contributors">For contributors</a></li>
+</ul>
+</aside>
+
+<div class="prose">
+<p>Reason Commons is a project exploring a better way for groups to think together and turn that thinking into action. A group lays out what it is trying to achieve, what is blocking it and why, and what to do about it, and maps evidence and discussion onto that, so it builds one shared structure anyone can inspect, instead of talking past each other in threads that never add up.</p>
+<p>We are building AI tooling to make this cheap enough to actually use. AI drafts the trees from material you already have and, the part we are most excited about, folds ongoing discussion back into them as notes on the tree, so the analysis keeps improving over time instead of scrolling away.</p>
+<p>Underneath, the structure comes from the <a href="guide.html">Logical Thinking Process</a>, a forty-year-old method from the Theory of Constraints. It is how the work gets done, not something you need to learn first: we keep its rigour without requiring its vocabulary.</p>
+<p>There is no app to sign up for. There is <a href="skills.html">a skill</a> you can install in Claude Code or Codex today, <a href="#">an explainer series</a>, and a live application to one movement's strategy. Enough to judge whether it is worth adopting, joining, or funding.</p>
+
+<h2 id="strands">Three strands</h2>
+<ol>
+<li><b>Tooling.</b> AI-assisted tooling for creating, maintaining and evolving a group's shared reasoning, with a way to connect ongoing discussion to it so it stays current.</li>
+<li><b>Community adoption.</b> Working with communities already engaged in complex reasoning, starting with AI safety and governance, then effective altruism, climate and social movements, to demonstrate the approach and develop the practices that make it stick.</li>
+<li><b>Our own community.</b> Trying the approach within <a href="#">Second Renaissance</a>, which Rufus co-founded, where valuable contributions currently stay fragmented.</li>
+</ol>
+
+<h2 id="who">Who is behind it</h2>
+<p>A collaboration between <a href="#">Rufus Pollock</a> and <a href="#">David Joseph</a>.</p>
+
+<h2 id="follow">Follow along and get involved</h2>
+<p>Development happens in the open on <a href="https://github.com/reasoncommons/reasoncommons">GitHub</a>; planning is in <a href="https://github.com/reasoncommons/reasoncommons/issues">issues</a>. There is a low-volume update list: occasional updates, monthly at most. For why this matters, see <a href="#">motivation</a>.</p>
+
+<h3 id="contributors">For contributors</h3>
+<p>Repository layout, conventions, and the AI-agent skills are documented in <a href="https://github.com/reasoncommons/reasoncommons/blob/main/AGENTS.md"><code>AGENTS.md</code></a>.</p>
+
+<p class="btns"><a class="btn" href="skills.html">Get the skills</a><a class="btn btn-quiet" href="guide.html">Read the Guide</a></p>
+</div>
+</div>
+
+<div class="foot" style="margin-top:56px;border-top:1px solid var(--rule)">
+<p>Made by Rufus Pollock and David Joseph.</p>
+<p class="footnav"><a href="#">The long version</a> <a href="#">Glossary</a> <a href="#">Changelog</a> <a href="#">Demos</a> <a href="#">Explainers</a></p>
+</div>
+</div>
+</body>
+</html>
