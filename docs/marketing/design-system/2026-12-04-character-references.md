@@ -105,7 +105,8 @@ Not repeated: Système figuré, Talmud page, `git log --graph`, Making Software,
 ## Rufus's reaction to the board, 2026-12-05
 
 - **Loves as pictures:** Darwin's notebook, the Marshall Islands stick chart, Klee, Humboldt and Bonpland. Less grabbed by Cohoon as a picture, though the colouring is beautiful. Unsure how far any of them should shape the design itself.
-- **The feel:** keep the type and colours of the living brief artifact (Literata headings, Figtree/Plex text, mono labels with the blue `##`, paper and one blue). It has an architect's, draftsman's feel. Working phrase: "the architecture of thought". Architecture as craft and humanity as well as engineering; Christopher Alexander comes to mind. Thought is human: AI supports a reasoned structure, it doesn't make it cold.
+- **The feel (corrected 2026-12-05):** not an architecture direction. Rufus means the style of the living brief artifact page itself, literally, as the starting site style: the fine rule and mono line at the top ("Draft 5 · 5 Dec 2026 · current work only"), Literata headings, Figtree/Plex text, mono labels with the blue `##`, paper and one blue. "The architecture of thought" was a passing thought he asked for an honest view on, not a brief.
+- **Add as references:** Alexander's "A City is Not a Tree" diagrams and pages from *A Pattern Language*.
+- **Copyright:** fair use is fine for in-copyright pictures (Gaines, Massin, Neurath) on a narrative story page; no special licence checks needed.
 - **Anti-reference:** Making Software. Cold, engineering, abstract. Gaines is fine because it is an artist's work, but don't go that mathematical.
 - **New idea:** a story page, separate from the home page, that tells the history of tree pictures and trees of knowledge with these images, annotated as on the board. Gaines, Talmud, Massin and the rest can live there.
-- "The architecture of thought" is a design idea for now, not site copy (front-facing words are learned from use).
