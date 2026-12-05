@@ -24,8 +24,14 @@ created: 2026-06-06
 <div class="rch-section" id="how">
 <p class="rch-label">Where it comes from</p>
 <h2 class="rch-h2">An old approach, long proven</h2>
-<p class="rch-body">For sixty years, people whose job is hard problems have drawn them as trees: the question at the top, and under it the smaller questions it depends on.</p>
+<p class="rch-body">For eighty years, people whose job is hard problems have drawn them as trees: the question at the top, and under it the smaller questions it depends on.</p>
 <div class="rch-pair">
+<div>
+<img src="/images/home/ishikawa.jpg" alt="Kaoru Ishikawa, in dark-rimmed glasses and a dark suit." loading="lazy" />
+<p class="rch-label">From the 1940s</p>
+<h3 class="rch-h3">Kaoru Ishikawa</h3>
+<p class="rch-body">A professor in Tokyo who showed factory teams how to draw the causes of a problem as branches, each splitting into smaller causes. His diagram is still used in quality work around the world.</p>
+</div>
 <div>
 <img src="/images/home/minto.jpg" alt="Barbara Minto, smiling, seated in a grey check jacket." loading="lazy" />
 <p class="rch-label">From the 1960s</p>

@@ -15,3 +15,5 @@ Images in `website/images/home/`, used on the relaunched home page. Rufus's call
 | `mckinsey.jpg` | "Firm colleagues attending a 1944 conference" (564 x 360, the largest published) | https://www.mckinsey.com/about-us/overview/history-of-our-firm, 1944 timeline entry | © McKinsey & Company; fair use |
 
 Not used: a larger black-and-white portrait found on Baidu Baike's entry for Minto, because no caption names her and it looks machine-enlarged.
+
+- `ishikawa.jpg`: Kaoru Ishikawa, portrait. From https://www.toolshero.com/toolsheroes/kaoru-ishikawa/ (cropped, a name overlay painted out). Identity checked against the JUSE memorial page, https://www.juse.jp/ishikawa/e/man/. Used as fair use; rights not cleared.
