@@ -87,11 +87,11 @@ section h2::before,.story h2::before{content:"## ";color:var(--mark)}
 /* sections 3 and 4 share one sticky tree */
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;padding:48px 0;border-bottom:1px solid var(--rule)}
 .story>*{min-width:0}
-.story .steps>div{min-height:62vh;padding-bottom:32px}
+.story .steps>div{min-height:40vh;padding-bottom:32px}
 .story .steps>div:last-child{min-height:0}
 .story .steps .body{margin-top:12px}
 .story .steps h2{margin-top:0}
-.story .steps .step-label{display:block;margin-top:18px}
+.story .steps .step-label{display:block;margin-top:22px;font-family:var(--sans);font-size:17px;letter-spacing:0;color:var(--ink);font-weight:500}
 .stick{position:sticky;top:24px}
 .frame-n{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-bottom:8px;letter-spacing:.04em}
 
@@ -124,19 +124,26 @@ body.vb .hero{grid-template-columns:minmax(0,1fr)}
 body.vb .hero .plate.a-hero{display:none}
 body.vb .hero h1{max-width:18ch}
 .b-hero{margin:0 0 4px;padding:28px 0 44px;border-bottom:1px solid var(--rule)}
-.b-hero img{max-height:78vh;width:auto;max-width:100%;margin:0 auto}
-.b-hero figcaption{margin-left:auto;margin-right:auto;text-align:center}
+.b-hero{max-width:900px}
+.b-hero img{max-height:60vh;width:auto;max-width:100%}
 .b-break{padding:44px 0;border-bottom:1px solid var(--rule)}
 .b-break .plate{max-width:640px;margin:0 auto}
-body.vb .s1,body.vb .s2,body.vb .s5{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:44px;align-items:start}
+body.vb .s1,body.vb .s2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:44px;align-items:start}
 body.vb .s2{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}
-body.vb .s1>*,body.vb .s2>*,body.vb .s5>*{min-width:0}
-body.vb .s5 .roots{grid-template-columns:minmax(0,1fr)}
-body.vb .s5 .roots .tree{font-size:12.5px}
+body.vb .s1>*,body.vb .s2>*{min-width:0}
 
+
+/* B: the brief's style warmed up. Serif section headings under the mono ##, trees without boxes, question lines in Literata. */
+body.vb section h2,body.vb .story h2{font-family:var(--serif);font-size:clamp(24px,2.8vw,30px);font-weight:500;letter-spacing:-.005em;line-height:1.2;margin:0 0 16px}
+body.vb section h2::before,body.vb .story h2::before{content:"##";display:block;font-family:var(--mono);font-size:13px;font-weight:500;margin-bottom:6px}
+body.vb .tree{background:none;border:0;border-left:1px solid var(--mark);padding:4px 0 4px 18px}
+body.vb .tree .q{font-family:var(--serif);font-size:1.12em;font-weight:500}
+body.vb .loop{display:none}
+body.vb .loop-sentence{display:block}
+.loop-sentence{display:none;margin-top:18px;font-family:var(--serif);font-style:italic;font-size:18px;max-width:52ch}
 @media (max-width:820px){
   .hero,.two,.story,footer{grid-template-columns:minmax(0,1fr)}
-  body.vb .s1,body.vb .s2,body.vb .s5{grid-template-columns:minmax(0,1fr)}
+  body.vb .s1,body.vb .s2{grid-template-columns:minmax(0,1fr)}
   body.vb .s2 .plate{order:2}
   .roots{grid-template-columns:minmax(0,1fr)}
   .story .steps>div{min-height:0}
@@ -153,15 +160,15 @@ body.vb .s5 .roots .tree{font-size:12.5px}
   <div class="wrap">
     <span>Home page mockup</span>
     <button type="button" data-v="a" aria-pressed="true">A · the brief's style</button>
-    <button type="button" data-v="b" aria-pressed="false">B · pictures lead</button>
-    <span class="note">Draft copy from the home outline · trees are illustrations</span>
+    <button type="button" data-v="b" aria-pressed="false">B · warmer, pictures lead</button>
+    <span class="note" hidden>Draft copy from the home outline · trees are illustrations</span>
   </div>
 </div>
 
 <div class="wrap">
   <header class="mast">
     <span><b>Reason Commons</b></span>
-    <nav aria-label="Site"><a href="#how">How it works</a><a href="#try">Skills</a><a href="#">Guide</a><a href="#">Story</a><a href="#">Changelog</a></nav>
+    <nav aria-label="Site"><a href="#how">How it works</a><a href="#try">Skills</a><a href="#">Guide</a></nav>
   </header>
 
   <div class="hero">
@@ -200,7 +207,7 @@ body.vb .s5 .roots .tree{font-size:12.5px}
       </div>
     </div>
     <figure class="plate b-only">
-      <img src="img/darwin.jpg" width="675" height="1100" alt="Charles Darwin's 1837 notebook sketch of a branching tree, headed 'I think'.">
+      <img src="img/darwin-sketch.jpg" width="675" height="640" alt="Charles Darwin's 1837 notebook sketch of a branching tree, headed 'I think'.">
       <figcaption><b>Notebook B · Charles Darwin, 1837</b>Above his first tree of life he wrote "I think". A tree is a way of thinking before it is a picture.</figcaption>
     </figure>
   </section>
@@ -215,6 +222,7 @@ body.vb .s5 .roots .tree{font-size:12.5px}
       <p class="body">Consultants break problems into trees; Barbara Minto built a way of writing on them; Eli Goldratt, from the 1970s, made them a full method. It stayed in consulting and a few large companies.</p>
       <p class="body">Trees are hard to hold in your head and expensive to pay someone to hold, so few people used them, and nobody made them easier.</p>
       <div class="loop" aria-label="The loop"><span>hard to build</span><i>→</i><span>needs an expert</span><i>→</i><span>few can afford one</span><i>→</i><span>nobody makes it easier</span><i>↺</i></div>
+      <p class="loop-sentence">Hard to build, so it needed an expert; few could afford one, so nobody made it easier.</p>
       <p class="label" style="margin-top:14px"><a href="#">How the method works, in the Guide →</a></p>
     </div>
   </section>
@@ -233,10 +241,25 @@ body.vb .s5 .roots .tree{font-size:12.5px}
       <div data-frame="2">
         <span class="label step-label">2 · Turn it into a question, and ask what it rests on.</span>
         <p class="body">Four questions sit underneath. Views differ on two of them; that is where the discussion is.</p>
+        <pre class="tree inline-frame" aria-hidden="true"><span class="q">Would advanced AI cause
+human extinction?</span>
+├─ Could agents gain dangerous
+│  capabilities?
+├─ Would they try to evade
+│  oversight?                <span class="d">◆</span>
+├─ Would deployment give them
+│  autonomy?                 <span class="d">◆</span>
+└─ Could safeguards detect
+   and stop them?</pre>
       </div>
       <div data-frame="3">
         <span class="label step-label">3 · The AI pushes back.</span>
         <p class="body">It asks what you are assuming, so you can test it rather than take it as read.</p>
+        <pre class="tree inline-frame" aria-hidden="true">├─ Would they try to evade
+│  oversight?                <span class="d">◆</span>
+│   <span class="ai">AI: this assumes they have</span>
+│   <span class="ai">goals of their own. A premise</span>
+│   <span class="ai">you hold, or one to test?</span></pre>
       </div>
       <div data-frame="4">
         <h2>Once you have a tree, it keeps growing</h2>
@@ -260,9 +283,9 @@ human extinction?</span>
     </div>
     <div>
       <div class="stick">
-        <div class="frame-n" id="frame-n">Frame 1 of 4 · illustration</div>
+        <div class="frame-n">Illustration</div>
 <pre class="tree" id="sticky-tree" aria-live="polite"></pre>
-        <div class="tree-foot"><span class="label key"><b>◆</b> views differ</span></div>
+        <div class="tree-foot"><span class="label key" id="key"><b>◆</b> views differ</span></div>
       </div>
     </div>
   </div>
@@ -312,10 +335,6 @@ looks after</span>
         </div>
       </div>
     </div>
-    <figure class="plate b-only">
-      <img src="img/klee.jpg" width="1100" height="1332" alt="Paul Klee's 1929 painting Highways and Byways: bands of colour running towards a horizon, with a main road through the middle.">
-      <figcaption><b>Hauptweg und Nebenwege · Paul Klee, 1929</b>A main road and its side paths. Your own question and your team's goal look different, but the way through is the same.</figcaption>
-    </figure>
   </section>
 
   <section id="try">
@@ -355,8 +374,8 @@ Help me lay out the reasoning as a tree: the question at the top, the main views
     '<span class="q">Would advanced AI cause human extinction?</span>\n├─ Could agents gain dangerous capabilities?\n├─ Would they try to evade oversight?    '+D+'\n│   <span class="ai">AI: this assumes they have goals of</span>\n│   <span class="ai">their own. A premise you hold, or one</span>\n│   <span class="ai">to test?</span>\n├─ Would deployment give them autonomy?  '+D+'\n└─ Could safeguards detect and stop them?',
     '<span class="q">Would advanced AI cause human extinction?</span>\n├─ Could agents gain dangerous capabilities?\n├─ Would they try to evade oversight?    '+D+'\n├─ Would deployment give them autonomy?  '+D+'\n│   <span class="add">+ METR risk report, May 2026</span>\n│   <span class="add">  supports: access and autonomy</span>\n│   <span class="add">  limits: robustness</span>\n└─ Could safeguards detect and stop them?'
   ];
-  var tree=document.getElementById('sticky-tree'),n=document.getElementById('frame-n');
-  function show(i){tree.innerHTML=frames[i];n.textContent='Frame '+(i+1)+' of 4 · illustration';}
+  var tree=document.getElementById('sticky-tree'),key=document.getElementById('key');
+  function show(i){tree.innerHTML=frames[i];key.style.visibility=i?'visible':'hidden';}
   show(0);
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)show(+e.target.dataset.frame-1);});},{rootMargin:'-45% 0px -45% 0px'});
