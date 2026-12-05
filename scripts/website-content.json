@@ -2967,7 +2967,6 @@
   ],
   "retired_terms": {
     "patterns": [
-      "\\bissue[ -]trees?\\b",
       "\\babductio\\b",
       "\\bpromise protocol\\b"
     ],

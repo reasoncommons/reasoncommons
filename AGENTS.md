@@ -10,9 +10,10 @@ Reason Commons helps people and groups work out what they are trying to achieve 
 
 - Lead with what it changes for the people using it, not with the method or the data structure. The Logical Thinking Process is how it works underneath: name it where a page explains how it works (the Guide, the glossary, skill internals and skill trigger descriptions), not in titles, headlines or opening lines.
 - Front-facing words are provisional and learned from use. Don't coin or fix vocabulary in copy, "tree of change" and "tree of action" included; describe plainly instead. Internal working words such as "claim tree" may stay in internal docs.
-- Retired: issue trees; the Reason Commons app (`Promise-Foundation/reason-commons`) and its "spaces"; Abductio and Promise Protocol, which are not part of Reason Commons. `python3 scripts/check-website.py` rejects the retired terms on the site outside dated folders.
+- Question trees (issue trees) and thesis trees, with situation–complication–question framing, are in scope alongside the Logical Thinking Process: they are lighter and more accessible, and we support both (Rufus, 2026-12-04). Their front-facing name is for the brand track to choose.
+- Retired: the Reason Commons app (`Promise-Foundation/reason-commons`) and its "spaces"; Abductio and Promise Protocol, which are not part of Reason Commons. `python3 scripts/check-website.py` rejects the retired terms on the site outside dated folders.
 - Dated records keep their wording: changelog entries, blog posts, talk material, landing-lab results, dated plans, critiques and the YAML's acceptance receipts. Don't rewrite history to match.
-- These are David's positions of 2026-10-21, awaiting Rufus's review (bead `reasoncommons-ffm.2`); see `docs/product/plans/2026-10-21-retire-outdated-framing.md`.
+- The rest are David's positions of 2026-10-21, awaiting Rufus's review (bead `reasoncommons-ffm.2`); see `docs/product/plans/2026-10-21-retire-outdated-framing.md`.
 
 ## Where to look
 
