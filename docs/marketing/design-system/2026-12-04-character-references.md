@@ -110,3 +110,9 @@ Not repeated: Système figuré, Talmud page, `git log --graph`, Making Software,
 - **Copyright:** fair use is fine for in-copyright pictures (Gaines, Massin, Neurath) on a narrative story page; no special licence checks needed.
 - **Anti-reference:** Making Software. Cold, engineering, abstract. Gaines is fine because it is an artist's work, but don't go that mathematical.
 - **New idea:** a story page, separate from the home page, that tells the history of tree pictures and trees of knowledge with these images, annotated as on the board. Gaines, Talmud, Massin and the rest can live there.
+
+## Reaction to home mockups A and B, 2026-12-05 (Rufus and Sylvie)
+
+- **Rufus:** a bit cold now he sees it; the pictures don't blend in. The `##` marker was a minor thing he didn't especially want. He wants the beauty and humanity of the old tree pictures infused into the page somehow. AI assists; humans do the reasoning.
+- **Sylvie (key):** it looks like an archive. The old pictures say "archive project", not "trees of reasoning". The name Reason Commons doesn't tell her what it is; "trees of thought" or "logical trees" would say more. Take the image of a tree and really play with it, for example a tree growing out of the ground, but it is thought. Warmer needs colour. The old pictures can go on the story page.
+- **What follows:** mockup C drops the old pictures and the `##`, and makes our own drawn, growing tree the main picture, on warm paper with green and one terracotta mark. The name question is Rufus's to decide; C tries "trees of thought" as a small line beside the name.
