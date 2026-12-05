@@ -1,0 +1,33 @@
+---
+title: Design system and name
+description: Settle the name (Reason Commons or Trees of Thought), a logo that replaces the tree emoji, and a small design system of colours, type and page patterns.
+created: '2026-12-05'
+owner: rufus
+status: not-started
+tracker: beads
+workspace: ~/src/reasoncommons/reasoncommons
+status_notes:
+- "2026-12-05 — Colours and type exist in the shipped site theme. No logo yet. Name undecided. A second, wilder design direction has a board of ten sites with Rufus's reactions (Shantell Martin, Emergence, Dear Data, Works in Progress)."
+---
+
+# Design system and name
+
+Tasks: label `project:design-system` (beads `reasoncommons-91c.22`, `.24`, `.25`, `.26`).
+
+## What it is
+
+One page that shows the look: the logo, the colours, the fonts, and how a blog post, the skills page and the guide look in it. Plus the decision on the name.
+
+## Where it stands
+
+- Have: the feel in one line ("a notebook kept with care"), the palette and fonts on the live site, the second-direction board.
+- Missing: the name decision, logo sketches, the design system page itself, a worked second direction in the hand-drawn spirit Rufus liked.
+
+## Key files
+
+- [docs/marketing/design-system/](../docs/marketing/design-system/)
+- Earlier naming notes: [docs/marketing/brand-and-domain-naming.md](../docs/marketing/brand-and-domain-naming.md)
+
+## Done when
+
+The name is decided, a logo is on the site, and the design system page exists and matches what is live.
