@@ -1,152 +1,152 @@
 [
-  {
-    "id": "vo-01",
-    "start": 0.2,
-    "end": 2.6,
-    "text": "Take a big question."
-  },
-  {
-    "id": "vo-02",
-    "start": 2.7,
-    "end": 7.4,
-    "text": "We go round the headline, and never quite reach what lies underneath."
-  },
-  {
-    "id": "vo-03",
-    "start": 7.6,
-    "end": 9.8,
-    "text": "Our discussions could be better."
-  },
-  {
-    "id": "vo-04",
-    "start": 10.3,
-    "end": 15,
-    "text": "There is a proven way: lay the reasoning out as a tree."
-  },
-  {
-    "id": "vo-05",
-    "start": 15.2,
-    "end": 19.4,
-    "text": "Instead of arguing over the headline, you go down the tree."
-  },
-  {
-    "id": "vo-06",
-    "start": 19.5,
-    "end": 23.4,
-    "text": "Down to the exact place where you agree or differ."
-  },
-  {
-    "id": "vo-07",
-    "start": 23.8,
-    "end": 27.6,
-    "text": "It goes back to Socrates, asking question after question."
-  },
-  {
-    "id": "vo-08",
-    "start": 27.7,
-    "end": 31.5,
-    "text": "In the 1960s, Barbara Minto shaped it at McKinsey."
-  },
-  {
-    "id": "vo-09",
-    "start": 31.6,
-    "end": 35.5,
-    "text": "Then Eli Goldratt: trees of what stands in the way."
-  },
-  {
-    "id": "vo-10",
-    "start": 35.6,
-    "end": 39.6,
-    "text": "Today the most successful consultancies, companies and thinkers use it."
-  },
-  {
-    "id": "vo-11",
-    "start": 40.1,
-    "end": 44.2,
-    "text": "For decades, big companies have used it, with consultants."
-  },
-  {
-    "id": "vo-12",
-    "start": 44.4,
-    "end": 49.1,
-    "text": "But it took an expert in the room, and weeks of time."
-  },
-  {
-    "id": "vo-13",
-    "start": 49.6,
-    "end": 52.1,
-    "text": "And now, there is AI."
-  },
-  {
-    "id": "vo-14",
-    "start": 52.6,
-    "end": 56.8,
-    "text": "You say something rough, out loud. Or point at a document."
-  },
-  {
-    "id": "vo-15",
-    "start": 57,
-    "end": 60.5,
-    "text": "And the AI drafts the tree for you."
-  },
-  {
-    "id": "vo-16",
-    "start": 60.7,
-    "end": 65.3,
-    "text": "It asks what you mean, and keeps track of who said what."
-  },
-  {
-    "id": "vo-17",
-    "start": 65.5,
-    "end": 69.5,
-    "text": "The AI helps. You do the reasoning, and you decide."
-  },
-  {
-    "id": "vo-18",
-    "start": 69.9,
-    "end": 73.4,
-    "text": "Now AI can do the expert’s part, with you."
-  },
-  {
-    "id": "vo-19",
-    "start": 73.5,
-    "end": 76.65,
-    "text": "You, a proven method, and an expert helper."
-  },
-  {
-    "id": "vo-20",
-    "start": 76.9,
-    "end": 79.3,
-    "text": "And something opens up."
-  },
-  {
-    "id": "vo-21",
-    "start": 79.4,
-    "end": 82.3,
-    "text": "You can see where you agree."
-  },
-  {
-    "id": "vo-22",
-    "start": 82.4,
-    "end": 85.3,
-    "text": "Where you differ, and why."
-  },
-  {
-    "id": "vo-23",
-    "start": 85.4,
-    "end": 89,
-    "text": "What to explore next. What to do."
-  },
-  {
-    "id": "vo-24",
-    "start": 89.4,
-    "end": 94.4,
-    "text": "And once you have a tree, it keeps growing, discussion after discussion."
-  },
-  {
-    "id": "vo-25",
-    "start": 95,
-    "end": 99.7,
-    "text": "That is Reason Commons. It works with the AI you already use."
-  }
+ {
+  "start": 0.0,
+  "end": 5.21,
+  "text": "Look at almost any discussion, online or off. What to do about AI."
+ },
+ {
+  "start": 5.26,
+  "end": 7.97,
+  "text": "How to get more sales next quarter."
+ },
+ {
+  "start": 8.02,
+  "end": 11.04,
+  "text": "There is often a lot of heat, and not much light."
+ },
+ {
+  "start": 11.09,
+  "end": 14.14,
+  "text": "AI will be amazing. AI could be a disaster."
+ },
+ {
+  "start": 14.19,
+  "end": 16.22,
+  "text": "We should spend more on marketing."
+ },
+ {
+  "start": 16.27,
+  "end": 18.34,
+  "text": "No, we should fix the product."
+ },
+ {
+  "start": 18.39,
+  "end": 22.21,
+  "text": "We trade the headlines back and forth, round and round,"
+ },
+ {
+  "start": 22.26,
+  "end": 25.19,
+  "text": "and rarely get to the thing we could clarify to move forward."
+ },
+ {
+  "start": 25.24,
+  "end": 30.33,
+  "text": "Whether it's you alone, a team or a whole society, how could we do better?"
+ },
+ {
+  "start": 30.38,
+  "end": 32.69,
+  "text": "There is an old, proven way."
+ },
+ {
+  "start": 32.74,
+  "end": 36.67,
+  "text": "Over the last fifty years, people have learned to lay the reasoning out as a tree,"
+ },
+ {
+  "start": 36.72,
+  "end": 40.04,
+  "text": "with the question at the top and what it rests on underneath."
+ },
+ {
+  "start": 40.09,
+  "end": 44.93,
+  "text": "Instead of circling the headline, you walk down the tree to the exact place where you differ."
+ },
+ {
+  "start": 44.98,
+  "end": 47.79,
+  "text": "Usually that is one small branch, and that you can work on."
+ },
+ {
+  "start": 47.84,
+  "end": 51.29,
+  "text": "Barbara Minto first developed it at McKinsey in the 1960s."
+ },
+ {
+  "start": 51.34,
+  "end": 55.35,
+  "text": "Eli Goldratt, the author of The Goal, built a much more powerful version,"
+ },
+ {
+  "start": 55.4,
+  "end": 58.67,
+  "text": "drawing on systems thinking, in his theory of constraints."
+ },
+ {
+  "start": 58.72,
+  "end": 60.51,
+  "text": "The catch was, it was hard."
+ },
+ {
+  "start": 60.56,
+  "end": 62.98,
+  "text": "It took days with an expert facilitator,"
+ },
+ {
+  "start": 63.03,
+  "end": 66.39,
+  "text": "or consultants with the time and budget to do it properly."
+ },
+ {
+  "start": 66.44,
+  "end": 68.92,
+  "text": "So mostly, only big companies used it."
+ },
+ {
+  "start": 68.97,
+  "end": 70.2,
+  "text": "AI has changed that."
+ },
+ {
+  "start": 70.25,
+  "end": 73.92,
+  "text": "At Reason Commons we have brought these techniques together and taught them to AI,"
+ },
+ {
+  "start": 73.97,
+  "end": 76.78,
+  "text": "so it can be the expert facilitator for you and your team."
+ },
+ {
+  "start": 76.83,
+  "end": 80.58,
+  "text": "You say something rough, or hand it a document, and it drafts the tree."
+ },
+ {
+  "start": 80.63,
+  "end": 83.8,
+  "text": "It clarifies what you mean and keeps track of who said what,"
+ },
+ {
+  "start": 83.85,
+  "end": 85.47,
+  "text": "and you work it through together."
+ },
+ {
+  "start": 85.52,
+  "end": 87.44,
+  "text": "And the tree keeps growing,"
+ },
+ {
+  "start": 87.49,
+  "end": 90.88,
+  "text": "so next time you build on it instead of starting again."
+ },
+ {
+  "start": 90.93,
+  "end": 96.52,
+  "text": "Reason Commons. Have better discussions. Make better plans."
+ }
 ]

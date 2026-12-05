@@ -10,7 +10,8 @@
 <style>
 /* "Three things come together": the whole Reason Commons story as a short animated piece, 5 Dec 2026.
    One 1600 x 900 SVG stage, scaled to fit. Everything on it is a function of time (see the timeline in the script),
-   so it can be paused, sought and stepped. No audio yet: every line of the script is an on-screen caption.
+   so it can be paused, sought and stepped. The voiceover (voiceover.mp3, one continuous take) is the clock; the timeline is timed to it,
+   and every sentence of the script is also an on-screen caption (voiceover.json), so it works with the sound off.
    Add ?t=<seconds> to open paused at a moment, ?rm=1 to force the reduced-motion (step through) version. */
 :root{
   --paper:#f6f6f3; --paper-2:#ecece7; --ink:#1c1c1a; --muted:#66665f; --rule:#d8d8d1;
@@ -188,15 +189,20 @@ function build(){
   mk('line',{x1:60,y1:72,x2:1540,y2:72,stroke:'#d8d8d1','stroke-width':1.5},head);
   mk('text',{x:1540,y:52,'text-anchor':'end',class:'mono','font-size':22,style:'fill:#66665f'},head,'Reason Commons');
   var chapEl={};
-  ['1 · how we talk','2 · a proven method','3 · AI','the three together'].forEach(function(c){chapEl[c]=init(mk('text',{x:60,y:52,class:'mono','font-size':22,style:'fill:#66665f'},head,c),{o:0});});
+  ['1 · how we talk','2 · a proven method','3 · AI','4 · it keeps growing'].forEach(function(c){chapEl[c]=init(mk('text',{x:60,y:52,class:'mono','font-size':22,style:'fill:#66665f'},head,c),{o:0});});
 
   /* speech marks: people talking, in three loose groups, and what they say */
   var gMarks=mk('g'),marks=[];
   var mpos=[[215,275,'“',-8],[305,312,'”',6]];
   for(var k=0;k<5;k++){var an=(-90+72*k)*Math.PI/180;mpos.push([1300+80*Math.cos(an),255+80*Math.sin(an),k%2?'”':'“',(k-2)*6]);}
-  mpos.push([470,682,'“',-4]);
+  mpos.push([800,704,'“',-4]);
   mpos.forEach(function(m){var g=init(mk('g',{},gMarks),{x:m[0],y:m[1]+14,r:m[3],o:0});mk('text',{'text-anchor':'middle',class:'serif','font-size':92,'font-weight':500},g,m[2]);marks.push({g:g,y:m[1]});});
-  var ops=[['“it will be fine”',150,170,-3,'start'],['“it is dangerous”',1170,142,2,'end'],['“well, it depends…”',548,694,-2,'start']].map(function(f){var e=init(mk('text',{class:'serif','font-size':36,'font-style':'italic','text-anchor':f[4]},gMarks,f[0]),{x:f[1],y:f[2]+12,r:f[3],o:0});e._y=f[2];return e;});
+  var ops=[['“AI will be amazing”',150,170,-3,'start'],['“AI could be a disaster”',1170,142,2,'end'],['“spend more on marketing”',170,690,-2,'start'],['“no, fix the product”',1440,706,2,'end']].map(function(f){var e=init(mk('text',{class:'serif','font-size':36,'font-style':'italic','text-anchor':f[4]},gMarks,f[0]),{x:f[1],y:f[2]+12,r:f[3],o:0});e._y=f[2];return e;});
+
+  var q2=init(mk('text',{x:800,y:468,'text-anchor':'middle',class:'serif','font-size':38,'font-style':'italic',style:'fill:#66665f'},gMarks,'How do we get more sales next quarter?'),{o:0});
+  /* how could we do better? */
+  var gBetter=mk('g'),whoB=[['you alone',470],['a team',800],['a whole society',1130]].map(function(w){return init(mk('text',{x:w[1],y:318,'text-anchor':'middle',class:'mono','font-size':34,style:'fill:#66665f'},gBetter,w[0]),{o:0});});
+  var better=init(mk('text',{x:800,y:470,'text-anchor':'middle',class:'serif','font-size':84,'font-weight':500},gBetter,'How could we do better?'),{o:0,y:12});
 
   /* the lines that go round the question */
   var gLoops=mk('g');
@@ -206,18 +212,17 @@ function build(){
 
   /* the headline argument, shown above the tree */
   var vs=init(mk('g'),{o:0});
-  mk('text',{x:300,y:214,class:'serif','font-size':36,'font-style':'italic'},vs,'“it will be fine”');
-  mk('text',{x:1180,y:214,'text-anchor':'end',class:'serif','font-size':36,'font-style':'italic'},vs,'“it is dangerous”');
+  mk('text',{x:300,y:214,class:'serif','font-size':36,'font-style':'italic'},vs,'“AI will be amazing”');
+  mk('text',{x:1180,y:214,'text-anchor':'end',class:'serif','font-size':36,'font-style':'italic'},vs,'“AI could be a disaster”');
   var zig=stroke(vs,hand([[606,204],[646,190],[686,214],[726,190],[766,214],[806,190],[846,214],[872,202]],false,1.5,31),2.4);
 
   /* the pedigree: a line of names and dates */
   var gPed=mk('g'),pedLine=stroke(gPed,hand([[140,430],[1460,430]],false,1.6,17),2.6),stops=[];
-  [[250,'c. 400 BC','Socrates',['question after','question']],[610,'1960s','Barbara Minto',['at McKinsey:','the pyramid']],[970,'1980s','Eli Goldratt',['trees for what','stands in the way']],[1330,'today','In daily use',['the most successful','consultancies, companies','and thinkers']]].forEach(function(p,i){
+  [[330,'1960s','Barbara Minto',['at McKinsey:','the pyramid']],[800,'1980s','Eli Goldratt',['The Goal:','trees, from systems thinking']],[1270,'today','In daily use',['at the most successful','consultancies and companies']]].forEach(function(p,i){
     var x=p[0],g=init(mk('g',{},gPed),{o:0,y:14}),em=mk('g',{},g);
-    if(i===0){[[-46,338,84],[8,322,62],[50,306,44]].forEach(function(q){mk('text',{x:x+q[0],y:q[1],'text-anchor':'middle',class:'serif','font-size':q[2],'font-style':'italic'},em,'?');});}
-    if(i===1){mk('path',{d:hand([[x,248],[x+72,350],[x-72,350]],true,1.2,5),class:'ink','stroke-width':2.6},em);mk('path',{d:'M'+(x-24)+',282L'+(x+24)+',282M'+(x-48)+',316L'+(x+48)+',316',class:'ink','stroke-width':2.2},em);}
-    if(i===2){[[x-31,250],[x-78,320],[x+16,320]].forEach(function(b,j){mk('path',{d:hand([[b[0],b[1]],[b[0]+62,b[1]],[b[0]+62,b[1]+30],[b[0],b[1]+30]],true,1,40+j),class:'ink','stroke-width':2.4},em);});mk('path',{d:'M'+(x-47)+',320L'+(x-12)+',282M'+(x+47)+',320L'+(x+12)+',282',class:'ink','stroke-width':2.2},em);}
-    if(i===3){miniTree(em,x-74,318,.62,3.6);miniTree(em,x+4,300,.62,3.6);miniTree(em,x+78,326,.62,3.6);}
+    if(i===0){mk('path',{d:hand([[x,248],[x+72,350],[x-72,350]],true,1.2,5),class:'ink','stroke-width':2.6},em);mk('path',{d:'M'+(x-24)+',282L'+(x+24)+',282M'+(x-48)+',316L'+(x+48)+',316',class:'ink','stroke-width':2.2},em);}
+    if(i===1){[[x-31,250],[x-78,320],[x+16,320]].forEach(function(b,j){mk('path',{d:hand([[b[0],b[1]],[b[0]+62,b[1]],[b[0]+62,b[1]+30],[b[0],b[1]+30]],true,1,40+j),class:'ink','stroke-width':2.4},em);});mk('path',{d:'M'+(x-47)+',320L'+(x-12)+',282M'+(x+47)+',320L'+(x+12)+',282',class:'ink','stroke-width':2.2},em);}
+    if(i===2){miniTree(em,x-74,318,.62,3.6);miniTree(em,x+4,300,.62,3.6);miniTree(em,x+78,326,.62,3.6);}
     mk('text',{x:x,y:400,'text-anchor':'middle',class:'mono','font-size':28,style:'fill:#66665f'},g,p[1]);
     mk('text',{x:x,y:494,'text-anchor':'middle',class:'serif','font-size':42,'font-weight':500},g,p[2]);
     p[3].forEach(function(l,j){mk('text',{x:x,y:536+j*33,'text-anchor':'middle',class:'mono','font-size':24,style:'fill:#66665f'},g,l);});
@@ -225,7 +230,7 @@ function build(){
 
   /* the old days: a business question in a frame, an expert, and a calendar of their weeks */
   var gFrame=mk('g'),gFr=mk('g',{},gFrame);
-  var frameLabel=init(mk('text',{x:128,y:186,class:'mono','font-size':24,style:'fill:#66665f'},gFrame,'in big companies, with consultants, for decades'),{o:0});
+  var frameLabel=init(mk('text',{x:128,y:186,class:'mono','font-size':24,style:'fill:#66665f'},gFrame,'so mostly, only big companies used it'),{o:0});
   var frame=stroke(gFr,hand([[124,208],[1212,203],[1217,612],[120,607]],true,2.2,3),2.6);
   var gFig=mk('g',{transform:'translate(-262,0)'},gFr);
   var fig=[stroke(mk('g',{transform:'translate(1392,345)'},gFig),blob(rng(9),25),2.6),stroke(gFig,hand([[1392,370],[1387,482]],false,2,1),2.6),stroke(gFig,hand([[1390,400],[1326,440],[1284,430]],false,2,2),2.6),stroke(gFig,'M1284,430L1264,456',4.5),stroke(gFig,hand([[1390,400],[1428,462]],false,2,4),2.6),stroke(gFig,hand([[1387,482],[1356,596]],false,2,5),2.6),stroke(gFig,hand([[1387,482],[1420,596]],false,2,6),2.6)];
@@ -233,15 +238,15 @@ function build(){
     mk('text',{class:'serif','font-size':46,'font-weight':500},g,qs);
     mk('text',{x:1016,y:-52,'text-anchor':'end',class:'mono','font-size':24,style:'fill:#66665f'},g,kind);
     return{g:g,ls:lines.map(function(str,i){return typed(mk('text',{y:slotY(i),class:'mono','font-size':40},g,str));})};}
-  var B1=btree('a company','How do we grow revenue next quarter?',['├─ Win new customers?','├─ Sell more to the ones we have?','├─ Raise prices?','└─ Lose fewer customers?']),
+  var B1=btree('a company','How do we get more sales next quarter?',['├─ Win new customers?','├─ Sell more to the ones we have?','├─ Raise prices?','└─ Lose fewer customers?']),
       B2=btree('a factory','How do we get more out of the line?',['├─ Where does work pile up?','├─ What stops the machines?','└─ What do we make too much of?']),
       B3=btree('a charity','How do we protect the rainforest?',['├─ Who is cutting it down?','├─ What would they do instead?','└─ Who can change the rules?']);
   [B2,B3].forEach(function(b){b.ls.forEach(function(l){set(l,'type',-1,1);});});
   var cal=mk('g',{transform:'translate(1262,262)'},gFrame),calBox=stroke(cal,hand([[0,0],[220,0],[220,190],[0,190]],true,1.6,21),2.6),calTop=stroke(cal,'M0,34L220,35M52,-10L52,12M168,-10L168,12',2.6),cells=[];
   for(var r=0;r<4;r++)for(var c=0;c<5;c++){var cx=16+c*40,cy=48+r*34;cells.push(stroke(cal,'M'+(cx+5)+','+(cy+5)+'L'+(cx+27)+','+(cy+25)+'M'+(cx+27)+','+(cy+5)+'L'+(cx+5)+','+(cy+25),2.2));}
   var calLab=init(mk('g',{},cal),{o:0});
-  mk('text',{x:110,y:228,'text-anchor':'middle',class:'mono','font-size':26},calLab,'weeks of an');
-  mk('text',{x:110,y:260,'text-anchor':'middle',class:'mono','font-size':26},calLab,'expert’s time');
+  mk('text',{x:110,y:228,'text-anchor':'middle',class:'mono','font-size':26},calLab,'days with an');
+  mk('text',{x:110,y:260,'text-anchor':'middle',class:'mono','font-size':26},calLab,'expert facilitator');
 
   /* what you say, and a document */
   var gSay=mk('g'),frags=[];
@@ -279,7 +284,7 @@ function build(){
   var agDab=dabAt(ann1,L1.w+26,-13,GREEN,51),agLab=init(mk('text',{x:L1.w+50,y:-3,class:'mono','font-size':30,style:'fill:'+GREEN},ann1,'we agree'),{o:0});
   var dfDab=dabAt(ann2,L2.w+26,-13,RED,52),dfLab=init(mk('text',{x:L2.w+50,y:-3,class:'mono','font-size':30,style:'fill:'+RED},ann2,'here we differ'),{o:0});
   var under=stroke(ann2,hand([[72,15],[L2.w,13]],false,1.4,53),3.4,{style:'stroke:'+RED});
-  var note=init(mk('text',{x:0,y:slotY(4)+22,class:'serif','font-size':36,'font-style':'italic'},T,'One branch you can work on, not one big argument.'),{o:0});
+  var note=init(mk('text',{x:0,y:slotY(4)+22,class:'serif','font-size':36,'font-style':'italic'},T,'One small branch, and that you can work on.'),{o:0});
   /* your ticks, in the drafting scene */
   var tks=mk('g',{},T),tk=[[L1,L1.w+166,0],[L2,L2.w+24,1],[L4,L4.w+24,3]].map(function(p){return tick(mk('g',{transform:'translate(0,'+slotY(p[2])+')'},tks),p[1]);});
 
@@ -287,7 +292,7 @@ function build(){
 
   /* the three things, as small emblems */
   var gEm=mk('g'),em=[],emLab=[],plus=[];
-  [['you',400],['a proven method',800],['AI, an expert helper',1200]].forEach(function(e,i){em.push(init(mk('g',{},gEm),{x:e[1],y:372,o:0,s:1}));emLab.push(init(mk('text',{x:e[1],y:552,'text-anchor':'middle',class:'mono','font-size':34},gEm,e[0]),{o:0}));});
+  [['you and your team',1200],['the method',400],['AI as expert facilitator',800]].forEach(function(e,i){em.push(init(mk('g',{},gEm),{x:e[1],y:372,o:0,s:1}));emLab.push(init(mk('text',{x:e[1],y:552,'text-anchor':'middle',class:'mono','font-size':29},gEm,e[0]),{o:0}));});
   [600,1000].forEach(function(x){plus.push(init(mk('text',{x:x,y:398,'text-anchor':'middle',class:'serif','font-size':72},gEm,'+'),{o:0}));});
   mk('text',{x:-58,y:60,'text-anchor':'middle',class:'serif','font-size':150,'font-weight':500},em[0],'“');
   mk('text',{x:44,y:96,'text-anchor':'middle',class:'serif','font-size':150,'font-weight':500},em[0],'”');
@@ -308,154 +313,138 @@ function build(){
   var tagline=init(mk('text',{x:800,y:664,'text-anchor':'middle',class:'serif','font-size':36,'font-style':'italic'},gEnd,'Have better discussions. Make better plans.'),{o:0});
   var url=init(mk('text',{x:800,y:728,'text-anchor':'middle',class:'mono','font-size':36,'font-weight':500,style:'fill:'+GREEN},gEnd,'reasoncommons.com'),{o:0});
 
-  /* ================= the timeline ================= */
+  /* ================= the timeline =================
+     Timed to the voiceover (one continuous take, 94.9s). Scene lengths are set so each scene starts where
+     its passage starts in the audio; the times in comments are seconds into the audio. */
   var s,t,QS=1.1,cx0=(1600-qW*QS)/2;
   function chapter(name,at){for(var c in chapEl){tw(chapEl[c],'o',at,.6,c===name?1:0);}}
   function typeLine(L,at,dur){tw(L.t,'type',at,dur,1,lin);}
   function grow(el,at){tw(el,'s',at,.7,1,out);}
 
-  /* 1. Round the headline: show it first, conclude after */
-  s=scene('Round the headline','1 · how we talk',10);t=s.t0;
+  /* 1. Heat, not light (0 to 25.1) */
+  s=scene('Heat, not light','1 · how we talk',25.1);t=s.t0;
   chapter(s.chapter,t+.1);
-  init(T,{x:cx0,y:440,s:QS,o:1});
-  tw(q,'type',t+.3,1.1,1,lin);
-  [.5,.7,1,1.15,1.3,1.45,1.6,1.9].forEach(function(d,i){tw(marks[i].g,'o',t+d,.6,1,out);tw(marks[i].g,'y',t+d,.8,marks[i].y,out);});
-  cap(s,.2,2.6,'Take a big question.');
-  tw(loops[0],'d',t+2.2,6.4,1,out);tw(loops[1],'d',t+2.8,6.2,1,out);tw(loops[2],'d',t+3.6,5.8,1,out);
-  ops.forEach(function(o,i){tw(o,'o',t+3.2+i*1.2,.6,1,out);tw(o,'y',t+3.2+i*1.2,.8,o._y,out);});
-  cap(s,2.7,7.4,'We go round the headline, and never quite reach what lies underneath.');
-  cap(s,7.6,9.8,'Our discussions could be better.');
+  init(T,{x:cx0,y:398,s:QS,o:1});
+  [.3,.5,.9,1.1,1.3,1.5,1.7,2.3].forEach(function(d,i){tw(marks[i].g,'o',t+d,.6,1,out);tw(marks[i].g,'y',t+d,.8,marks[i].y,out);});
+  tw(q,'type',t+3.8,1.1,1,lin);                                   /* 3.8 What to do about AI */
+  tw(q2,'o',t+5.3,.7,1,out);                                      /* 5.3 more sales next quarter */
+  tw(loops[0],'d',t+8.1,9,1,out);tw(loops[1],'d',t+10.4,9,1,out);tw(loops[2],'d',t+14,8,1,out);   /* 8.0 heat, not light */
+  [11.1,12.6,14.2,16.3].forEach(function(d,i){tw(ops[i],'o',t+d,.5,1,out);tw(ops[i],'y',t+d,.7,ops[i]._y,out);});
 
-  /* 2. Lay it out as a tree, and go down it */
-  s=scene('Go down the tree','2 · a proven method',13.6);t=s.t0;
-  chapter(s.chapter,t+.1);
+  /* 2. How could we do better? (25.1 to 30.2) */
+  s=scene('How could we do better?','1 · how we talk',5.1);t=s.t0;
   loops.forEach(function(l){init(l,{o:.78});tw(l,'o',t+.1,.7,0);});
   marks.forEach(function(m){tw(m.g,'o',t+.1,.7,0);});ops.forEach(function(o){tw(o,'o',t+.1,.7,0);});
-  tw(T,'x',t+.4,1.3,300);tw(T,'y',t+.4,1.3,300);tw(T,'s',t+.4,1.3,1);
-  cap(s,.3,5,'There is a proven way: lay the reasoning out as a tree.');
-  [L1,L2,L3,L4].forEach(function(L,i){typeLine(L,t+1.7+i*.85,.7);});
-  cap(s,5.2,9.4,'Instead of arguing over the headline, you go down the tree.');
-  tw(vs,'o',t+5.2,.5,1);tw(zig,'d',t+5.5,.9,1,sine);
-  tw(ptr,'o',t+6.5,.3,1);tw(vs,'o',t+7.2,.8,.3);
-  tw(ptr,'y',t+7,.6,slotY(0)-13);grow(agDab,t+7.6);tw(agLab,'o',t+7.7,.4,1);
-  tw(ptr,'y',t+8.6,.6,slotY(1)-13);
-  cap(s,9.5,13.4,'Down to the exact place where you agree or differ.');
-  grow(dfDab,t+9.3);tw(dfLab,'o',t+9.5,.4,1);tw(under,'d',t+9.9,.8,1,sine);
-  [L1,L3,L4].forEach(function(L){tw(L.g,'o',t+10.8,.8,.32);});tw(vs,'o',t+10.8,.8,0);
-  tw(note,'o',t+11.4,.7,1);
+  tw(q2,'o',t+.1,.7,0);tw(T,'o',t+.1,.7,0);
+  [.5,1.5,2.2].forEach(function(d,i){tw(whoB[i],'o',t+d,.5,1,out);});          /* 25.6 you alone, a team, a whole society */
+  tw(better,'o',t+3.1,.7,1,out);tw(better,'y',t+3.1,.9,0,out);                 /* 28.3 how could we do better? */
 
-  /* 3. A long pedigree */
-  s=scene('A long pedigree','2 · a proven method',16.2);t=s.t0;
-  tw(T,'o',t,.6,0);
-  [ann1,ann2,ptr,note].forEach(function(e){set(e,'o',t+.8,0);});[L1,L3,L4].forEach(function(L){set(L.g,'o',t+.8,1);});
-  [[.2,.12],[3.8,.39],[7.7,.66],[11.6,1]].forEach(function(p){tw(pedLine,'d',t+p[0],.7,p[1],sine);});
-  [.6,4.2,8.1,12].forEach(function(d,i){tw(stops[i].tick,'d',t+d,.3,1,out);tw(stops[i].g,'o',t+d+.1,.7,1,out);tw(stops[i].g,'y',t+d+.1,.9,0,out);});
-  cap(s,.2,4,'It goes back to Socrates, asking question after question.');
-  cap(s,4.1,7.9,'In the 1960s, Barbara Minto shaped it at McKinsey.');
-  cap(s,8,11.9,'Then Eli Goldratt: trees of what stands in the way.');
-  cap(s,12,16,'Today the most successful consultancies, companies and thinkers use it.');
-
-  /* 4. It took an expert */
-  s=scene('It took an expert','2 · a proven method',9.5);t=s.t0;
-  init(gPed,{o:1});tw(gPed,'o',t,.6,0);
-  tw(frame,'d',t+.2,1.3,1,sine);tw(frameLabel,'o',t+.5,.6,1);
-  tw(B1.g,'o',t+.4,.5,1);B1.ls.forEach(function(l,i){tw(l,'type',t+.8+i*.5,.45,1,lin);});
-  fig.forEach(function(p,i){tw(p,'d',t+1.5+i*.2,.35,1,out);});
-  tw(B1.g,'o',t+4,.35,0);tw(B2.g,'o',t+4.3,.4,1);tw(B2.g,'o',t+6.3,.35,0);tw(B3.g,'o',t+6.6,.4,1);
-  cap(s,.3,4.4,'For decades, big companies have used it, with consultants.');
-  tw(calBox,'d',t+4.5,.7,1,sine);tw(calTop,'d',t+5,.4,1,out);tw(calLab,'o',t+5,.6,1);
-  cells.forEach(function(c,i){tw(c,'d',t+5.4+i*.17,.25,1,out);});
-  cap(s,4.6,9.3,'But it took an expert, and weeks of their time.');
-
-  /* 5. And now, AI */
-  s=scene('And now, AI','3 · AI',3);t=s.t0;
+  /* 3. Lay it out as a tree, and walk down it (30.2 to 47.7) */
+  s=scene('Walk down the tree','2 · a proven method',17.5);t=s.t0;
   chapter(s.chapter,t+.1);
-  init(gFrame,{o:1});tw(gFrame,'o',t,.5,0);
-  nib.forEach(function(p,i){tw(p,'d',t+.4+[0,.8,.95,1.1,.85,.95][i],i?.5:1,1,sine);});
-  cap(s,.3,2.8,'And now there is AI.');
+  whoB.forEach(function(w){tw(w,'o',t,.5,0);});tw(better,'o',t,.5,0);
+  set(T,'x',t,300);set(T,'y',t,300);set(T,'s',t,1);tw(T,'o',t+.3,.8,1,out);    /* 30.4 an old, proven way */
+  [L1,L2,L3,L4].forEach(function(L,i){typeLine(L,t+4.4+i*.9,.7);});            /* 34.6 lay it out as a tree */
+  tw(vs,'o',t+9.9,.5,1);tw(zig,'d',t+10.2,.8,1,sine);                          /* 40.1 instead of circling the headline */
+  tw(ptr,'o',t+11.3,.3,1);tw(vs,'o',t+11.9,.8,.3);
+  tw(ptr,'y',t+11.7,.5,slotY(0)-13);grow(agDab,t+12.2);tw(agLab,'o',t+12.3,.4,1);   /* 42 walk down the tree */
+  tw(ptr,'y',t+13.1,.5,slotY(1)-13);
+  grow(dfDab,t+13.7);tw(dfLab,'o',t+13.9,.4,1);tw(under,'d',t+14.2,.7,1,sine);      /* 44 where you differ */
+  [L1,L3,L4].forEach(function(L){tw(L.g,'o',t+14.9,.8,.32);});tw(vs,'o',t+14.9,.8,0);
+  tw(note,'o',t+15.2,.7,1);                                                    /* 45 one small branch */
 
-  /* 6. Just say it */
-  s=scene('Just say it','3 · AI',17.4);t=s.t0;
+  /* 4. Fifty years of practice (47.7 to 58.6) */
+  s=scene('Fifty years of practice','2 · a proven method',10.9);t=s.t0;
+  tw(T,'o',t,.5,0);
+  [ann1,ann2,ptr,note].forEach(function(e){set(e,'o',t+.7,0);});[L1,L3,L4].forEach(function(L){set(L.g,'o',t+.7,1);});
+  [[.1,.144],[3.5,.5],[8.1,.856],[9.1,1]].forEach(function(p){tw(pedLine,'d',t+p[0],.7,p[1],sine);});
+  [.4,3.8,8.4].forEach(function(d,i){tw(stops[i].tick,'d',t+d,.3,1,out);tw(stops[i].g,'o',t+d+.1,.7,1,out);tw(stops[i].g,'y',t+d+.1,.9,0,out);});   /* 47.8 Minto, 51.3 Goldratt */
+
+  /* 5. It took an expert (58.6 to 68.9) */
+  s=scene('It took an expert','2 · a proven method',10.3);t=s.t0;
+  init(gPed,{o:1});tw(gPed,'o',t,.5,0);
+  tw(frame,'d',t+.2,1.2,1,sine);
+  tw(B1.g,'o',t+.3,.5,1);B1.ls.forEach(function(l,i){tw(l,'type',t+.6+i*.4,.4,1,lin);});
+  fig.forEach(function(p,i){tw(p,'d',t+2+i*.2,.35,1,out);});                    /* 60.6 days with an expert facilitator */
+  tw(calBox,'d',t+2.4,.6,1,sine);tw(calTop,'d',t+2.8,.4,1,out);tw(calLab,'o',t+2.8,.6,1);
+  cells.forEach(function(c,i){tw(c,'d',t+3.2+i*.15,.25,1,out);});
+  tw(B1.g,'o',t+4.3,.35,0);tw(B2.g,'o',t+4.6,.4,1);tw(B2.g,'o',t+6.4,.35,0);tw(B3.g,'o',t+6.7,.4,1);   /* 63 consultants */
+  tw(frameLabel,'o',t+7.9,.6,1);                                               /* 66.4 only big companies */
+
+  /* 6. AI has changed that (68.9 to 76.6) */
+  s=scene('AI has changed that','3 · AI',7.7);t=s.t0;
+  chapter(s.chapter,t+.1);
+  init(gFrame,{o:1});tw(gFrame,'o',t,.4,0);
+  nib.forEach(function(p,i){tw(p,'d',t+.15+[0,.55,.65,.75,.6,.65][i],i?.4:.7,1,sine);});   /* 69 AI has changed that */
+  tw(gNib,'o',t+1.5,.4,0);
+  [[1,1.8],[2,4],[0,5.6]].forEach(function(p){tw(em[p[0]],'o',t+p[1],.6,1,out);tw(emLab[p[0]],'o',t+p[1]+.2,.5,1);});   /* 70.7 the techniques, 73 taught to AI, 74.5 you and your team */
+  tw(plus[0],'o',t+3.2,.4,1);tw(plus[1],'o',t+5,.4,1);
+  tw(emRing,'d',t+5.7,1.1,1,sine);
+  emLab.concat(plus).forEach(function(l){tw(l,'o',t+6.9,.35,0);});init(emRing,{o:.8});tw(emRing,'o',t+6.9,.5,0);
+  em.forEach(function(e){tw(e,'x',t+6.9,.7,800);tw(e,'s',t+6.9,.7,.55);tw(e,'o',t+7,.5,0);});
+
+  /* 7. Just say it (76.6 to 85.5) */
+  s=scene('Just say it','3 · AI',8.9);t=s.t0;
   var TX=300,TY=372,nx=function(n){return TX+n*CW+10;},ny=function(slot){return TY+slotY(slot)-8;};
-  tw(gNib,'x',t+.1,1,TX-36);tw(gNib,'y',t+.1,1,TY-6);tw(gNib,'s',t+.1,1,.85);
-  frags.forEach(function(f,i){tw(f,'o',t+.3+i*.55,.7,1,out);tw(f,'x',t+.3+i*.55,1,f._x,out);});
-  tw(sheet,'o',t+1.9,.6,1,out);tw(sheet,'x',t+1.9,1,1340,out);
-  cap(s,.3,4.5,'You say something rough, out loud. Or point at a document.');
-  set(T,'y',t+1,TY);
-  [L1,L2,L2v,L3,L4].forEach(function(L){set(L.t,'type',t+1,0);});
-  set(L2.g,'o',t+1,0);set(L2v.g,'o',t+1,1);set(q,'type',t+1,0);set(T,'o',t+1,1);
-  tw(q,'type',t+3.4,.8,1,lin);tw(gNib,'x',t+3.4,.8,TX+qW+10,lin);
-  [L1,L2v,L3,L4].forEach(function(L,i){var a=t+4.6+i;
-    tw(gNib,'x',a-.22,.22,nx(0));tw(gNib,'y',a-.22,.22,ny(i));
-    typeLine(L,a,.78);tw(gNib,'x',a,.78,nx(L.n),lin);
-    if(i<3)tw(frags[i],'o',a,.8,.28);});
-  tw(sheet,'o',t+7.6,.8,.35);
-  cap(s,4.7,8.2,'And the AI drafts the tree for you.');
-  cap(s,8.4,13,'It asks what you mean, and keeps track of who said what.');
-  tw(gNib,'x',t+8.5,.45,nx(21));tw(gNib,'y',t+8.5,.45,ny(1));tw(gNib,'o',t+8.6,.4,0);
-  tw(ask,'o',t+8.7,.5,1);
-  tw(ask,'o',t+10,.3,0);tw(L2v.g,'o',t+10.1,.3,0);
-  set(L2.t,'type',t+10.2,20/38);set(L2.g,'o',t+10.2,1);tw(L2.t,'type',t+10.3,.7,1,lin);
-  tw(who1,'o',t+11.3,.5,1);tw(who3,'o',t+11.9,.5,1);
-  cap(s,13.2,17.2,'The AI helps. You do the reasoning, and you decide.');
-  tk.forEach(function(p,i){tw(p,'d',t+13.6+i*.8,.45,1,out);});
+  set(gNib,'x',t,TX-36);set(gNib,'y',t,TY-6);set(gNib,'s',t,.85);tw(gNib,'o',t+.2,.4,1);
+  frags.forEach(function(f,i){tw(f,'o',t+.25+i*.35,.6,1,out);tw(f,'x',t+.25+i*.35,.9,f._x,out);});   /* 76.8 you say something rough */
+  tw(sheet,'o',t+1.6,.5,1,out);tw(sheet,'x',t+1.6,.9,1340,out);                 /* 78.3 or hand it a document */
+  set(T,'x',t,TX);set(T,'y',t,TY);set(T,'s',t,1);
+  [L1,L2,L2v,L3,L4].forEach(function(L){set(L.t,'type',t,0);});
+  set(L2.g,'o',t,0);set(L2v.g,'o',t,1);set(q,'type',t,0);set(T,'o',t,1);
+  tw(q,'type',t+2.1,.5,1,lin);tw(gNib,'x',t+2.1,.5,TX+qW+10,lin);              /* 79 and it drafts the tree */
+  [L1,L2v,L3,L4].forEach(function(L,i){var a=t+2.8+i*.45;
+    tw(gNib,'x',a-.12,.12,nx(0));tw(gNib,'y',a-.12,.12,ny(i));
+    typeLine(L,a,.33);tw(gNib,'x',a,.33,nx(L.n),lin);
+    if(i<3)tw(frags[i],'o',a,.6,.28);});
+  tw(sheet,'o',t+3.6,.6,.35);
+  tw(gNib,'x',t+4.5,.3,nx(21));tw(gNib,'y',t+4.5,.3,ny(1));tw(gNib,'o',t+4.6,.4,0);
+  tw(ask,'o',t+4.6,.35,1);                                                     /* 80.9 it clarifies what you mean */
+  tw(ask,'o',t+5.6,.25,0);tw(L2v.g,'o',t+5.65,.25,0);
+  set(L2.t,'type',t+5.75,20/38);set(L2.g,'o',t+5.75,1);tw(L2.t,'type',t+5.8,.5,1,lin);
+  tw(who1,'o',t+6.1,.4,1);tw(who3,'o',t+6.5,.4,1);                              /* 82.5 who said what */
+  tk.forEach(function(p,i){tw(p,'d',t+7.3+i*.45,.4,1,out);});                   /* 83.9 you work it through together */
 
-  /* 7. AI, this method and you */
-  s=scene('The three together','the three together',7,5.5);t=s.t0;
+  /* 8. It keeps growing (85.5 to 91.6) */
+  s=scene('It keeps growing','4 · it keeps growing',6.1);t=s.t0;
   chapter(s.chapter,t+.1);
-  init(gSay,{o:1});tw(gSay,'o',t,.5,0);tw(T,'o',t,.5,0);
-  em.forEach(function(e,i){tw(e,'o',t+.5+i*.6,.6,1,out);tw(emLab[i],'o',t+.7+i*.6,.5,1);});
-  plus.forEach(function(p,i){tw(p,'o',t+.9+i*.6,.4,1);});
-  cap(s,.2,3.7,'Now AI can do the expert’s part, with you.');
-  cap(s,3.8,6.95,'You, a proven method, and an expert helper.');
-  tw(emRing,'d',t+3.7,1.6,1,sine);
-  emLab.concat(plus).forEach(function(l){tw(l,'o',t+5.7,.4,0);});init(emRing,{o:.8});tw(emRing,'o',t+5.7,.6,0);
-  em.forEach(function(e){tw(e,'x',t+5.7,1,800);tw(e,'s',t+5.7,1,.55);tw(e,'o',t+6,.7,0);});
-
-  /* 8. Something opens up */
-  s=scene('Something opens up','the three together',12.5);t=s.t0;
   var BX=120,BY=212,BS=.9;
-  set(T,'x',t-.1,BX);set(T,'y',t-.1,BY);set(T,'s',t-.1,BS);set(who1,'o',t-.1,0);set(who3,'o',t-.1,0);init(tks,{o:1});set(tks,'o',t-.1,0);
-  tw(T,'o',t,.8,1,out);
-  cap(s,.2,2.6,'And something opens up.');
+  init(gSay,{o:1});tw(gSay,'o',t,.4,0);
+  [who1,who3].forEach(function(w){tw(w,'o',t,.3,0);});init(tks,{o:1});tw(tks,'o',t,.3,0);
+  tw(T,'x',t,.7,BX);tw(T,'y',t,.7,BY);tw(T,'s',t,.7,BS);
   var L4tw=init(mk('g',{},T),{y:slotY(3)});
-  tw(L3.g,'y',t+.7,.8,slotY(4));tw(L4.g,'y',t+.7,.8,slotY(5));tw(L4tw,'y',t+.7,.8,slotY(5));set(L4b.g,'y',t+.6,slotY(5));
-  typeLine(S1,t+1.3,.6);typeLine(S2,t+1.9,.6);
-  cap(s,2.7,5.6,'You can see where you agree.');
-  twig(L1.g,{seed:7,x:L1.w+14,y:-13,dir:-9,len:500,bend:-30,t0:t+2.7,dur:1.4,tip:'leaf',
+  tw(L3.g,'y',t+.3,.6,slotY(4));tw(L4.g,'y',t+.3,.6,slotY(5));tw(L4tw,'y',t+.3,.6,slotY(5));set(L4b.g,'y',t+.2,slotY(5));
+  typeLine(S1,t+.8,.4);typeLine(S2,t+1.2,.4);
+  twig(L1.g,{seed:7,x:L1.w+14,y:-13,dir:-9,len:500,bend:-30,t0:t+.7,dur:1.2,tip:'leaf',
     shoots:[{t:.3,a:-40,l:78,tip:'leaf'},{t:.56,a:40,l:72,tip:'gfruit'},{t:.8,a:-38,l:74,tip:'leaf'}],
-    singles:[{t:.16,side:1},{t:.44,side:-1},{t:.7,side:1},{t:.92,side:-1,at:s.t1+2.8},{t:.62,side:-1,at:s.t1+3.6}]});
-  twig(L4tw,{seed:23,x:L4.w+14,y:-13,dir:13,len:500,bend:30,t0:t+3.5,dur:1.4,tip:'leaf',
+    singles:[{t:.16,side:1},{t:.44,side:-1},{t:.7,side:1},{t:.92,side:-1,at:t+4.6},{t:.62,side:-1,at:t+5.2}]});
+  twig(L4tw,{seed:23,x:L4.w+14,y:-13,dir:13,len:500,bend:30,t0:t+1.2,dur:1.2,tip:'leaf',
     shoots:[{t:.3,a:42,l:92,tip:'leaf'},{t:.55,a:-38,l:80,tip:'leaf'},{t:.8,a:44,l:84,tip:'gfruit'}],
-    singles:[{t:.18,side:-1},{t:.44,side:1},{t:.68,side:-1},{t:.9,side:1,at:s.t1+3.2},{t:.58,side:1,at:s.t1+4}]});
-  grow(dabAt(S1.g,S1.w+24,-13,GREEN,5),t+4.9);
-  cap(s,5.7,8.6,'Where you differ, and why.');
-  twig(L2.g,{seed:41,x:L2.w+14,y:-13,dir:4,len:520,bend:24,t0:t+5.7,dur:1.4,tip:'fruit',
+    singles:[{t:.18,side:-1},{t:.44,side:1},{t:.68,side:-1},{t:.9,side:1,at:t+4.9},{t:.58,side:1,at:t+5.5}]});
+  grow(dabAt(S1.g,S1.w+24,-13,GREEN,5),t+2);
+  twig(L2.g,{seed:41,x:L2.w+14,y:-13,dir:4,len:520,bend:24,t0:t+1.8,dur:1.2,tip:'fruit',
     shoots:[{t:.32,a:-34,l:62,tip:'fruit'},{t:.6,a:38,l:70,tip:'fruit'},{t:.84,a:-32,l:58,tip:'leaf'}],
     singles:[{t:.2,side:1},{t:.47,side:-1}]});
-  grow(dabAt(S2.g,S2.w+24,-13,RED,6),t+7.4);
-  cap(s,8.7,12.3,'What to explore next. What to do.');
+  grow(dabAt(S2.g,S2.w+24,-13,RED,6),t+2.6);
   var next=init(mk('text',{x:S2.w+48,y:-2,class:'mono','font-size':30,style:'fill:'+RED},S2.g,'explore this next'),{o:0});
-  tw(next,'o',t+8.8,.5,1);
-  set(L4.g,'o',t+10.2,0);set(L4b.g,'o',t+10.2,1);typeLine(L5,t+10.2,.8);
-  tw(tick(mk('g',{},L5.g),L5.w+22),'d',t+11.2,.45,1,out);
+  tw(next,'o',t+2.8,.4,1);
+  set(L4.g,'o',t+3.1,0);set(L4b.g,'o',t+3.1,1);typeLine(L5,t+3.1,.5);          /* 88.5 next time you build on it */
+  tw(tick(mk('g',{},L5.g),L5.w+22),'d',t+3.7,.4,1,out);
+  tw(date2,'o',t+3.6,.5,1);
+  typeLine(S5,t+3.9,.5);
+  twig(S5.g,{seed:63,x:S5.w+14,y:-13,dir:5,len:230,bend:14,t0:t+4.3,dur:.9,tip:'leaf',shoots:[{t:.5,a:40,l:56,tip:'leaf'}],singles:[{t:.3,side:-1}]});
 
-  /* 9. It keeps growing */
-  s=scene('It keeps growing','the three together',5.5);t=s.t0;
-  cap(s,.2,5.2,'And once you have a tree, it keeps growing.');
-  tw(date1,'o',t+.2,.5,1);tw(date1,'o',t+1.5,.4,0);tw(date2,'o',t+1.8,.5,1);
-  typeLine(S5,t+1.8,.7);
-  twig(S5.g,{seed:63,x:S5.w+14,y:-13,dir:5,len:230,bend:14,t0:t+2.4,dur:1.1,tip:'leaf',shoots:[{t:.5,a:40,l:56,tip:'leaf'}],singles:[{t:.3,side:-1}]});
-
-  /* 10. End card */
+  /* 9. End card (91.6 on; the voice ends at 94.9 and the card holds) */
   s=scene('Reason Commons','',7);t=s.t0;
   chapter('',t);
-  init(head,{o:1});tw(head,'o',t,.7,0);tw(T,'o',t,.8,0);
-  tw(paint,'o',t+.5,1.4,1);
-  tw(name,'o',t+1.2,.8,1,out);tw(name,'y',t+1.2,1,0,out);
-  tw(endRule,'d',t+1.8,.9,1,sine);
-  tw(tagline,'o',t+2.4,.7,1);tw(url,'o',t+3.1,.7,1);
-  cap(s,.3,5,'That is Reason Commons. It works with the AI you already use.');
+  init(head,{o:1});tw(head,'o',t,.5,0);tw(T,'o',t,.6,0);
+  tw(paint,'o',t+.3,1.2,1);
+  tw(name,'o',t+.1,.6,1,out);tw(name,'y',t+.1,.8,0,out);                       /* 90.9 Reason Commons */
+  tw(endRule,'d',t+.6,.8,1,sine);
+  tw(tagline,'o',t+.9,.6,1);tw(url,'o',t+2.4,.7,1);                            /* 92.3 Have better discussions */
+
+  /* captions: the script itself, sentence by sentence, at the times it is spoken */
+  [[0.0, 5.21, "Look at almost any discussion, online or off. What to do about AI."],[5.26, 7.97, "How to get more sales next quarter."],[8.02, 11.04, "There is often a lot of heat, and not much light."],[11.09, 14.14, "AI will be amazing. AI could be a disaster."],[14.19, 16.22, "We should spend more on marketing."],[16.27, 18.34, "No, we should fix the product."],[18.39, 22.21, "We trade the headlines back and forth, round and round,"],[22.26, 25.19, "and rarely get to the thing we could clarify to move forward."],[25.24, 30.33, "Whether it's you alone, a team or a whole society, how could we do better?"],[30.38, 32.69, "There is an old, proven way."],[32.74, 36.67, "Over the last fifty years, people have learned to lay the reasoning out as a tree,"],[36.72, 40.04, "with the question at the top and what it rests on underneath."],[40.09, 44.93, "Instead of circling the headline, you walk down the tree to the exact place where you differ."],[44.98, 47.79, "Usually that is one small branch, and that you can work on."],[47.84, 51.29, "Barbara Minto first developed it at McKinsey in the 1960s."],[51.34, 55.35, "Eli Goldratt, the author of The Goal, built a much more powerful version,"],[55.4, 58.67, "drawing on systems thinking, in his theory of constraints."],[58.72, 60.51, "The catch was, it was hard."],[60.56, 62.98, "It took days with an expert facilitator,"],[63.03, 66.39, "or consultants with the time and budget to do it properly."],[66.44, 68.92, "So mostly, only big companies used it."],[68.97, 70.2, "AI has changed that."],[70.25, 73.92, "At Reason Commons we have brought these techniques together and taught them to AI,"],[73.97, 76.78, "so it can be the expert facilitator for you and your team."],[76.83, 80.58, "You say something rough, or hand it a document, and it drafts the tree."],[80.63, 83.8, "It clarifies what you mean and keeps track of who said what,"],[83.85, 85.47, "and you work it through together."],[85.52, 87.44, "And the tree keeps growing,"],[87.49, 90.88, "so next time you build on it instead of starting again."],[90.93, 96.52, "Reason Commons. Have better discussions. Make better plans."]].forEach(function(c){var k={t0:c[0],t1:c[1],text:c[2]};caps.push(k);for(var i=scenes.length-1;i>=0;i--)if(c[0]>=scenes[i].t0-.3){scenes[i].caps.push(k);break;}});
 
   finalize();
 }

@@ -1,7 +1,7 @@
 ---
 title: Explainers track (sub-session goal)
 created: 2026-12-05
-status: active (step 1 script draft 5 in docs/marketing/animations/2026-12-05-whole-story-script.md, waiting for Rufus); session `reasoncommons-explainers`, worktree `.worktrees/rc-explainers`, bead `reasoncommons-91c.23` (and `.28`)
+status: active (steps 1 and 2 done 5 Dec: script approved, version 3 with one voice take republished; waiting for Rufus to watch it; step 3 next); session `reasoncommons-explainers`, worktree `.worktrees/rc-explainers`, bead `reasoncommons-91c.23` (and `.28`)
 ---
 
 # Explainers track
@@ -11,6 +11,8 @@ status: active (step 1 script draft 5 in docs/marketing/animations/2026-12-05-wh
 **Where things are (5 Dec 2026).** Version 2 of "Three things come together" is published at https://claude.ai/artifact/BJGmLgzTyPmDcDumCdnREE (source `docs/marketing/animations/three-things/`; scripts `docs/marketing/animations/2026-12-05-animation-scripts.md`). Rufus liked the pictures (the pen drawing the tree, the green leafing-out) and gave ten points that are now in. His verdict on the voiceover: "crazy". It was 25 separate clips, so his voice changed every few seconds, and the script was incomplete.
 
 **Rufus's instruction.** Do no more animation or audio work until the script is nailed, in text.
+
+**Update, 5 Dec evening.** Rufus dictated his own draft and approved the tightened script (`docs/marketing/animations/2026-12-05-whole-story-script.md`). Version 3 is at the same artifact URL: one continuous ElevenLabs take (94.9s), the timeline re-timed to it from the take's own timestamps, every sentence also a caption (`three-things/voiceover.json`). What we learned about writing scripts is in `docs/marketing/explainers/voiceover-scripts.md`.
 
 ## Order of work
 
