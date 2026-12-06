@@ -37,7 +37,7 @@ We often talk past each other, online, in teams and even in our own heads: we do
 
 ### Who it's for
 
-Primary: anyone who keeps discussing something that matters (AI, climate, a decision at work) and wants to see where views agree and differ and what lies underneath, for their own thinking or with a small team. AI is the lead example, not the boundary. Second: teams and organisers planning together. Full table: [personas and value propositions](2026-12-04-personas.md).
+Primary: anyone who keeps discussing something that matters (a decision at work, climate, AI), most often in business or social change, and wants to see where views agree and differ and what lies underneath, for their own thinking or with a small team. The lead examples are a business one, "How do we get more sales next quarter?", and a social-change one, "Can clean energy help with climate change?"; AI stays one of the set (Rufus, 2026-12-06; worked versions in [example stories](2026-12-06-example-stories-final.md)). Second: teams and organisers planning together. Full table: [personas and value propositions](2026-12-04-personas.md).
 
 ### Status in one table
 

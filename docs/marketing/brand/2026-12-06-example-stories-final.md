@@ -257,9 +257,8 @@ For the site session and the explainers track (a bead filed for each). Not done 
 ### Home page (`website/README.md`)
 
 1. **Steps 1 to 4** ("What AI changes" and "Over time"): replace the AI story with the go-tos, using the text in sections 1 and 2 above.
-   - Recommended: a two-way switcher above step 1, "A team goal" (sales) and "A cause you care about" (clean energy). Default to sales, because the history section just before it is about firms. Each tab swaps all four figures together.
+   - Agreed with Rufus, 6 Dec: a two-way switcher above step 1, "A team goal" (sales) and "A cause you care about" (clean energy), defaulting to sales. Each tab swaps all four figures together.
    - `<script>` doesn't run in Flowershow Markdown, so build it CSS-only: two radio inputs with labels, and `:checked ~` rules in `website/custom.css` that show one set of figures and hide the other.
-   - Without a switcher: sales alone.
    - Step 4's figure label: "Three weeks later" for sales; "When a new report comes out" for clean energy.
    - Step 4's body text, to fit both tabs: "Add what you learn, from your own numbers to a new report. It lands on the branch it bears on, and the tree keeps its history and who said what, so you build on it next time instead of starting again."
    - The trees go three levels deep. `custom.css` has only `.i1` (`padding-left: 3ch`); add `.i2 { padding-left: 6ch; }`, or write the `│` prefixes into the text, whichever keeps the tree lines aligned.
@@ -315,4 +314,4 @@ For the site session and the explainers track (a bead filed for each). Not done 
 
 ### Brand note
 
-9. `brand.md` says "AI is the lead example, not the boundary" (Who it's for). That is now out of date: the lead examples are sales (business) and clean energy (social change), with AI one of the set. Proposed edit for Rufus to confirm.
+9. Done 6 Dec with Rufus's OK: `brand.md` (Who it's for) now names sales and clean energy as the lead examples, with AI one of the set.
