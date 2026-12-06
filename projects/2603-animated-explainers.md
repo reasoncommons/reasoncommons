@@ -7,6 +7,7 @@ status: in-progress
 tracker: beads
 workspace: ~/src/reasoncommons/reasoncommons/.worktrees/rc-explainers
 status_notes:
+- "2026-12-06 (evening) — Pinker and Alexander explainer live at reasoncommons.com/pinker-alexander (video + reading page), version 2 with Rufus's question fixes and the calmest voice. Both explainers have their own covers and MP4s for social media. New private repo reasoncommons/marketing holds piece records and media. Next: the commons explainer."
 - "2026-12-06 — First piece done and live: https://reasoncommons.com/intro, also on the home page under the headline. Eight briefs for further pieces written; Rufus picked the Pinker and Alexander piece first, as a video plus a scrolling page. His spoken draft for the commons piece is logged. Learnings are in the voiceover-script and animated-explainer skills."
 - "2026-12-05 — First piece (the whole story, about two minutes) built as an animation. The first voiceover was rejected: 25 separate clips and too thin a script. Now script-first: one complete script, Rufus's OK, then one voice take."
 ---

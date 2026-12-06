@@ -1,7 +1,7 @@
 ---
 title: Explainers track (sub-session goal)
 created: 2026-12-05
-status: done bar Rufus's pick (explainer live at reasoncommons.com/intro and on the home page; briefs for further explainers written, 6 Dec); session `reasoncommons-explainers`, worktree `.worktrees/rc-explainers`, bead `reasoncommons-91c.23` (and `.28`)
+status: done (6 Dec 2026): first explainer live at /intro, briefs written, the second (Pinker and Alexander) live too; further work is tracked in projects/2603-animated-explainers.md
 ---
 
 # Explainers track
