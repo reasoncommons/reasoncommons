@@ -7,6 +7,7 @@ status: in-progress
 tracker: beads
 workspace: ~/src/reasoncommons/reasoncommons
 status_notes:
+- "2026-12-06 — Inner pages shipped in the new look: blog front page, posts, skills (manual at /skills/install), guide front page, ordinary pages with side contents. Next: tidy the guide chapters and the explainers page, the story page."
 - "2026-12-05 — New home page and site-wide look shipped to reasoncommons.com. Inner pages (blog, skills, guide, about) carry the new colours and type but have not been redesigned or tidied."
 ---
 
