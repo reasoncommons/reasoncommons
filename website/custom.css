@@ -754,7 +754,7 @@ a.rc-card:hover {
 .rch-story .rch-story-hero .rch-h1 { font-size: clamp(40px, 6vw, 68px); margin: 14px 0 22px; }
 .rch-story .rch-story-hero p.rch-lede { font-size: 21px; line-height: 1.55; max-width: 34em; }
 .rch-story-chapter { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--color-foreground); }
-.rch-story .rch-story-chapter .rch-h2 { max-width: 24ch; margin: 10px 0 0; }
+.rch-story .rch-story-chapter .rch-h2 { max-width: 34ch; margin: 10px 0 0; }
 .rch-story-item { padding: 64px 0 0; }
 .rch-story-chapter + .rch-story-item { padding-top: 48px; }
 .rch-story img { mix-blend-mode: multiply; }
@@ -763,7 +763,7 @@ a.rc-card:hover {
 .rch-story p.rch-body { font-size: 17.5px; line-height: 1.65; }
 .rch-story-text { max-width: 640px; margin-top: 26px; }
 /* Wide: the picture bleeds past the column. */
-.rch-story-wide { position: relative; left: 50%; transform: translateX(-50%); width: min(1360px, calc(100vw - 48px)); }
+.rch-story-wide { width: min(1360px, calc(100vw - 48px)); margin-left: calc((100% - min(1360px, calc(100vw - 48px))) / 2); }
 .rch-story-wide img { width: 100%; }
 /* Detail crop: full column, text set beside on wide screens. */
 .rch-story-detail img { width: 100%; }
@@ -795,7 +795,8 @@ a.rc-card:hover {
 .rch-story-diagram .sh { fill: var(--rch-differ); }
 .rch-story-diagram figcaption { text-align: center; margin-top: 12px; }
 /* Today: the home page's tree. */
-.rch-story-now .rch-tree { font-size: 14px; padding: 22px 24px; white-space: pre; overflow-x: auto; }
+.rch-story-now .rch-tree { font-size: 14px; padding: 22px 24px; overflow-x: auto; }
+.rch-story-now .rch-tree > div { white-space: pre; }
 .rch-story-now .rch-tree + .rch-label { margin-top: 10px; }
 .rch-story p.rch-story-cta { margin-top: 72px; padding: 36px 0 0; border-top: 1px solid var(--color-foreground); border-bottom: 0; align-items: center; }
 .rch-story p.rch-story-back { margin-top: 22px; }
@@ -809,7 +810,7 @@ a.rc-card:hover {
   .rch-story-chapter { margin-top: 48px; }
   .rch-story-item { padding-top: 44px; }
   .rch-story-chapter + .rch-story-item { padding-top: 32px; }
-  .rch-story-wide { width: 100%; left: 0; transform: none; }
+  .rch-story-wide { width: 100%; margin-left: 0; }
   .rch-story-split, .rch-story-split-wide, .rch-story-pair { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .rch-story-pair { gap: 48px; }
   .rch-story-flip > .rch-story-pic { order: 0; }
