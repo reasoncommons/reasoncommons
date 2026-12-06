@@ -1,7 +1,7 @@
 ---
 title: Example stories track (sub-session goal)
 created: 2026-12-05
-status: active; session `reasoncommons-examples`, worktree `.worktrees/rc-examples`, bead `reasoncommons-91c.27`
+status: done 2026-12-06 (picks: sales and clean energy; see docs/marketing/brand/2026-12-06-example-stories-final.md); session `reasoncommons-examples`, worktree `.worktrees/rc-examples`, bead `reasoncommons-91c.27`
 ---
 
 # Example stories track
