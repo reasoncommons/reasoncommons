@@ -334,6 +334,16 @@ a.rc-card:hover {
 .rch-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 1px solid var(--rch-rule); background: #f6f6f3; }
 .rch-video-home { max-width: 920px; margin: 4px 0 0; }
 .rch p.rch-video-note { margin: 10px 0 26px; }
+/* explainer reading pages (/pinker-alexander): pictures and both answers side by side */
+.pa .rch-section { padding: 56px 0; }
+.pa .rch-section img { width: 100%; margin: 20px 0 22px; border: 1px solid var(--rch-rule); }
+.pa-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+.pa-pair > div { min-width: 0; }
+.pa-alex .rch-h3 { color: #2b4a7a; }
+.pa-quote { margin: 12px 0 8px; padding: 2px 0 2px 14px; border-left: 3px solid #d9c56a; font-family: var(--font-heading); font-style: italic; font-size: 18px; line-height: 1.45; }
+.pa-alex .pa-quote { color: #2b4a7a; }
+[data-theme="dark"] .pa-alex .rch-h3, [data-theme="dark"] .pa-alex .pa-quote { color: #8fb0e0; }
+@media (max-width: 700px) { .pa-pair { grid-template-columns: 1fr; gap: 24px; } }
 .rch .rch-h1 {
   font-family: var(--font-heading);
   font-weight: 500;

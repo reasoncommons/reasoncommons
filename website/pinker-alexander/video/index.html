@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where Exactly Do They Differ?</title>
+<meta name="description" content="Steven Pinker and Scott Alexander disagree strongly about AI risk. Five core questions, and how each of them answers, in their own words.">
+<meta property="og:title" content="Where exactly do they differ? Pinker and Alexander on AI">
+<meta property="og:description" content="Five core questions, and how each of them answers, in their own words. A two-minute animated explainer.">
+<meta property="og:image" content="https://reasoncommons.com/pinker-alexander/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
+<style>
+/* "Where exactly do they differ?": Steven Pinker and Scott Alexander on AI risk, five questions and both answers, 6 Dec 2026.
+   One 1600 x 900 SVG stage, scaled to fit. Everything on it is a function of time (see the timeline in the script),
+   so it can be paused, sought and stepped. The voiceover (voiceover.mp3, one continuous take) is the clock; the timeline is timed to it,
+   and every sentence of the script is also an on-screen caption (voiceover.json), so it works with the sound off.
+   Add ?t=<seconds> to open paused at a moment, ?rm=1 to force the reduced-motion (step through) version. */
+:root{
+  --paper:#f6f6f3; --paper-2:#ecece7; --ink:#1c1c1a; --muted:#66665f; --rule:#d8d8d1;
+  --green:#2c6a3b; --red:#bf4426;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --serif:"Literata","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);display:flex;align-items:center;justify-content:center;-webkit-font-smoothing:antialiased}
+.player{position:relative;width:min(100vw,calc((100dvh - 60px) * 16 / 9));container-type:inline-size}
+.stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--paper);cursor:pointer}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.grain{position:fixed;inset:0;pointer-events:none;mix-blend-mode:multiply;z-index:5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* captions: over the foot of the stage when wide, under it on an upright phone */
+.cap{position:absolute;left:8cqw;right:8cqw;top:calc(56.25cqw * .852);height:calc(56.25cqw * .13);display:flex;align-items:center;justify-content:center;text-align:center;font-size:2.3cqw;line-height:1.28;text-wrap:balance;pointer-events:none;margin:0}
+.cap.all{font-size:1.75cqw}
+.startbtn{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;z-index:6;font-family:var(--serif);font-size:clamp(18px,2.6cqw,34px);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);padding:.55em 1.1em;cursor:pointer}
+.startbtn small{display:block;font-family:var(--mono);font-size:.5em;color:var(--muted);margin-top:.35em;text-align:center}
+.startbtn:hover{background:var(--paper-2)}
+.startbtn:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.bar{height:16px;display:flex;align-items:center;cursor:pointer;position:relative;touch-action:none}
+.bar::before{content:"";position:absolute;left:0;right:0;height:1px;background:var(--rule)}
+.bar .fill{position:relative;height:3px;background:var(--ink);width:0}
+.bar .tick{position:absolute;top:5px;width:1px;height:6px;background:var(--muted);opacity:.5}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;height:44px;padding:0 max(12px,env(safe-area-inset-left,0px));font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.ctl button{font:inherit;color:var(--ink);background:none;border:1px solid var(--rule);padding:4px 10px;cursor:pointer;min-width:66px}
+.ctl button:hover{border-color:var(--ink)}
+.ctl button:focus-visible,.bar:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.ctl .sp{flex:1}
+.still .cap,.still .ctl,.still .bar,.still .startbtn{display:none!important}
+.step{display:none}
+.rm .step{display:inline-block}
+.rm #play{display:none}
+@media (max-aspect-ratio: 1/1){
+  .player{width:100vw}
+  .cap,.cap.all{position:static;height:auto;min-height:6.4em;font-size:clamp(18px,5.3vw,24px);padding:20px 22px 8px;align-items:flex-start}
+  .cap.all{font-size:clamp(16px,4.6vw,20px);min-height:8em}
+  .ctl{height:auto;padding-top:6px;padding-bottom:6px}
+}
+/* inside the stage */
+svg text{fill:var(--ink);white-space:pre}
+.serif{font-family:var(--serif)}
+.mono{font-family:var(--mono)}
+.ink{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-linejoin:round}
+.draw{stroke-dasharray:1 1}
+</style>
+</head>
+<body>
+<div class="player" id="player">
+  <div class="stage" id="stage">
+    <svg id="s" viewBox="0 0 1600 900" role="img" aria-label="An animated explainer: Steven Pinker and Scott Alexander on AI risk. Five core questions, with each man's answer in his own words. Every sentence of the voiceover appears as a caption.">
+      <defs>
+        <filter id="paint" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+        <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+        <mask id="edge"><rect x="486" y="108" width="628" height="373" fill="#fff" filter="url(#soft)"/></mask>
+      </defs>
+      <rect width="1600" height="900" fill="#f6f6f3"/>
+    </svg>
+    <button class="startbtn" id="start" type="button" hidden>▶ Play<small>about two minutes, with sound</small></button>
+  </div>
+  <div class="grain"></div>
+  <p class="cap" id="cap" aria-live="polite"></p>
+  <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Progress" aria-valuemin="0" aria-valuenow="0"><div class="fill" id="fill"></div></div>
+  <div class="ctl">
+    <button id="prev" class="step" type="button">previous</button>
+    <button id="play" type="button">pause</button>
+    <button id="next" class="step" type="button">next</button>
+    <button id="restart" type="button">restart</button>
+    <button id="mute" type="button" hidden>sound on</button>
+    <span id="scene"></span>
+    <span class="sp"></span>
+    <span id="time"></span>
+  </div>
+</div>
+<script>
+(function(){
+'use strict';
+var NS='http://www.w3.org/2000/svg', svg=document.getElementById('s');
+var INK='#1c1c1a', MUTED='#66665f', GREEN='#2c6a3b', RED='#bf4426';
+var params=new URLSearchParams(location.search);
+var RM=params.has('rm') ? params.get('rm')!=='0' : matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(RM) document.documentElement.classList.add('rm');
+if(params.has('still')) document.documentElement.classList.add('still');
+
+function mk(tag,attrs,parent,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;(parent||svg).appendChild(e);return e;}
+function rng(seed){var a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function f1(n){return n.toFixed(1);}
+
+/* ---------- the timeline engine: every animated value is a list of tweens, read at time t ---------- */
+var tracks=new Map();
+var lin=function(u){return u;}, io=function(u){return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;}, out=function(u){return 1-Math.pow(1-u,3);}, sine=function(u){return .5-.5*Math.cos(Math.PI*u);};
+var DEF={o:1,x:0,y:0,s:1,r:0,d:1,type:1,ink:1};
+function push(el,p,k){var m=tracks.get(el);if(!m){m={};tracks.set(el,m);}(m[p]||(m[p]=[])).push(k);}
+function tw(el,p,t0,dur,b,ease){push(el,p,{t0:t0,dur:dur,a:null,b:b,e:ease||io});return el;}
+function set(el,p,t,v){push(el,p,{t0:t,dur:0,a:v,b:v,e:lin});return el;}
+function init(el,vals){for(var p in vals)set(el,p,-1,vals[p]);return el;}
+function finalize(){tracks.forEach(function(m){for(var p in m){var l=m[p];l.forEach(function(k,i){k.i=i;});l.sort(function(a,b){return a.t0-b.t0||a.i-b.i;});if(l[0].t0>-1)l.unshift({t0:-1,dur:0,a:DEF[p],b:DEF[p],e:lin});var prev=DEF[p];l.forEach(function(k){if(k.a===null)k.a=prev;prev=k.b;});}});}
+function val(l,t){var v=l[0].a;for(var i=0;i<l.length;i++){var k=l[i];if(t<k.t0)break;v=(k.dur<=0||t>=k.t0+k.dur)?k.b:k.a+(k.b-k.a)*k.e((t-k.t0)/k.dur);}return v;}
+function mix(u){var a=[150,150,142],b=[28,28,26];return 'rgb('+a.map(function(x,i){return Math.round(x+(b[i]-x)*u);}).join(',')+')';}
+function render(t){
+  tracks.forEach(function(m,el){
+    var c=el._c||(el._c={}),hid=false,v;
+    if(m.o){v=val(m.o,t);if(v<=.001)hid=true;if(c.o!==v){el.style.opacity=v;c.o=v;}}
+    if(m.d){v=val(m.d,t);if(v<=.0005)hid=true;if(c.d!==v){el.style.strokeDashoffset=1-v;c.d=v;}}
+    if(c.h!==hid){el.style.visibility=hid?'hidden':'';c.h=hid;}
+    if(m.x||m.y||m.s||m.r){var tr='translate('+(m.x?val(m.x,t):0).toFixed(2)+' '+(m.y?val(m.y,t):0).toFixed(2)+') rotate('+(m.r?val(m.r,t):0).toFixed(2)+') scale('+(m.s?val(m.s,t):1).toFixed(4)+')';if(c.tr!==tr){el.setAttribute('transform',tr);c.tr=tr;}}
+    if(m.type){var n=Math.round(val(m.type,t)*el._full.length);if(c.n!==n){el.textContent=el._full.slice(0,n);c.n=n;}}
+    if(m.ink){v=val(m.ink,t);if(c.k!==v){el.style.fill=mix(v);c.k=v;}}
+  });
+}
+
+/* ---------- scenes and captions ---------- */
+var scenes=[],caps=[],T0=0;
+function scene(name,chapter,dur,still){var s={name:name,chapter:chapter,t0:T0,t1:T0+dur,still:T0+(still==null?dur-.05:still),caps:[]};scenes.push(s);T0=Math.round((T0+dur)*100)/100;return s;}
+function cap(s,a,b,text){var c={t0:s.t0+a,t1:s.t0+b,text:text};caps.push(c);s.caps.push(c);}
+
+/* ---------- drawing helpers ---------- */
+function stroke(parent,d,w,extra){var a={d:d,class:'ink draw','stroke-width':w||2.6,pathLength:1};for(var k in (extra||{}))a[k]=extra[k];return init(mk('path',a,parent),{d:0});}
+function typed(el){el._full=el.textContent;return init(el,{type:0});}
+function cr(pts,closed){var n=pts.length,P=function(i){return closed?pts[(i+n)%n]:pts[Math.max(0,Math.min(n-1,i))];},d='M'+f1(pts[0][0])+','+f1(pts[0][1]),m=closed?n:n-1;
+  for(var i=0;i<m;i++){var p0=P(i-1),p1=P(i),p2=P(i+1),p3=P(i+2);d+='C'+f1(p1[0]+(p2[0]-p0[0])/6)+','+f1(p1[1]+(p2[1]-p0[1])/6)+' '+f1(p2[0]-(p3[0]-p1[0])/6)+','+f1(p2[1]-(p3[1]-p1[1])/6)+' '+f1(p2[0])+','+f1(p2[1]);}
+  return d+(closed?'Z':'');}
+function hand(pts,closed,amp,seed){var R=rng(seed),d='',n=pts.length,m=closed?n:n-1,j=function(){return(R()-.5)*2*amp;},prev=null;
+  for(var i=0;i<m;i++){var a=prev||pts[i],b=pts[(i+1)%n],L=Math.hypot(b[0]-a[0],b[1]-a[1]),k=Math.max(1,Math.round(L/70)),e=[];
+    for(var q=0;q<=k;q++){e.push(q===0?a:[a[0]+(b[0]-a[0])*q/k+j(),a[1]+(b[1]-a[1])*q/k+j()]);}
+    prev=e[e.length-1];d+=cr(e,false);}
+  return d;}
+function blob(R,r){var pts=[];for(var i=0;i<10;i++){var a=i/10*Math.PI*2,k=r*(.93+R()*.14);pts.push([Math.cos(a)*k,Math.sin(a)*k]);}return cr(pts,true);}
+var GREENS=['#2c6a3b','#35744a','#285f35','#3d7d4c'],REDS=['#bf4426','#c64e2c','#b53e22'];
+var LEAVES=['M0,0C10,-14 30,-15 48,0C30,14 10,13 0,0Z','M0,0C8,-12 32,-17 47,-1C31,12 12,15 0,0Z','M0,0C12,-16 28,-13 49,1C29,15 9,11 0,0Z'];
+
+/* a painted dab, leaf or fruit that grows from nothing at time t */
+function leaf(parent,R,x,y,deg,size,t){var g=init(mk('g',{},parent),{x:x,y:y,r:deg,s:0});
+  mk('path',{d:LEAVES[Math.floor(R()*3)],fill:GREENS[Math.floor(R()*4)]},g);
+  mk('path',{d:'M4,0L38,0',stroke:'#1f4a29','stroke-width':1.2,opacity:.55,fill:'none'},g);
+  tw(g,'s',t,.75,size,out);return g;}
+function fruit(parent,R,x,y,r,red,t){var g=init(mk('g',{},parent),{x:x,y:y,r:R()*360,s:0});
+  mk('path',{d:blob(R,r),fill:red?REDS[Math.floor(R()*3)]:GREENS[Math.floor(R()*2)*2]},g);
+  for(var i=0;i<16;i++){var a=R()*6.283,k=Math.sqrt(R())*r*.78;mk('circle',{cx:f1(Math.cos(a)*k),cy:f1(Math.sin(a)*k),r:f1(1.5+R()*1.2),fill:red?'#e7ad84':'#86b08c',opacity:.6},g);}
+  tw(g,'s',t,.9,1,out);return g;}
+/* a twig that grows out of the end of a line of the tree, with leaves or fruit */
+function twig(parent,o){
+  var R=rng(o.seed),g=mk('g',{},parent),gs=mk('g',{},g),gl=mk('g',{filter:'url(#paint)'},g);
+  var a=o.dir*Math.PI/180,P0=[o.x,o.y],P2=[o.x+o.len*Math.cos(a),o.y+o.len*Math.sin(a)],P1=[(P0[0]+P2[0])/2-Math.sin(a)*o.bend,(P0[1]+P2[1])/2+Math.cos(a)*o.bend];
+  var B=function(t){var u=1-t;return[u*u*P0[0]+2*u*t*P1[0]+t*t*P2[0],u*u*P0[1]+2*u*t*P1[1]+t*t*P2[1]];};
+  var TA=function(t){return Math.atan2(2*(1-t)*(P1[1]-P0[1])+2*t*(P2[1]-P1[1]),2*(1-t)*(P1[0]-P0[0])+2*t*(P2[0]-P1[0]));};
+  var when=function(t){return o.t0+o.dur*Math.acos(1-2*t)/Math.PI;};
+  tw(stroke(gs,'M'+f1(P0[0])+','+f1(P0[1])+'Q'+f1(P1[0])+','+f1(P1[1])+' '+f1(P2[0])+','+f1(P2[1]),2.8),'d',o.t0,o.dur,1,sine);
+  function tip(kind,p,ang,t){
+    if(kind==='leaf'){[-50,0,50].forEach(function(da,i){leaf(gl,R,p[0],p[1],ang*180/Math.PI+da+(R()-.5)*14,.85+R()*.35,t+i*.14);});}
+    else{var r=23+R()*7;fruit(gl,R,p[0]+Math.cos(ang)*r*.9,p[1]+Math.sin(ang)*r*.9,r,kind==='fruit',t);}
+  }
+  (o.shoots||[]).forEach(function(s){var b=B(s.t),an=TA(s.t)+s.a*Math.PI/180,e=[b[0]+s.l*Math.cos(an),b[1]+s.l*Math.sin(an)],c=[(b[0]+e[0])/2-Math.sin(an)*s.l*.14*(s.a>0?-1:1),(b[1]+e[1])/2+Math.cos(an)*s.l*.14*(s.a>0?-1:1)],t=when(s.t);
+    tw(stroke(gs,'M'+f1(b[0])+','+f1(b[1])+'Q'+f1(c[0])+','+f1(c[1])+' '+f1(e[0])+','+f1(e[1]),2.2),'d',t,.6,1,out);
+    tip(s.tip,e,an,t+.45);});
+  (o.singles||[]).forEach(function(s){var b=B(s.t);leaf(gl,R,b[0],b[1],TA(s.t)*180/Math.PI+s.side*(55+R()*16),.7+R()*.25,s.at!=null?s.at:when(s.t)+.15);});
+  tip(o.tip||'leaf',P2,TA(1),o.t0+o.dur-.05);
+}
+function nibPaths(parent){return[
+  stroke(parent,'M0,0C-5,-22 -24,-44 -24,-74C-24,-92 -18,-104 -14,-112L14,-112C18,-104 24,-92 24,-74C24,-44 5,-22 0,0Z',3,{style:'fill:#f6f6f3'}),
+  stroke(parent,'M0,-5L0,-58',2.4),
+  stroke(parent,'M5.5,-64A5.5,5.5 0 1 1 -5.5,-64A5.5,5.5 0 1 1 5.5,-64',2.4),
+  stroke(parent,'M-15,-125L15,-125',2.4),
+  stroke(parent,'M-14,-112L-17,-196',3),
+  stroke(parent,'M14,-112L17,-196',3)];}
+
+/* ---------- build the stage ---------- */
+var BLUE='#2b4a7a', HL='#d9c56a';
+var DATA={"top": "How likely is it that AI wipes out humanity?", "pages": [{"who": "Pinker", "date": "26 Sept", "words": "≈ 2,000 words", "hl": [3, 9, 14], "text": "I may be a veteran of debates, but this is the first time I’ve been challenged to a duel! Many people are eager to host this spectacle, but I choose to delope: to fire my pistol into the ground to pre-empt the conflict. Obviously I believe in defending ideas in the face of criticism. But we’re both rationalists, adamant that intellectual discourse be carried out in pursuit of objective truth, uncontaminated by cognitive biases. So I’m surprised by your demand that we face off in a formal debate with an audience vote. These debates are a spectator sport, not an epistemic tool. They reduce a complex issue to a dichotomy, select for zingers and gotchas, engage the psychology of dominance, and are tilted by audience selection."}, {"who": "Alexander", "date": "6 Oct", "words": "≈ 10,700 words", "hl": [1, 7, 12], "text": "I agree that in-person debates are confrontational and bad for truth-seeking. But I didn’t propose a debate in order to seek truth. I proposed it because, under California Penal Code § 415(1), it’s illegal for me to challenge you to a duel. I think your public writing on this topic has been dishonorable. Out of obligation, I will respond to the meaty arguments that you have set out for me. But what would be viscerally satisfying would be to make you get up on a stage where I read your own words to you in real time and ask “Really? Really?” after each sentence."}, {"who": "Pinker", "date": "23 Nov", "words": "≈ 13,000 words", "hl": [2, 6, 10], "text": "This forecast of an AI doomsday is not just a thought experiment. Alexander has ventured that the probability that humans will be extinguished by AI is between one in five and one in three (which is to say, more likely than Marco Rubio winning the 2028 Republican nomination). He has not given dates, but the year 2027—that’s about six weeks from now—is the authors’ “modal (most likely) year at the time of publication.” Mercifully, their medians were “somewhat longer.”"}], "qs": [{"short": "Does smarter mean able to do anything?", "long": "Does being smarter mean being able to do almost anything?", "p": "any intelligent system is a mechanism which is good at solving some problems but not others", "pSrc": "Pinker, Quillette, 26 Sept", "a": "At some point, this intelligence will exceed human intelligence.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, intelligence is a mechanism with limits", "aShort": "it will outthink us; its limits are unknown"}, {"short": "Would AI want survival and power?", "long": "Would an AI come to want to survive, and to gain power?", "p": "they are not inherent to intelligent systems that are engineered", "pSrc": "Pinker, Quillette, 26 Sept", "a": "The AI can’t design the website if it ceases to exist.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, those drives come from evolution", "aShort": "yes, from pursuing goals and flawed training"}, {"short": "Would we hand AI control, and lose it?", "long": "Would we hand AI control, and lose it?", "p": "to ‘give an AI control’ of a factory is to delegate goals chosen by its owners within limits they can revoke", "pSrc": "Pinker, Quillette, 23 Nov", "a": "But of course humans will grant AI access to infrastructure and factories.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, control can be taken back; faults get fixed", "aShort": "yes, money drives it; a bad AI would hide"}, {"short": "Can anyone put a real number on it?", "long": "Can anyone put a real number on this?", "p": "not forecasts but moods with decimal points", "pSrc": "Pinker, Quillette, 23 Nov", "a": "saying ‘I think there’s something like a 5% chance this will erupt in the next week’ gives you all the information you need to know", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, the numbers are moods", "aShort": "yes, honest odds say what experts think"}, {"short": "Does warning of doom help?", "long": "Does warning of doom help?", "p": "It licenses recklessness", "pSrc": "Pinker, Quillette, 23 Nov", "a": "isn’t this a fully general argument against anyone ever saying that any bad thing might happen?", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, it breeds recklessness", "aShort": "yes, it is denial that backfires"}]};
+function build(){
+  function person(parent,x,y,sc,col){var g=mk('g',{transform:'translate('+x+','+y+') scale('+sc+')'},parent),w=f1(2.6/sc),st='stroke:'+(col||INK);
+    mk('path',{d:blob(rng(Math.round(x*7+y*3)),13),transform:'translate(0,-52)',class:'ink','stroke-width':w,style:st},g);
+    mk('path',{d:'M0,-38L0,2M-17,-18L0,-28L17,-18M0,2L-13,36M0,2L13,36',class:'ink','stroke-width':w,style:st},g);return g;}
+  /* text wrapped to a width, as tspans; returns {el, n} */
+  function wrap(parent,str,x,y,maxW,lh,attrs){var el=mk('text',attrs||{},parent),words=str.split(' '),line=[],n=0,ts=null,all=[];
+    function nl(){ts=mk('tspan',{x:x,y:y+n*lh},el,'');all.push(ts);n++;}
+    nl();words.forEach(function(w){var trial=line.concat([w]).join(' ');ts.textContent=trial;
+      if(ts.getComputedTextLength()>maxW&&line.length){ts.textContent=line.join(' ');line=[w];nl();ts.textContent=w;}else line.push(w);});
+    return{el:el,n:n,w:function(k){return all[k]?all[k].getComputedTextLength():0;}};}
+  function hlLine(parent,x,y,w,seed){return stroke(parent,hand([[x,y],[x+w,y+1]],false,1.2,seed),26,{style:'stroke:'+HL+';opacity:.55;stroke-linecap:butt'});}
+
+  /* page header: chapter on the left, name on the right */
+  var head=mk('g');
+  mk('line',{x1:60,y1:72,x2:1540,y2:72,stroke:'#d8d8d1','stroke-width':1.5},head);
+  mk('text',{x:1540,y:52,'text-anchor':'end',class:'mono','font-size':22,style:'fill:#66665f'},head,'Reason Commons');
+  var chapEl={};
+  ['1 · the exchange','2 · five questions','3 · where they split'].forEach(function(c){chapEl[c]=init(mk('text',{x:60,y:52,class:'mono','font-size':22,style:'fill:#66665f'},head,c),{o:0});});
+
+  /* 1. the two of them, and their conclusions */
+  var gWho=mk('g'),who=[[480,'Steven Pinker',INK,'far-fetched'],[1120,'Scott Alexander',BLUE,'about 25–30%']].map(function(p,i){
+    var g=init(mk('g',{},gWho),{o:0,y:12}),fig=person(g,p[0],300,2.4,p[2]);
+    mk('text',{x:p[0],y:440,'text-anchor':'middle',class:'serif','font-size':58,'font-weight':500,style:'fill:'+p[2]},g,p[1]);
+    var v=init(mk('g',{},gWho),{o:0});
+    mk('text',{x:p[0],y:520,'text-anchor':'middle',class:'serif','font-size':46,'font-style':'italic',style:'fill:'+p[2]},v,'“'+p[3]+'”');
+    mk('text',{x:p[0],y:566,'text-anchor':'middle',class:'mono','font-size':24,style:'fill:#66665f'},v,i?'chance AI wipes out humanity':'that AI wipes out humanity');
+    return{g:g,v:v};});
+  var vsLine=stroke(gWho,hand([[700,500],[740,488],[780,512],[820,488],[860,512],[900,500]],false,1.2,9),2.4);
+
+  /* 2. three long essays */
+  var gPages=mk('g'),pages=DATA.pages.map(function(p,i){
+    var x=150+i*450,g=init(mk('g',{},gPages),{o:0,y:16}),col=p.who==='Pinker'?INK:BLUE;
+    mk('path',{d:hand([[x,150],[x+390,148],[x+392,640],[x-2,642]],true,1.4,30+i),class:'ink','stroke-width':2.2,style:'fill:#fbfbf9'},g);
+    mk('text',{x:x+22,y:190,class:'mono','font-size':20,style:'fill:'+col},g,p.who+' · '+p.date);
+    var body=wrap(g,p.text,x+22,226,346,22.5,{class:'serif','font-size':16.5,style:'fill:#4a4a45'});
+    var hls=p.hl.filter(function(k){return k<body.n;}).map(function(k,j){var y=226+k*22.5-6;return hlLine(g,x+18,y,body.w(k)+8,40+i*3+j);});
+    var wc=init(mk('text',{x:x+195,y:680,'text-anchor':'middle',class:'mono','font-size':24,style:'fill:#66665f'},gPages,p.words),{o:0});
+    return{g:g,hls:hls,wc:wc,x:x};});
+  var total=init(mk('text',{x:800,y:730,'text-anchor':'middle',class:'serif','font-size':34,'font-style':'italic'},gPages,'over twenty thousand words'),{o:0});
+
+  /* the tree, built down the left while each question is explored on the right */
+  var gTree=mk('g'),rootL=init(mk('g',{},gTree),{o:0});
+  wrap(rootL,DATA.top,70,140,430,40,{class:'serif','font-size':34,'font-weight':500});
+  var items=DATA.qs.map(function(q,i){var y=268+i*96,g=init(mk('g',{},gTree),{o:0});
+    var br=stroke(gTree,'M86,200C86,'+(y-30)+' 92,'+(y-9)+' 118,'+(y-9),2.2);
+    mk('text',{x:126,y:y,class:'mono','font-size':20,style:'fill:#66665f'},g,(i+1)+'');
+    wrap(g,q.short,150,y,360,27,{class:'serif','font-size':23});
+    return{g:g,br:br};});
+  var hiRow=init(mk('rect',{x:62,y:0,width:470,height:74,fill:HL,opacity:.16}),{o:0,y:0});
+  gTree.insertBefore(hiRow,gTree.firstChild);
+
+  /* the focus panel for each question */
+  var panels=DATA.qs.map(function(q,i){var g=init(mk('g'),{o:0});
+    var qq=wrap(g,q.long,610,170,930,52,{class:'serif','font-size':44,'font-weight':500});
+    var uy=170+(qq.n-1)*52+16,ul=stroke(g,hand([[610,uy],[610+Math.min(930,q.long.length*19),uy+2]],false,1.3,60+i),3,{});
+    var top=uy+58;
+    var cards=[['Pinker',INK,q.p,q.pSrc,610],['Alexander',BLUE,q.a,q.aSrc,1090]].map(function(c,j){var cg=init(mk('g',{},g),{o:0,y:10});
+      mk('text',{x:c[4],y:top,class:'mono','font-size':26,'font-weight':500,style:'fill:'+c[1]},cg,c[0]);
+      var hg=mk('g',{},cg),tx=wrap(cg,'“'+c[2]+'”',c[4],top+52,440,40,{class:'serif','font-size':31,'font-style':'italic',style:'fill:'+c[1]});
+      var hls=[];for(var k=0;k<tx.n;k++){hls.push(hlLine(hg,c[4]-4,top+52+k*40-10,tx.w(k)+10,80+i*9+j*4+k));}
+      mk('text',{x:c[4],y:top+52+tx.n*40+12,class:'mono','font-size':19,style:'fill:#66665f'},cg,c[3]);
+      return{g:cg,hls:hls};});
+    return{g:g,ul:ul,cards:cards};});
+
+  /* 3. the whole tree, with both answers on each branch */
+  var gWhole=init(mk('g'),{o:0}),wRoot=init(mk('g',{},gWhole),{o:0});
+  wrap(wRoot,DATA.top,60,320,300,44,{class:'serif','font-size':36,'font-weight':500});
+  mk('text',{x:60,y:500,class:'mono','font-size':20,style:'fill:'+INK},wRoot,'Pinker: far-fetched');
+  mk('text',{x:60,y:530,class:'mono','font-size':20,style:'fill:'+BLUE},wRoot,'Alexander: about 25–30%');
+  var wNodes=DATA.qs.map(function(q,i){var y=130+i*120,g=init(mk('g',{},gWhole),{o:0});
+    var br=stroke(gWhole,'M372,400C430,400 400,'+(y-9)+' 470,'+(y-9),2.4);
+    mk('text',{x:486,y:y,class:'serif','font-size':29,'font-weight':500},g,q.short);
+    mk('text',{x:486,y:y+36,class:'serif','font-size':23,style:'fill:'+INK},g,'Pinker: '+q.pShort);
+    mk('text',{x:486,y:y+66,class:'serif','font-size':23,style:'fill:'+BLUE},g,'Alexander: '+q.aShort);
+    var fork=init(mk('path',{d:blob(rng(90+i),9),fill:RED},mk('g',{filter:'url(#paint)'},g)),{x:462,y:y-9,s:0});
+    return{g:g,br:br,fork:fork};});
+
+  /* end card */
+  var gEnd=mk('g');
+  var paint=init(mk('image',{href:'cohoon-page.jpg',x:470,y:92,width:660,height:405,mask:'url(#edge)',style:'mix-blend-mode:multiply;filter:brightness(1.13) contrast(1.04)'},gEnd),{o:0});
+  var name=init(mk('text',{x:800,y:584,'text-anchor':'middle',class:'serif','font-size':62,'font-weight':500},gEnd),{o:0,y:10});
+  mk('tspan',{},name,'Reason Commons');mk('tspan',{'font-weight':400,style:'fill:#66665f'},name,' · trees of thought');
+  var endRule=stroke(gEnd,'M400,612L1200,612',1.6);
+  var tagline=init(mk('text',{x:800,y:664,'text-anchor':'middle',class:'serif','font-size':36,'font-style':'italic'},gEnd,'Have better discussions. Make better plans.'),{o:0});
+  var url=init(mk('text',{x:800,y:728,'text-anchor':'middle',class:'mono','font-size':36,'font-weight':500,style:'fill:'+GREEN},gEnd,'reasoncommons.com'),{o:0});
+
+  /* ================= the timeline =================
+     Timed to the voiceover (one continuous take). Everything is placed against A, the times at which
+     anchor phrases are spoken; make-timing.py rewrites A and CAPS from a take's alignment. */
+  /*TIMING-START (written by make-timing.py; do not edit by hand)*/
+  var A={"exchange": 4.8, "disagree": 7.44, "alexOdds": 9.44, "pinkFar": 14.32, "essays": 16.32, "words": 19.16, "both": 21.28, "restOfUs": 23.44, "pull": 30.24, "how": 32.24, "q1": 33.92, "q1p": 38.32, "q1a": 45.6, "q2": 51.12, "q2p": 55.48, "q2a": 60.8, "q3": 68.88, "q3p": 72.64, "q3a": 80.48, "q4": 86.64, "q4p": 90.0, "q4a": 93.36, "q5": 100.16, "q5p": 103.12, "q5a": 105.44, "laid": 108.8, "split": 110.96, "ask": 112.6, "tree": 114.96, "ownTeam": 119.24, "thatsRC": 120.48, "discussions": 122.16, "plans": 123.76, "end": 125.12};
+  var CAPS=[[0.0, 4.75, "This autumn, two well-known thinkers, Steven Pinker and Scott Alexander,"], [4.8, 7.39, "had a long public exchange about AI."], [7.44, 9.39, "And they disagree strongly."], [9.44, 14.27, "Alexander thinks there's about a one in four chance that AI wipes out humanity."], [14.32, 16.27, "Pinker thinks that's far-fetched."], [16.32, 21.23, "They set out their views in three long essays, over twenty thousand words."], [21.28, 24.23, "Both know exactly where they stand, but for the rest of us,"], [24.28, 30.19, "it takes a lot of reading to see how two such careful people arrive at such different conclusions."], [30.24, 33.87, "So let's pull out the core questions, and how each of them answers."], [33.92, 38.27, "First, does being smarter mean being able to do almost anything?"], [38.32, 42.67, "Pinker says no, intelligence is a mechanism, good at some problems,"], [42.72, 45.55, "and limited by what you can learn from the world."], [45.6, 48.11, "Alexander says AI will outthink us,"], [48.16, 51.07, "and no one can say for sure what it couldn't do."], [51.12, 55.43, "Second, would an AI come to want to survive, and to gain power?"], [55.48, 58.08, "Pinker says those drives come from evolution,"], [58.13, 60.75, "and machines are built to stop when told."], [60.8, 64.63, "Alexander says almost any goal means staying alive to finish it,"], [64.68, 68.83, "and the labs are already seeing AIs put their own survival first."], [68.88, 72.59, "Third, would we hand AI control, and lose it?"], [72.64, 76.27, "Pinker says control is lent within limits we can take back,"], [76.32, 80.43, "and faulty systems get grounded, like the Boeing 737 MAX."], [80.48, 83.59, "Alexander says the money is too good to turn down,"], [83.64, 86.59, "and a misaligned AI would hide its aims."], [86.64, 89.95, "Fourth, can anyone put a real number on this?"], [90.0, 93.31, "Pinker calls these numbers moods with decimal points."], [93.36, 97.55, "Alexander says an honest estimate, like a geologist's on a volcano,"], [97.6, 100.11, "still tells you what the experts believe."], [100.16, 103.07, "And fifth, does warning of doom help?"], [103.12, 105.39, "Pinker thinks it breeds recklessness."], [105.44, 108.75, "Alexander thinks it's the denial that backfires."], [108.8, 112.35, "Laid out like this, you can see exactly where their paths split,"], [112.4, 114.91, "and ask yourself how you'd answer each one."], [114.96, 118.71, "That's what a tree gives you, for a big public discussion like this one,"], [118.76, 120.43, "or for one in your own team."], [120.48, 122.11, "That's Reason Commons."], [122.16, 123.71, "Have better discussions."], [123.76, 126.72, "Make better plans."]];
+  /*TIMING-END*/
+  var s,t;
+  function sceneTo(nm,ch,tEnd){return scene(nm,ch,Math.round((tEnd-T0)*100)/100);}
+  function chapter(nm,at){for(var c in chapEl){tw(chapEl[c],'o',at,.6,c===nm?1:0);}}
+
+  /* 1. The exchange */
+  s=sceneTo('The exchange','1 · the exchange',A.essays-.15);t=s.t0;
+  chapter(s.chapter,t+.1);
+  tw(who[0].g,'o',A.exchange-1.2,.7,1,out);tw(who[0].g,'y',A.exchange-1.2,.9,0,out);
+  tw(who[1].g,'o',A.exchange-.4,.7,1,out);tw(who[1].g,'y',A.exchange-.4,.9,0,out);
+  tw(vsLine,'d',A.disagree,.8,1,sine);
+  tw(who[1].v,'o',A.alexOdds+.3,.6,1);tw(who[0].v,'o',A.pinkFar+.2,.6,1);
+
+  /* 2. Three long essays */
+  s=sceneTo('Three long essays','1 · the exchange',A.pull-.15);t=s.t0;
+  tw(gWho,'o',t,.5,0);
+  pages.forEach(function(p,i){tw(p.g,'o',t+.3+i*.5,.6,1,out);tw(p.g,'y',t+.3+i*.5,.8,0,out);tw(p.wc,'o',t+.8+i*.5,.5,1);});
+  tw(total,'o',A.words,.6,1);
+
+  /* 3. Pull out the questions */
+  s=sceneTo('Pull out the questions','2 · five questions',A.q1-.15);t=s.t0;
+  chapter(s.chapter,t+.1);
+  pages.forEach(function(p,i){p.hls.forEach(function(h,j){tw(h,'d',t+.2+i*.45+j*.25,.45,1,lin);});});
+  tw(total,'o',t+.3,.4,0);pages.forEach(function(p){tw(p.wc,'o',t+.3,.4,0);});
+  pages.forEach(function(p,i){tw(p.g,'s',A.how-.2,.8,.32);tw(p.g,'x',A.how-.2,.8,1060-p.x*.32+i*20);tw(p.g,'y',A.how-.2,.8,470);tw(p.g,'o',A.how+.5,.5,.0);});
+  tw(rootL,'o',A.how,.7,1,out);
+
+  /* 4. The five questions: each explored on the right, then filed on the left */
+  var qa=[['q1','q1p','q1a','q2'],['q2','q2p','q2a','q3'],['q3','q3p','q3a','q4'],['q4','q4p','q4a','q5'],['q5','q5p','q5a','laid']];
+  qa.forEach(function(k,i){var a0=A[k[0]],ap=A[k[1]],aa=A[k[2]],a1=A[k[3]],P=panels[i];
+    s=sceneTo('Question '+(i+1),'2 · five questions',a1-.15);t=s.t0;
+    tw(items[i].br,'d',a0-.1,.6,1,sine);tw(items[i].g,'o',a0+.2,.5,1);
+    set(hiRow,'y',a0,268+i*96-30);tw(hiRow,'o',a0,.4,.2);
+    tw(P.g,'o',a0,.4,1);tw(P.ul,'d',a0+.6,.9,1,sine);
+    [[0,ap],[1,aa]].forEach(function(c){var C=P.cards[c[0]];tw(C.g,'o',c[1]-.1,.5,1,out);tw(C.g,'y',c[1]-.1,.7,0,out);
+      C.hls.forEach(function(h,j){tw(h,'d',c[1]+.4+j*.35,.4,1,lin);});});
+    tw(P.g,'o',s.t1-.45,.4,0);tw(hiRow,'o',s.t1-.45,.4,0);
+  });
+
+  /* 5. Where their paths split */
+  s=sceneTo('Where their paths split','3 · where they split',A.thatsRC-.15);t=s.t0;
+  chapter(s.chapter,t+.1);
+  tw(gTree,'o',t,.5,0);
+  set(gWhole,'o',t,1);tw(wRoot,'o',t+.3,.6,1);
+  wNodes.forEach(function(n,i){tw(n.br,'d',t+.6+i*.3,.5,1,sine);tw(n.g,'o',t+.8+i*.3,.5,1);});
+  wNodes.forEach(function(n,i){tw(n.fork,'s',A.split+i*.18,.6,1,out);});
+
+  /* 6. End card */
+  s=scene('Reason Commons','',Math.round((A.end-T0+4.5)*100)/100);t=s.t0;
+  chapter('',t);
+  init(head,{o:1});tw(head,'o',t,.5,0);tw(gWhole,'o',t,.6,0);
+  tw(paint,'o',t+.3,1.2,1);
+  tw(name,'o',t+.15,.6,1,out);tw(name,'y',t+.15,.8,0,out);
+  tw(endRule,'d',t+.7,.8,1,sine);
+  tw(tagline,'o',A.discussions-.1,.6,1);tw(url,'o',A.plans+1,.7,1);
+
+  /* captions: the script itself, at the times it is spoken */
+  CAPS.forEach(function(c){var k={t0:c[0],t1:c[1],text:c[2]};caps.push(k);for(var i=scenes.length-1;i>=0;i--)if(c[0]>=scenes[i].t0-.3){scenes[i].caps.push(k);break;}});
+
+  finalize();
+}
+
+/* ---------- player ---------- */
+var DUR=0,now=0,playing=false,last=0,idx=0;
+var capEl=document.getElementById('cap'),fill=document.getElementById('fill'),bar=document.getElementById('bar'),playBtn=document.getElementById('play'),timeEl=document.getElementById('time'),sceneEl=document.getElementById('scene');
+function fmt(t){t=Math.max(0,Math.floor(t));return Math.floor(t/60)+':'+('0'+t%60).slice(-2);}
+function sceneAt(t){for(var i=scenes.length-1;i>=0;i--)if(t>=scenes[i].t0)return i;return 0;}
+var capText=null;
+/* optional voiceover: if voiceover.mp3 loads from this folder it becomes the clock; if not, nothing changes */
+var audio=null,hasAudio=false,muteBtn=document.getElementById('mute');
+function muteLabel(){muteBtn.textContent=audio.muted?'sound off':'sound on';}
+function startAudio(){if(!hasAudio||!playing||now>=(audio.duration||0)-.05)return;var p=audio.play();if(p&&p.catch)p.catch(function(){audio.muted=true;muteLabel();var r=audio.play();if(r&&r.catch)r.catch(function(){});});}
+function setupAudio(){if(RM)return;try{audio=new Audio();audio.preload='auto';
+  audio.addEventListener('canplay',function(){if(hasAudio)return;hasAudio=true;muteBtn.hidden=false;muteLabel();try{audio.currentTime=Math.min(now,(audio.duration||now));}catch(e){}startAudio();});
+  audio.addEventListener('error',function(){hasAudio=false;muteBtn.hidden=true;});
+  muteBtn.onclick=function(){audio.muted=!audio.muted;muteLabel();};
+  audio.src='voiceover.mp3';}catch(e){hasAudio=false;}}
+function show(t,fromClock){
+  now=Math.max(0,Math.min(DUR,t));
+  if(hasAudio&&!fromClock){try{audio.currentTime=Math.min(now,audio.duration||now);}catch(e){}if(playing&&audio.paused)startAudio();}
+  var i=sceneAt(Math.min(now,DUR-.001)),s=scenes[i],text='',op=1;idx=i;
+  if(RM){render(s.still);text=s.caps.map(function(c){return c.text;}).join(' ');capEl.classList.add('all');}
+  else{render(now);for(var k=0;k<caps.length;k++){var c=caps[k];if(now>=c.t0&&now<c.t1){text=c.text;op=Math.max(0,Math.min(1,(now-c.t0)/.35,(c.t1-now)/.35));break;}}}
+  if(text!==capText){capEl.textContent=text;capText=text;}
+  capEl.style.opacity=op;
+  fill.style.width=((RM?s.t1:now)/DUR*100)+'%';
+  timeEl.textContent=RM?(i+1)+' / '+scenes.length:fmt(now)+' / '+fmt(DUR);
+  sceneEl.textContent=s.name;
+  bar.setAttribute('aria-valuenow',Math.round(now));
+}
+function frame(ts){if(!playing)return;var dt=Math.min(.1,(ts-last)/1000);last=ts;var t=(hasAudio&&!audio.paused&&!audio.ended&&audio.currentTime>0)?audio.currentTime:now+dt;if(t>=DUR){show(DUR,true);pause();playBtn.textContent='replay';return;}show(t,true);requestAnimationFrame(frame);}
+function play(){if(RM||playing)return;if(now>=DUR-.01)show(0);playing=true;playBtn.textContent='pause';last=performance.now();if(hasAudio){try{audio.currentTime=Math.min(now,audio.duration||now);}catch(e){}startAudio();}requestAnimationFrame(frame);}
+function pause(){playing=false;playBtn.textContent='play';if(hasAudio)audio.pause();}
+function toggle(){playing?pause():play();}
+function step(d){var i=Math.max(0,Math.min(scenes.length-1,idx+d));if(!RM&&d<0&&now-scenes[idx].t0>1.5)i=idx;show(scenes[i].t0+(RM?.01:0));}
+window.seekTo=function(t){pause();show(t);};
+
+function start(){
+  build();
+  DUR=T0;bar.setAttribute('aria-valuemax',Math.round(DUR));
+  scenes.slice(1).forEach(function(s){var k=document.createElement('i');k.className='tick';k.style.left=(s.t0/DUR*100)+'%';bar.appendChild(k);});
+  playBtn.onclick=function(){document.getElementById('start').hidden=true;toggle();};
+  document.getElementById('stage').onclick=function(){document.getElementById('start').hidden=true;RM?step(1):toggle();};
+  document.getElementById('restart').onclick=function(){document.getElementById('start').hidden=true;show(0);if(!RM)play();};
+  document.getElementById('prev').onclick=function(){step(-1);};
+  document.getElementById('next').onclick=function(){step(1);};
+  function seekFrom(e){var r=bar.getBoundingClientRect();show(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*DUR);}
+  var drag=false;
+  bar.addEventListener('pointerdown',function(e){drag=true;bar.setPointerCapture(e.pointerId);seekFrom(e);});
+  bar.addEventListener('pointermove',function(e){if(drag)seekFrom(e);});
+  bar.addEventListener('pointerup',function(){drag=false;});
+  document.addEventListener('keydown',function(e){
+    if(e.target.tagName==='BUTTON'&&(e.key===' '||e.key==='Enter'))return;
+    if(e.key===' '){e.preventDefault();RM?step(1):toggle();}
+    else if(e.key==='ArrowRight'){e.preventDefault();step(1);}
+    else if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}
+    else if(e.key==='Home'){show(0);}
+  });
+  setupAudio();
+  if(params.has('t')){show(parseFloat(params.get('t'))||0);pause();}
+  else if(RM){show(0);}
+  else{var sb=document.getElementById('start');show(DUR);playBtn.textContent='play';sb.hidden=false;
+    sb.onclick=function(e){e.stopPropagation();sb.hidden=true;show(0);play();};}
+  window.scenes=scenes;window.caps=caps;document.documentElement.dataset.ready='1';
+}
+var fonts=['500 46px Literata','italic 400 34px Literata','400 40px "IBM Plex Mono"','500 40px "IBM Plex Mono"'];
+var ready=document.fonts&&document.fonts.load?Promise.all(fonts.map(function(f){return document.fonts.load(f,'How likely “”');})):Promise.resolve();
+Promise.race([ready,new Promise(function(r){setTimeout(r,3000);})]).then(start,start);
+})();
+</script>
+</body>
+</html>
