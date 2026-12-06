@@ -10,6 +10,8 @@ Real cases where capable, well-meaning people argued for months or years, and th
 
 This is what Reason Commons is for. Lay a discussion out as a tree and the point of difference gets a place of its own, instead of being buried in the third long essay. See [why our discussions could be better](/blog/why-our-discussions-could-be-better) for one case worked through.
 
+And for arguments as they happen online, see [talking past each other, in the wild](/cases/in-the-wild): ten threads from X, Reddit and Hacker News, each with the point underneath and a small tree.
+
 *These are research notes, not a finished study. We checked the sources listed, but there may be mistakes or things we have missed. If you spot one, [open an issue](https://github.com/reasoncommons/reasoncommons/issues) or tell us, and we will correct it.*
 
 ## The cases
