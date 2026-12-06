@@ -21,9 +21,8 @@ A set of short films, each built from a script first, each working with the soun
 
 ## Where it stands
 
-- Done: "Reason Commons in two minutes", live at [/intro](https://reasoncommons.com/intro) and on the home page.
-- Next: "Where exactly do they differ?", on Steven Pinker and Scott Alexander's exchange about AI (Rufus: "really topical").
-- Then: the commons story (Rufus's spoken draft is in), and how the Logical Thinking Process works.
+- Done: "Reason Commons in two minutes", live at [/intro](https://reasoncommons.com/intro) and on the home page; "Where exactly do they differ?" (Pinker and Alexander), live at [/pinker-alexander](https://reasoncommons.com/pinker-alexander). Both have covers and MP4 downloads.
+- Next: the commons story (Rufus's spoken draft is in). Then how the Logical Thinking Process works, and a deeper piece on the crux of the Pinker and Alexander disagreement (questions 1 to 3).
 - Open: whether these replace the older scrolling explainers under `/explainers` (`reasoncommons-91c.33`).
 
 ## How to make one
@@ -31,7 +30,8 @@ A set of short films, each built from a script first, each working with the soun
 1. Rufus talks a rough draft; tighten it into a script in Markdown, following the [voiceover guide](../docs/marketing/explainers/voiceover-scripts.md); get his OK in text.
 2. One voice take: his professional clone ("Rufus Pollock (PVC)") on `eleven_v4`.
 3. Animate, timed to the audio: see the `animated-explainer` skill in `rufuspollock/skills`, and `voice-take.py` and `make-timing.py` beside the first piece.
-4. Check it in real time, then publish on the site with a Play button and a share image.
+4. Check it in real time; show Rufus as a Claude artifact; after his OK, publish on the site.
+5. Give it a cover (`docs/marketing/animations/player-cover.py`), copy it to the site (`sync-site.py`), and render an MP4 for social media (`render-mp4.mjs`, 1080p with captions, opening on the cover). Rendered files live in `~/src/reasoncommons/media/` and as downloads on each page.
 
 ## Key files
 

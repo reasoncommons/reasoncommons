@@ -16,7 +16,7 @@ date: 2026-12-06
 <div class="rch-video" style="margin-top:28px">
 <iframe src="/pinker-alexander/video/index.html" title="Where exactly do they differ? An animated explainer with voiceover and captions" allow="autoplay; fullscreen"></iframe>
 </div>
-<p class="rch-label rch-video-note">Two minutes, with sound and captions. On a phone, <a href="/pinker-alexander/video/index.html">open it full screen</a>. Or read it below.</p>
+<p class="rch-label rch-video-note">Two minutes, with sound and captions. On a phone, <a href="/pinker-alexander/video/index.html">open it full screen</a>. Or read it below. To share it, <a href="/pinker-alexander/pinker-alexander-where-exactly-do-they-differ.mp4" download>download the video (MP4, 11 MB)</a>.</p>
 </div>
 <div class="rch-section">
 <p class="rch-label">The exchange</p>
