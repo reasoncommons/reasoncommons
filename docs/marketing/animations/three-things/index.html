@@ -30,6 +30,10 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
 /* captions: over the foot of the stage when wide, under it on an upright phone */
 .cap{position:absolute;left:8cqw;right:8cqw;top:calc(56.25cqw * .852);height:calc(56.25cqw * .13);display:flex;align-items:center;justify-content:center;text-align:center;font-size:2.3cqw;line-height:1.28;text-wrap:balance;pointer-events:none;margin:0}
 .cap.all{font-size:1.75cqw}
+.startbtn{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;z-index:6;font-family:var(--serif);font-size:clamp(18px,2.6cqw,34px);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);padding:.55em 1.1em;cursor:pointer}
+.startbtn small{display:block;font-family:var(--mono);font-size:.5em;color:var(--muted);margin-top:.35em;text-align:center}
+.startbtn:hover{background:var(--paper-2)}
+.startbtn:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 .bar{height:16px;display:flex;align-items:center;cursor:pointer;position:relative;touch-action:none}
 .bar::before{content:"";position:absolute;left:0;right:0;height:1px;background:var(--rule)}
 .bar .fill{position:relative;height:3px;background:var(--ink);width:0}
@@ -67,6 +71,7 @@ svg text{fill:var(--ink);white-space:pre}
       </defs>
       <rect width="1600" height="900" fill="#f6f6f3"/>
     </svg>
+    <button class="startbtn" id="start" type="button" hidden>▶ Play<small>about two minutes, with sound</small></button>
   </div>
   <div class="grain"></div>
   <p class="cap" id="cap" aria-live="polite"></p>
@@ -515,9 +520,9 @@ function start(){
   build();
   DUR=T0;bar.setAttribute('aria-valuemax',Math.round(DUR));
   scenes.slice(1).forEach(function(s){var k=document.createElement('i');k.className='tick';k.style.left=(s.t0/DUR*100)+'%';bar.appendChild(k);});
-  playBtn.onclick=toggle;
-  document.getElementById('stage').onclick=function(){RM?step(1):toggle();};
-  document.getElementById('restart').onclick=function(){show(0);if(!RM)play();};
+  playBtn.onclick=function(){document.getElementById('start').hidden=true;toggle();};
+  document.getElementById('stage').onclick=function(){document.getElementById('start').hidden=true;RM?step(1):toggle();};
+  document.getElementById('restart').onclick=function(){document.getElementById('start').hidden=true;show(0);if(!RM)play();};
   document.getElementById('prev').onclick=function(){step(-1);};
   document.getElementById('next').onclick=function(){step(1);};
   function seekFrom(e){var r=bar.getBoundingClientRect();show(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*DUR);}
@@ -534,7 +539,9 @@ function start(){
   });
   setupAudio();
   if(params.has('t')){show(parseFloat(params.get('t'))||0);pause();}
-  else{show(0);if(!RM)play();}
+  else if(RM){show(0);}
+  else{var sb=document.getElementById('start');show(DUR);playBtn.textContent='play';sb.hidden=false;
+    sb.onclick=function(e){e.stopPropagation();sb.hidden=true;show(0);play();};}
   window.scenes=scenes;window.caps=caps;document.documentElement.dataset.ready='1';
 }
 var fonts=['500 46px Literata','italic 400 34px Literata','400 40px "IBM Plex Mono"','500 40px "IBM Plex Mono"'];

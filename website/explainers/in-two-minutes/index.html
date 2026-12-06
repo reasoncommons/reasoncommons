@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reason Commons in two minutes</title>
+<meta name="description" content="Why our discussions go round in circles, the proven way of laying reasoning out as a tree, and how AI now makes it available to everyone. A two-minute animated explainer.">
+<meta property="og:title" content="Reason Commons in two minutes">
+<meta property="og:description" content="Have better discussions. Make better plans. A two-minute animated explainer.">
+<meta property="og:type" content="video.other">
+<meta property="og:image" content="https://reasoncommons.com/explainers/in-two-minutes/poster.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
+<style>
+/* "Three things come together": the whole Reason Commons story as a short animated piece, 5 Dec 2026.
+   One 1600 x 900 SVG stage, scaled to fit. Everything on it is a function of time (see the timeline in the script),
+   so it can be paused, sought and stepped. The voiceover (voiceover.mp3, one continuous take) is the clock; the timeline is timed to it,
+   and every sentence of the script is also an on-screen caption (voiceover.json), so it works with the sound off.
+   Add ?t=<seconds> to open paused at a moment, ?rm=1 to force the reduced-motion (step through) version. */
+:root{
+  --paper:#f6f6f3; --paper-2:#ecece7; --ink:#1c1c1a; --muted:#66665f; --rule:#d8d8d1;
+  --green:#2c6a3b; --red:#bf4426;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --serif:"Literata","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);display:flex;align-items:center;justify-content:center;-webkit-font-smoothing:antialiased}
+.player{position:relative;width:min(100vw,calc((100dvh - 60px) * 16 / 9));container-type:inline-size}
+.stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--paper);cursor:pointer}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.grain{position:fixed;inset:0;pointer-events:none;mix-blend-mode:multiply;z-index:5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* captions: over the foot of the stage when wide, under it on an upright phone */
+.cap{position:absolute;left:8cqw;right:8cqw;top:calc(56.25cqw * .852);height:calc(56.25cqw * .13);display:flex;align-items:center;justify-content:center;text-align:center;font-size:2.3cqw;line-height:1.28;text-wrap:balance;pointer-events:none;margin:0}
+.cap.all{font-size:1.75cqw}
+.startbtn{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;z-index:6;font-family:var(--serif);font-size:clamp(18px,2.6cqw,34px);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);padding:.55em 1.1em;cursor:pointer}
+.startbtn small{display:block;font-family:var(--mono);font-size:.5em;color:var(--muted);margin-top:.35em;text-align:center}
+.startbtn:hover{background:var(--paper-2)}
+.startbtn:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.bar{height:16px;display:flex;align-items:center;cursor:pointer;position:relative;touch-action:none}
+.bar::before{content:"";position:absolute;left:0;right:0;height:1px;background:var(--rule)}
+.bar .fill{position:relative;height:3px;background:var(--ink);width:0}
+.bar .tick{position:absolute;top:5px;width:1px;height:6px;background:var(--muted);opacity:.5}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;height:44px;padding:0 max(12px,env(safe-area-inset-left,0px));font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.ctl button{font:inherit;color:var(--ink);background:none;border:1px solid var(--rule);padding:4px 10px;cursor:pointer;min-width:66px}
+.ctl button:hover{border-color:var(--ink)}
+.ctl button:focus-visible,.bar:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.ctl .sp{flex:1}
+.step{display:none}
+.rm .step{display:inline-block}
+.rm #play{display:none}
+@media (max-aspect-ratio: 1/1){
+  .player{width:100vw}
+  .cap,.cap.all{position:static;height:auto;min-height:6.4em;font-size:clamp(18px,5.3vw,24px);padding:20px 22px 8px;align-items:flex-start}
+  .cap.all{font-size:clamp(16px,4.6vw,20px);min-height:8em}
+  .ctl{height:auto;padding-top:6px;padding-bottom:6px}
+}
+/* inside the stage */
+svg text{fill:var(--ink);white-space:pre}
+.serif{font-family:var(--serif)}
+.mono{font-family:var(--mono)}
+.ink{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-linejoin:round}
+.draw{stroke-dasharray:1 1}
+</style>
+</head>
+<body>
+<div class="player" id="player">
+  <div class="stage" id="stage">
+    <svg id="s" viewBox="0 0 1600 900" role="img" aria-label="An animated explainer. How we talk things over, a proven method of laying reasoning out as a tree, and AI as the expert facilitator. Every sentence of the voiceover appears as a caption.">
+      <defs>
+        <filter id="paint" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+        <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+        <mask id="edge"><rect x="486" y="108" width="628" height="373" fill="#fff" filter="url(#soft)"/></mask>
+      </defs>
+      <rect width="1600" height="900" fill="#f6f6f3"/>
+    </svg>
+    <button class="startbtn" id="start" type="button" hidden>▶ Play<small>about two minutes, with sound</small></button>
+  </div>
+  <div class="grain"></div>
+  <p class="cap" id="cap" aria-live="polite"></p>
+  <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Progress" aria-valuemin="0" aria-valuenow="0"><div class="fill" id="fill"></div></div>
+  <div class="ctl">
+    <button id="prev" class="step" type="button">previous</button>
+    <button id="play" type="button">pause</button>
+    <button id="next" class="step" type="button">next</button>
+    <button id="restart" type="button">restart</button>
+    <button id="mute" type="button" hidden>sound on</button>
+    <span id="scene"></span>
+    <span class="sp"></span>
+    <span id="time"></span>
+  </div>
+</div>
+<script>
+(function(){
+'use strict';
+var NS='http://www.w3.org/2000/svg', svg=document.getElementById('s');
+var INK='#1c1c1a', MUTED='#66665f', GREEN='#2c6a3b', RED='#bf4426';
+var params=new URLSearchParams(location.search);
+var RM=params.has('rm') ? params.get('rm')!=='0' : matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(RM) document.documentElement.classList.add('rm');
+
+function mk(tag,attrs,parent,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;(parent||svg).appendChild(e);return e;}
+function rng(seed){var a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function f1(n){return n.toFixed(1);}
+
+/* ---------- the timeline engine: every animated value is a list of tweens, read at time t ---------- */
+var tracks=new Map();
+var lin=function(u){return u;}, io=function(u){return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;}, out=function(u){return 1-Math.pow(1-u,3);}, sine=function(u){return .5-.5*Math.cos(Math.PI*u);};
+var DEF={o:1,x:0,y:0,s:1,r:0,d:1,type:1,ink:1};
+function push(el,p,k){var m=tracks.get(el);if(!m){m={};tracks.set(el,m);}(m[p]||(m[p]=[])).push(k);}
+function tw(el,p,t0,dur,b,ease){push(el,p,{t0:t0,dur:dur,a:null,b:b,e:ease||io});return el;}
+function set(el,p,t,v){push(el,p,{t0:t,dur:0,a:v,b:v,e:lin});return el;}
+function init(el,vals){for(var p in vals)set(el,p,-1,vals[p]);return el;}
+function finalize(){tracks.forEach(function(m){for(var p in m){var l=m[p];l.forEach(function(k,i){k.i=i;});l.sort(function(a,b){return a.t0-b.t0||a.i-b.i;});if(l[0].t0>-1)l.unshift({t0:-1,dur:0,a:DEF[p],b:DEF[p],e:lin});var prev=DEF[p];l.forEach(function(k){if(k.a===null)k.a=prev;prev=k.b;});}});}
+function val(l,t){var v=l[0].a;for(var i=0;i<l.length;i++){var k=l[i];if(t<k.t0)break;v=(k.dur<=0||t>=k.t0+k.dur)?k.b:k.a+(k.b-k.a)*k.e((t-k.t0)/k.dur);}return v;}
+function mix(u){var a=[150,150,142],b=[28,28,26];return 'rgb('+a.map(function(x,i){return Math.round(x+(b[i]-x)*u);}).join(',')+')';}
+function render(t){
+  tracks.forEach(function(m,el){
+    var c=el._c||(el._c={}),hid=false,v;
+    if(m.o){v=val(m.o,t);if(v<=.001)hid=true;if(c.o!==v){el.style.opacity=v;c.o=v;}}
+    if(m.d){v=val(m.d,t);if(v<=.0005)hid=true;if(c.d!==v){el.style.strokeDashoffset=1-v;c.d=v;}}
+    if(c.h!==hid){el.style.visibility=hid?'hidden':'';c.h=hid;}
+    if(m.x||m.y||m.s||m.r){var tr='translate('+(m.x?val(m.x,t):0).toFixed(2)+' '+(m.y?val(m.y,t):0).toFixed(2)+') rotate('+(m.r?val(m.r,t):0).toFixed(2)+') scale('+(m.s?val(m.s,t):1).toFixed(4)+')';if(c.tr!==tr){el.setAttribute('transform',tr);c.tr=tr;}}
+    if(m.type){var n=Math.round(val(m.type,t)*el._full.length);if(c.n!==n){el.textContent=el._full.slice(0,n);c.n=n;}}
+    if(m.ink){v=val(m.ink,t);if(c.k!==v){el.style.fill=mix(v);c.k=v;}}
+  });
+}
+
+/* ---------- scenes and captions ---------- */
+var scenes=[],caps=[],T0=0;
+function scene(name,chapter,dur,still){var s={name:name,chapter:chapter,t0:T0,t1:T0+dur,still:T0+(still==null?dur-.05:still),caps:[]};scenes.push(s);T0=Math.round((T0+dur)*100)/100;return s;}
+function cap(s,a,b,text){var c={t0:s.t0+a,t1:s.t0+b,text:text};caps.push(c);s.caps.push(c);}
+
+/* ---------- drawing helpers ---------- */
+function stroke(parent,d,w,extra){var a={d:d,class:'ink draw','stroke-width':w||2.6,pathLength:1};for(var k in (extra||{}))a[k]=extra[k];return init(mk('path',a,parent),{d:0});}
+function typed(el){el._full=el.textContent;return init(el,{type:0});}
+function cr(pts,closed){var n=pts.length,P=function(i){return closed?pts[(i+n)%n]:pts[Math.max(0,Math.min(n-1,i))];},d='M'+f1(pts[0][0])+','+f1(pts[0][1]),m=closed?n:n-1;
+  for(var i=0;i<m;i++){var p0=P(i-1),p1=P(i),p2=P(i+1),p3=P(i+2);d+='C'+f1(p1[0]+(p2[0]-p0[0])/6)+','+f1(p1[1]+(p2[1]-p0[1])/6)+' '+f1(p2[0]-(p3[0]-p1[0])/6)+','+f1(p2[1]-(p3[1]-p1[1])/6)+' '+f1(p2[0])+','+f1(p2[1]);}
+  return d+(closed?'Z':'');}
+function hand(pts,closed,amp,seed){var R=rng(seed),d='',n=pts.length,m=closed?n:n-1,j=function(){return(R()-.5)*2*amp;},prev=null;
+  for(var i=0;i<m;i++){var a=prev||pts[i],b=pts[(i+1)%n],L=Math.hypot(b[0]-a[0],b[1]-a[1]),k=Math.max(1,Math.round(L/70)),e=[];
+    for(var q=0;q<=k;q++){e.push(q===0?a:[a[0]+(b[0]-a[0])*q/k+j(),a[1]+(b[1]-a[1])*q/k+j()]);}
+    prev=e[e.length-1];d+=cr(e,false);}
+  return d;}
+function blob(R,r){var pts=[];for(var i=0;i<10;i++){var a=i/10*Math.PI*2,k=r*(.93+R()*.14);pts.push([Math.cos(a)*k,Math.sin(a)*k]);}return cr(pts,true);}
+var GREENS=['#2c6a3b','#35744a','#285f35','#3d7d4c'],REDS=['#bf4426','#c64e2c','#b53e22'];
+var LEAVES=['M0,0C10,-14 30,-15 48,0C30,14 10,13 0,0Z','M0,0C8,-12 32,-17 47,-1C31,12 12,15 0,0Z','M0,0C12,-16 28,-13 49,1C29,15 9,11 0,0Z'];
+
+/* a painted dab, leaf or fruit that grows from nothing at time t */
+function leaf(parent,R,x,y,deg,size,t){var g=init(mk('g',{},parent),{x:x,y:y,r:deg,s:0});
+  mk('path',{d:LEAVES[Math.floor(R()*3)],fill:GREENS[Math.floor(R()*4)]},g);
+  mk('path',{d:'M4,0L38,0',stroke:'#1f4a29','stroke-width':1.2,opacity:.55,fill:'none'},g);
+  tw(g,'s',t,.75,size,out);return g;}
+function fruit(parent,R,x,y,r,red,t){var g=init(mk('g',{},parent),{x:x,y:y,r:R()*360,s:0});
+  mk('path',{d:blob(R,r),fill:red?REDS[Math.floor(R()*3)]:GREENS[Math.floor(R()*2)*2]},g);
+  for(var i=0;i<16;i++){var a=R()*6.283,k=Math.sqrt(R())*r*.78;mk('circle',{cx:f1(Math.cos(a)*k),cy:f1(Math.sin(a)*k),r:f1(1.5+R()*1.2),fill:red?'#e7ad84':'#86b08c',opacity:.6},g);}
+  tw(g,'s',t,.9,1,out);return g;}
+/* a twig that grows out of the end of a line of the tree, with leaves or fruit */
+function twig(parent,o){
+  var R=rng(o.seed),g=mk('g',{},parent),gs=mk('g',{},g),gl=mk('g',{filter:'url(#paint)'},g);
+  var a=o.dir*Math.PI/180,P0=[o.x,o.y],P2=[o.x+o.len*Math.cos(a),o.y+o.len*Math.sin(a)],P1=[(P0[0]+P2[0])/2-Math.sin(a)*o.bend,(P0[1]+P2[1])/2+Math.cos(a)*o.bend];
+  var B=function(t){var u=1-t;return[u*u*P0[0]+2*u*t*P1[0]+t*t*P2[0],u*u*P0[1]+2*u*t*P1[1]+t*t*P2[1]];};
+  var TA=function(t){return Math.atan2(2*(1-t)*(P1[1]-P0[1])+2*t*(P2[1]-P1[1]),2*(1-t)*(P1[0]-P0[0])+2*t*(P2[0]-P1[0]));};
+  var when=function(t){return o.t0+o.dur*Math.acos(1-2*t)/Math.PI;};
+  tw(stroke(gs,'M'+f1(P0[0])+','+f1(P0[1])+'Q'+f1(P1[0])+','+f1(P1[1])+' '+f1(P2[0])+','+f1(P2[1]),2.8),'d',o.t0,o.dur,1,sine);
+  function tip(kind,p,ang,t){
+    if(kind==='leaf'){[-50,0,50].forEach(function(da,i){leaf(gl,R,p[0],p[1],ang*180/Math.PI+da+(R()-.5)*14,.85+R()*.35,t+i*.14);});}
+    else{var r=23+R()*7;fruit(gl,R,p[0]+Math.cos(ang)*r*.9,p[1]+Math.sin(ang)*r*.9,r,kind==='fruit',t);}
+  }
+  (o.shoots||[]).forEach(function(s){var b=B(s.t),an=TA(s.t)+s.a*Math.PI/180,e=[b[0]+s.l*Math.cos(an),b[1]+s.l*Math.sin(an)],c=[(b[0]+e[0])/2-Math.sin(an)*s.l*.14*(s.a>0?-1:1),(b[1]+e[1])/2+Math.cos(an)*s.l*.14*(s.a>0?-1:1)],t=when(s.t);
+    tw(stroke(gs,'M'+f1(b[0])+','+f1(b[1])+'Q'+f1(c[0])+','+f1(c[1])+' '+f1(e[0])+','+f1(e[1]),2.2),'d',t,.6,1,out);
+    tip(s.tip,e,an,t+.45);});
+  (o.singles||[]).forEach(function(s){var b=B(s.t);leaf(gl,R,b[0],b[1],TA(s.t)*180/Math.PI+s.side*(55+R()*16),.7+R()*.25,s.at!=null?s.at:when(s.t)+.15);});
+  tip(o.tip||'leaf',P2,TA(1),o.t0+o.dur-.05);
+}
+function nibPaths(parent){return[
+  stroke(parent,'M0,0C-5,-22 -24,-44 -24,-74C-24,-92 -18,-104 -14,-112L14,-112C18,-104 24,-92 24,-74C24,-44 5,-22 0,0Z',3,{style:'fill:#f6f6f3'}),
+  stroke(parent,'M0,-5L0,-58',2.4),
+  stroke(parent,'M5.5,-64A5.5,5.5 0 1 1 -5.5,-64A5.5,5.5 0 1 1 5.5,-64',2.4),
+  stroke(parent,'M-15,-125L15,-125',2.4),
+  stroke(parent,'M-14,-112L-17,-196',3),
+  stroke(parent,'M14,-112L17,-196',3)];}
+
+/* ---------- build the stage ---------- */
+function build(){
+  var CW=24;                                    /* width of one mono character at 40 units */
+  var slotY=function(i){return 74+62*i;};
+  function paintG(parent){return mk('g',{filter:'url(#paint)'},parent);}
+  function dabAt(parent,x,y,col,seed){return init(mk('path',{d:blob(rng(seed),11),fill:col},paintG(parent)),{x:x,y:y,s:0});}
+  function tick(parent,x){return stroke(parent,'M'+x+',-14l11,13l24,-36',4);}
+  function ring(cx,cy,rx,ry,ph){var pts=[];for(var i=0;i<=52;i++){var th=-2.2+i/48*2*Math.PI,w=1+.018*Math.sin(3*th+ph)+.01*Math.sin(7*th);pts.push([cx+rx*w*Math.cos(th),cy+ry*w*Math.sin(th)]);}return cr(pts,false);}
+  function miniTree(parent,x,y,sc,w){var g=mk('g',{transform:'translate('+x+','+y+') scale('+sc+')'},parent);
+    ['M-34,-26L30,-26','M-28,-14L-28,30','M-28,-4L-14,-4','M-28,13L-14,13','M-28,30L-14,30','M-6,-4L40,-4','M-6,13L26,13','M-6,30L46,30'].forEach(function(d,i){mk('path',{d:d,class:'ink','stroke-width':i?w:w*1.6},g);});return g;}
+
+  /* a small page header, in the manner of the site's fine rule and mono line */
+  var head=mk('g');
+  mk('line',{x1:60,y1:72,x2:1540,y2:72,stroke:'#d8d8d1','stroke-width':1.5},head);
+  mk('text',{x:1540,y:52,'text-anchor':'end',class:'mono','font-size':22,style:'fill:#66665f'},head,'Reason Commons');
+  var chapEl={};
+  ['1 · how we talk','2 · a proven method','3 · AI','4 · it keeps growing'].forEach(function(c){chapEl[c]=init(mk('text',{x:60,y:52,class:'mono','font-size':22,style:'fill:#66665f'},head,c),{o:0});});
+
+  /* speech marks: people talking, in three loose groups, and what they say */
+  var gMarks=mk('g'),marks=[];
+  var mpos=[[215,275,'“',-8],[305,312,'”',6]];
+  for(var k=0;k<5;k++){var an=(-90+72*k)*Math.PI/180;mpos.push([1300+80*Math.cos(an),255+80*Math.sin(an),k%2?'”':'“',(k-2)*6]);}
+  mpos.push([800,704,'“',-4]);
+  mpos.forEach(function(m){var g=init(mk('g',{},gMarks),{x:m[0],y:m[1]+14,r:m[3],o:0});mk('text',{'text-anchor':'middle',class:'serif','font-size':92,'font-weight':500},g,m[2]);marks.push({g:g,y:m[1]});});
+  var ops=[['“AI will be amazing”',150,170,-3,'start'],['“AI could be a disaster”',1170,142,2,'end'],['“spend more on marketing”',170,690,-2,'start'],['“no, fix the product”',1440,706,2,'end']].map(function(f){var e=init(mk('text',{class:'serif','font-size':36,'font-style':'italic','text-anchor':f[4]},gMarks,f[0]),{x:f[1],y:f[2]+12,r:f[3],o:0});e._y=f[2];return e;});
+
+  var q2=init(mk('text',{x:800,y:468,'text-anchor':'middle',class:'serif','font-size':38,'font-style':'italic',style:'fill:#66665f'},gMarks,'How do we get more sales next quarter?'),{o:0});
+  /* how could we do better? one person, a team, a crowd; then the question, large */
+  function person(parent,x,y,sc){var g=mk('g',{transform:'translate('+x+','+y+') scale('+sc+')'},parent),w=f1(2.6/sc);
+    mk('path',{d:blob(rng(Math.round(x*7+y*3)),13),transform:'translate(0,-52)',class:'ink','stroke-width':w},g);
+    mk('path',{d:'M0,-38L0,2M-17,-18L0,-28L17,-18M0,2L-13,36M0,2L13,36',class:'ink','stroke-width':w},g);return g;}
+  var gBetter=mk('g'),bRow=mk('g',{},gBetter),whoB=[['you alone',400,[[0,0,1.7]]],['a team',800,[[-66,0,1.5],[0,-10,1.5],[66,0,1.5]]],['a whole society',1200,null]].map(function(w){
+    var g=init(mk('g',{},bRow),{o:0}),pts=w[2];
+    if(!pts){pts=[];var R=rng(77);for(var r=0;r<3;r++)for(var c=0;c<7;c++)pts.push([(c-3)*44+(r%2)*22+(R()-.5)*10,(r-1)*48-12+(R()-.5)*8,.8]);}
+    pts.forEach(function(p){person(g,w[1]+p[0],410+p[1],p[2]);});
+    mk('text',{x:w[1],y:528,'text-anchor':'middle',class:'mono','font-size':30,style:'fill:#66665f'},g,w[0]);return g;});
+  var better=init(mk('g',{},gBetter),{x:800,y:560,s:.9,o:0});
+  mk('text',{'text-anchor':'middle',class:'serif','font-size':108,'font-weight':500},better,'How could we do better?');
+
+  /* one tree drawn left to right, for "break it down" */
+  var gLR=init(mk('g'),{o:0}),lrRoot=init(mk('g',{},gLR),{o:0});
+  mk('text',{x:110,y:440,class:'serif','font-size':54,'font-weight':500},lrRoot,'What should we');
+  mk('text',{x:110,y:504,class:'serif','font-size':54,'font-weight':500},lrRoot,'do about AI?');
+  var lrRing=stroke(gLR,ring(312,462,262,108,.6),2.2,{opacity:.7});
+  var lrY=[226,372,518,664],lr=['Could AI gain dangerous abilities?','Would it slip out of our oversight?','Would we let it act alone?','Could we catch a problem in time?'].map(function(str,i){
+    var y=lrY[i],d='M548,462C650,462 640,'+y+' 748,'+y,b=stroke(gLR,d,2.8),lab=init(mk('text',{x:770,y:y+13,class:'serif','font-size':40},gLR,str),{o:0});
+    return{b:b,d:d,lab:lab,w:lab.getComputedTextLength()||str.length*19};});
+  var lrAgG=mk('g',{},gLR),lrAg=dabAt(lrAgG,782,lrY[0]+52,GREEN,71),lrAgLab=init(mk('text',{x:804,y:lrY[0]+62,class:'mono','font-size':28,style:'fill:'+GREEN},lrAgG,'we agree'),{o:0});
+  var lrRed=stroke(gLR,lr[1].d,5.5,{style:'stroke:'+RED}),lrUnder=stroke(gLR,hand([[770,lrY[1]+27],[770+lr[1].w,lrY[1]+25]],false,1.4,53),3.4,{style:'stroke:'+RED});
+  var lrDf=dabAt(gLR,782,lrY[1]+60,RED,72),lrDfLab=init(mk('text',{x:804,y:lrY[1]+70,class:'mono','font-size':28,style:'fill:'+RED},gLR,'here we differ'),{o:0});
+
+  /* the lines that go round the question */
+  var gLoops=mk('g');
+  function loop(rx,ry,th0,turns,dir,ph){var pts=[],N=Math.round(turns*48);for(var i=0;i<=N;i++){var th=th0+dir*i/48*2*Math.PI,w=.02*Math.sin(3*th+ph)+.012*Math.sin(7*th+ph*2),kx=1-.05*i/N+w,ky=1-.2*i/N+w;pts.push([800+rx*kx*Math.cos(th),420+ry*ky*Math.sin(th)]);}
+    return stroke(gLoops,cr(pts,false),2.2,{opacity:.78});}
+  var loops=[loop(580,128,215*Math.PI/180,2.15,1,0),loop(612,156,-36*Math.PI/180,2.1,-1,1.3),loop(648,188,121*Math.PI/180,1.4,1,2.4)];
+
+  /* the headline argument, shown above the tree */
+  var vs=init(mk('g'),{o:0});
+  mk('text',{x:300,y:214,class:'serif','font-size':36,'font-style':'italic'},vs,'“AI will be amazing”');
+  mk('text',{x:1180,y:214,'text-anchor':'end',class:'serif','font-size':36,'font-style':'italic'},vs,'“AI could be a disaster”');
+  var zig=stroke(vs,hand([[606,204],[646,190],[686,214],[726,190],[766,214],[806,190],[846,214],[872,202]],false,1.5,31),2.4);
+
+  /* the pedigree: a line of names and dates */
+  var gPed=mk('g'),pedLine=stroke(gPed,hand([[140,430],[1460,430]],false,1.6,17),2.6),stops=[];
+  var pedLab=init(mk('text',{x:140,y:186,class:'mono','font-size':26,style:'fill:#66665f'},gPed,'fifty years of structures for reasoning'),{o:0});
+  [[330,'1960s','Barbara Minto',['at McKinsey:','the pyramid']],[800,'1980s','Eli Goldratt',['The Goal:','trees, from systems thinking']],[1270,'today','In daily use',['at the most successful','consultancies and companies']]].forEach(function(p,i){
+    var x=p[0],g=init(mk('g',{},gPed),{o:0,y:14}),em=mk('g',{},g);
+    if(i===0){mk('path',{d:hand([[x,248],[x+72,350],[x-72,350]],true,1.2,5),class:'ink','stroke-width':2.6},em);mk('path',{d:'M'+(x-24)+',282L'+(x+24)+',282M'+(x-48)+',316L'+(x+48)+',316',class:'ink','stroke-width':2.2},em);}
+    if(i===1){[[x-31,250],[x-78,320],[x+16,320]].forEach(function(b,j){mk('path',{d:hand([[b[0],b[1]],[b[0]+62,b[1]],[b[0]+62,b[1]+30],[b[0],b[1]+30]],true,1,40+j),class:'ink','stroke-width':2.4},em);});mk('path',{d:'M'+(x-47)+',320L'+(x-12)+',282M'+(x+47)+',320L'+(x+12)+',282',class:'ink','stroke-width':2.2},em);}
+    if(i===2){miniTree(em,x-74,318,.62,3.6);miniTree(em,x+4,300,.62,3.6);miniTree(em,x+78,326,.62,3.6);}
+    mk('text',{x:x,y:400,'text-anchor':'middle',class:'mono','font-size':28,style:'fill:#66665f'},g,p[1]);
+    mk('text',{x:x,y:494,'text-anchor':'middle',class:'serif','font-size':42,'font-weight':500},g,p[2]);
+    p[3].forEach(function(l,j){mk('text',{x:x,y:536+j*33,'text-anchor':'middle',class:'mono','font-size':24,style:'fill:#66665f'},g,l);});
+    stops.push({g:g,tick:stroke(gPed,'M'+x+',416L'+(x+1)+',444',3)});});
+
+  /* the old days: a business question in a frame, an expert, and a calendar of their weeks */
+  var gFrame=mk('g'),gFr=mk('g',{},gFrame);
+  var frameLabel=init(mk('text',{x:128,y:186,class:'mono','font-size':24,style:'fill:#66665f'},gFrame,'so mostly, only big companies used it'),{o:0});
+  var frame=stroke(gFr,hand([[124,208],[1212,203],[1217,612],[120,607]],true,2.2,3),2.6);
+  var gFig=mk('g',{transform:'translate(-262,0)'},gFr);
+  var fig=[stroke(mk('g',{transform:'translate(1392,345)'},gFig),blob(rng(9),25),2.6),stroke(gFig,hand([[1392,370],[1387,482]],false,2,1),2.6),stroke(gFig,hand([[1390,400],[1326,440],[1284,430]],false,2,2),2.6),stroke(gFig,'M1284,430L1264,456',4.5),stroke(gFig,hand([[1390,400],[1428,462]],false,2,4),2.6),stroke(gFig,hand([[1387,482],[1356,596]],false,2,5),2.6),stroke(gFig,hand([[1387,482],[1420,596]],false,2,6),2.6)];
+  function btree(kind,qs,lines){var g=init(mk('g',{},gFrame),{x:176,y:300,o:0});
+    mk('text',{class:'serif','font-size':46,'font-weight':500},g,qs);
+    mk('text',{x:1016,y:-52,'text-anchor':'end',class:'mono','font-size':24,style:'fill:#66665f'},g,kind);
+    return{g:g,ls:lines.map(function(str,i){return typed(mk('text',{y:slotY(i),class:'mono','font-size':40},g,str));})};}
+  var B1=btree('a company','How do we get more sales next quarter?',['├─ Win new customers?','├─ Sell more to the ones we have?','├─ Raise prices?','└─ Lose fewer customers?']),
+      B2=btree('a factory','How do we get more out of the line?',['├─ Where does work pile up?','├─ What stops the machines?','└─ What do we make too much of?']),
+      B3=btree('a charity','How do we protect the rainforest?',['├─ Who is cutting it down?','├─ What would they do instead?','└─ Who can change the rules?']);
+  [B2,B3].forEach(function(b){b.ls.forEach(function(l){set(l,'type',-1,1);});});
+  var cal=mk('g',{transform:'translate(1262,262)'},gFrame),calBox=stroke(cal,hand([[0,0],[220,0],[220,190],[0,190]],true,1.6,21),2.6),calTop=stroke(cal,'M0,34L220,35M52,-10L52,12M168,-10L168,12',2.6),cells=[];
+  for(var r=0;r<4;r++)for(var c=0;c<5;c++){var cx=16+c*40,cy=48+r*34;cells.push(stroke(cal,'M'+(cx+5)+','+(cy+5)+'L'+(cx+27)+','+(cy+25)+'M'+(cx+27)+','+(cy+5)+'L'+(cx+5)+','+(cy+25),2.2));}
+  var calLab=init(mk('g',{},cal),{o:0});
+  mk('text',{x:110,y:228,'text-anchor':'middle',class:'mono','font-size':26},calLab,'days with an');
+  mk('text',{x:110,y:260,'text-anchor':'middle',class:'mono','font-size':26},calLab,'expert facilitator');
+
+  /* what you say, and a document */
+  var gSay=mk('g'),frags=[];
+  [['“worried about AI…”',130,180,-3],['“but which part, exactly?”',480,232,2],['“depends who controls it”',880,172,-2]].forEach(function(f){var e=init(mk('text',{class:'serif','font-size':38,'font-style':'italic'},gSay,f[0]),{x:f[1]-40,y:f[2],r:f[3],o:0});e._x=f[1];frags.push(e);});
+  var sheet=init(mk('g',{},gSay),{x:1520,y:98,r:3,o:0}),gSh=mk('g',{},sheet);
+  mk('path',{d:hand([[0,0],[96,0],[122,26],[122,160],[0,160]],true,1.2,8),class:'ink','stroke-width':2.4,style:'fill:#fbfbf9'},gSh);
+  mk('path',{d:'M96,0L96,26L122,26',class:'ink','stroke-width':2},gSh);
+  [44,64,84,104,124].forEach(function(y,i){mk('path',{d:'M16,'+y+'L'+(i===4?70:106)+','+y,class:'ink','stroke-width':1.6,opacity:.55},gSh);});
+  mk('text',{x:61,y:192,'text-anchor':'middle',class:'mono','font-size':22,style:'fill:#66665f'},sheet,'a document');
+
+  /* the tree: one group, used from the first scene to the last */
+  var T=mk('g');
+  var q=typed(mk('text',{class:'serif','font-size':46,'font-weight':500},T,'What should we do about AI?'));
+  var qW=q.getComputedTextLength()||880;
+  function line(str,slot){var g=init(mk('g',{},T),{y:slotY(slot)});var t=typed(mk('text',{class:'mono','font-size':40},g,str));return{g:g,t:t,w:str.length*CW,n:str.length};}
+  var L1=line('├─ Could AI gain dangerous abilities?',0),
+      L2=line('├─ Would it slip out of our oversight?',1),
+      L2v=line('├─ Would it slip out?',1),
+      L3=line('├─ Would we let it act alone?',2),
+      L4=line('└─ Could we catch a problem in time?',3),
+      L4b=line('├─ Could we catch a problem in time?',3),
+      S1=line('│  ├─ Can we see what it is doing?',2),
+      S2=line('│  └─ Can we switch it off?',3),
+      L5=line('└─ What would make it safer?',6),
+      S5=line('   └─ Who should decide?',7);
+  init(L2v.g,{o:0});init(L4b.g,{o:0});set(L4b.t,'type',-1,1);
+  var ask=init(mk('text',{x:L2v.w+34,y:0,class:'serif','font-size':34,'font-style':'italic',style:'fill:'+GREEN},L2v.g,'slip out of what?'),{o:0});
+  var who1=init(mk('text',{x:L1.w+26,y:0,class:'mono','font-size':30,style:'fill:'+GREEN},L1.g,'— Maya'),{o:0});
+  var who3=init(mk('text',{x:L3.w+26,y:0,class:'mono','font-size':30,style:'fill:'+GREEN},L3.g,'— Tom'),{o:0});
+  var date1=init(mk('text',{x:0,y:slotY(8)-4,class:'mono','font-size':26,style:'fill:#66665f'},T,'as it stood on 5 Dec 2026'),{o:0});
+  var date2=init(mk('text',{x:0,y:slotY(8)-4,class:'mono','font-size':26,style:'fill:#66665f'},T,'as it stands on 12 Jan 2027'),{o:0});
+  /* going down the tree: a pointer, and marks where we agree and differ */
+  var ptr=init(mk('path',{d:'M0,-12L21,0L0,12Z',fill:INK},T),{x:-46,y:-16,o:0});
+  var ann1=mk('g',{},L1.g),ann2=mk('g',{},L2.g);
+  var agDab=dabAt(ann1,L1.w+26,-13,GREEN,51),agLab=init(mk('text',{x:L1.w+50,y:-3,class:'mono','font-size':30,style:'fill:'+GREEN},ann1,'we agree'),{o:0});
+  var dfDab=dabAt(ann2,L2.w+26,-13,RED,52),dfLab=init(mk('text',{x:L2.w+50,y:-3,class:'mono','font-size':30,style:'fill:'+RED},ann2,'here we differ'),{o:0});
+  var under=stroke(ann2,hand([[72,15],[L2.w,13]],false,1.4,53),3.4,{style:'stroke:'+RED});
+  var note=init(mk('text',{x:0,y:slotY(4)+22,class:'serif','font-size':36,'font-style':'italic'},T,'One small branch, and that you can work on.'),{o:0});
+  /* your ticks, in the drafting scene */
+  var tks=mk('g',{},T),tk=[[L1,L1.w+166,0],[L2,L2.w+24,1],[L4,L4.w+24,3]].map(function(p){return tick(mk('g',{transform:'translate(0,'+slotY(p[2])+')'},tks),p[1]);});
+
+  var gNib=init(mk('g',{}),{x:690,y:612,s:2.4,r:35,o:1}),nib=nibPaths(gNib);
+
+  /* the three things, as small emblems */
+  var gEm=mk('g'),em=[],emLab=[],plus=[];
+  [['you and your team',1200],['the method',400],['AI as expert facilitator',800]].forEach(function(e,i){em.push(init(mk('g',{},gEm),{x:e[1],y:372,o:0,s:1}));emLab.push(init(mk('text',{x:e[1],y:552,'text-anchor':'middle',class:'mono','font-size':29},gEm,e[0]),{o:0}));});
+  [600,1000].forEach(function(x){plus.push(init(mk('text',{x:x,y:398,'text-anchor':'middle',class:'serif','font-size':72},gEm,'+'),{o:0}));});
+  person(em[0],-64,44,1.5);person(em[0],0,30,1.5);person(em[0],64,44,1.5);
+  var e2=mk('g',{},em[1]);
+  mk('path',{d:hand([[-128,-96],[126,-99],[129,96],[-126,99]],true,1.8,12),class:'ink','stroke-width':2.4},e2);
+  miniTree(e2,-8,-6,1.7,1.9);
+  var e3=mk('g',{transform:'translate(-74,104) rotate(35) scale(1.25)'},em[2]);
+  nibPaths(e3).forEach(function(p){set(p,'d',-1,1);});
+  var emRing=stroke(gEm,ring(800,440,700,262,1.1),2.4,{opacity:.8});
+
+  /* end card */
+  var gEnd=mk('g');
+  var paint=init(mk('image',{href:'cohoon-page.jpg',x:470,y:92,width:660,height:405,mask:'url(#edge)',style:'mix-blend-mode:multiply;filter:brightness(1.13) contrast(1.04)'},gEnd),{o:0});
+  var name=init(mk('text',{x:800,y:584,'text-anchor':'middle',class:'serif','font-size':62,'font-weight':500},gEnd),{o:0,y:10});
+  mk('tspan',{},name,'Reason Commons');mk('tspan',{'font-weight':400,style:'fill:#66665f'},name,' · trees of thought');
+  var endRule=stroke(gEnd,'M400,612L1200,612',1.6);
+  var tagline=init(mk('text',{x:800,y:664,'text-anchor':'middle',class:'serif','font-size':36,'font-style':'italic'},gEnd,'Have better discussions. Make better plans.'),{o:0});
+  var url=init(mk('text',{x:800,y:728,'text-anchor':'middle',class:'mono','font-size':36,'font-weight':500,style:'fill:'+GREEN},gEnd,'reasoncommons.com'),{o:0});
+
+  /* ================= the timeline =================
+     Timed to the voiceover (one continuous take). Everything is placed against A, the times at which
+     anchor phrases are spoken; make-timing.py rewrites A and CAPS from a take's alignment. */
+  /*TIMING-START (written by make-timing.py; do not edit by hand)*/
+  var A={"whatToDo": 4.16, "sales": 5.92, "heat": 8.04, "amazing": 11.2, "disaster": 12.8, "marketing": 15.24, "fix": 16.88, "trade": 18.96, "whether": 25.92, "team": 27.44, "society": 28.2, "howCould": 29.6, "oldWay": 31.28, "fifty": 33.68, "minto": 38.56, "goldratt": 42.76, "systems": 47.2, "withThis": 50.48, "breakDown": 53.72, "instead": 56.08, "walk": 58.0, "exact": 59.24, "usually": 61.28, "catch": 65.6, "days": 67.6, "consultants": 70.08, "soMostly": 73.12, "aiChanged": 75.68, "atRC": 77.6, "taught": 80.64, "forYou": 84.08, "youSay": 85.68, "hand": 87.04, "drafts": 88.48, "clarifies": 90.0, "keeps": 91.68, "workThrough": 93.68, "opens": 95.32, "agree": 97.92, "differ": 98.96, "explore": 100.0, "keepsGrowing": 101.56, "nextTime": 103.32, "thatsRC": 106.68, "discussions": 108.16, "plans": 109.76, "end": 111.04};
+  var CAPS=[[0.0, 4.11, "Look at almost any discussion, online or off: for example,"], [4.16, 7.99, "what to do about AI, or how to get more sales next quarter."], [8.04, 11.15, "There is often a lot of heat and not much light."], [11.2, 14.71, "AI will be amazing, AI could be a disaster."], [14.76, 18.91, "Or, we should spend more on marketing, no, we should fix the product."], [18.96, 22.31, "We trade the headlines back and forth, round and round,"], [22.36, 25.87, "and rarely get to the thing we could clarify to move forward."], [25.92, 31.23, "So whether it's you alone, a team or a whole society, how could we do better?"], [31.28, 33.63, "Well, there is an old, proven way."], [33.68, 35.27, "Over the last fifty years,"], [35.32, 38.51, "people have discovered structures that help us reason better."], [38.56, 45.11, "Barbara Minto developed issue trees at McKinsey in the 1960s, and then Eli Goldratt, the author of The Goal,"], [45.16, 50.43, "built a much more powerful version, drawing on systems thinking, in his theory of constraints."], [50.48, 53.47, "With this approach, you start with a question or a goal,"], [53.52, 56.03, "and break it down, branch by branch."], [56.08, 57.95, "So instead of circling the headline,"], [58.0, 61.23, "you walk down the tree to the exact place where you differ."], [61.28, 65.55, "Usually it's one small branch, and that is something you can work on."], [65.6, 67.55, "The catch was, it was hard."], [67.6, 70.03, "It took days with an expert facilitator,"], [70.08, 75.63, "or consultants with the time and budget to do it properly, so mostly only big companies used it."], [75.68, 77.55, "AI has changed that."], [77.6, 81.95, "At Reason Commons we have brought these techniques together and taught them to AI,"], [82.0, 85.63, "so it can be the expert facilitator for you and your team."], [85.68, 89.95, "You say something rough, or hand it a document, and it drafts the tree."], [90.0, 93.47, "It clarifies what you mean and keeps track of who said what,"], [93.52, 95.27, "and you work it through together."], [95.32, 97.27, "And then something opens up."], [97.32, 101.51, "You can see where you agree, where you differ, and what to explore next."], [101.56, 103.27, "And the tree keeps growing,"], [103.32, 106.63, "so next time you build on it instead of starting again."], [106.68, 108.11, "That's Reason Commons."], [108.16, 109.71, "Have better discussions."], [109.76, 112.64, "Make better plans."]];
+  /*TIMING-END*/
+  var s,t,QS=1.1,cx0=(1600-qW*QS)/2;
+  function sceneTo(name,chapter,tEnd){return scene(name,chapter,Math.round((tEnd-T0)*100)/100);}
+  function chapter(name,at){for(var c in chapEl){tw(chapEl[c],'o',at,.6,c===name?1:0);}}
+  function typeLine(L,at,dur){tw(L.t,'type',at,dur,1,lin);}
+  function grow(el,at){tw(el,'s',at,.7,1,out);}
+
+  /* 1. Heat, not light */
+  s=sceneTo('Heat, not light','1 · how we talk',A.whether-.15);t=s.t0;
+  chapter(s.chapter,t+.1);
+  init(T,{x:cx0,y:398,s:QS,o:1});
+  [.3,.5,.9,1.1,1.3,1.5,1.7,2.3].forEach(function(d,i){tw(marks[i].g,'o',t+d,.6,1,out);tw(marks[i].g,'y',t+d,.8,marks[i].y,out);});
+  tw(q,'type',A.whatToDo-.2,.9,1,lin);
+  tw(q2,'o',A.sales,.7,1,out);
+  tw(loops[0],'d',A.heat,9,1,out);tw(loops[1],'d',A.heat+2.3,9,1,out);tw(loops[2],'d',A.heat+6,8,1,out);
+  [A.amazing,A.disaster,A.marketing,A.fix].forEach(function(d,i){tw(ops[i],'o',d,.5,1,out);tw(ops[i],'y',d,.7,ops[i]._y,out);});
+
+  /* 2. How could we do better? */
+  s=sceneTo('How could we do better?','1 · how we talk',A.oldWay-.15);t=s.t0;
+  loops.forEach(function(l){init(l,{o:.78});tw(l,'o',t,.6,0);});
+  marks.forEach(function(m){tw(m.g,'o',t,.6,0);});ops.forEach(function(o){tw(o,'o',t,.6,0);});
+  tw(q2,'o',t,.6,0);tw(T,'o',t,.6,0);
+  [A.whether+.5,A.team,A.society].forEach(function(d,i){tw(whoB[i],'o',d,.5,1,out);});
+  tw(bRow,'y',A.howCould-.1,.7,-178);
+  tw(better,'o',A.howCould,.5,1,out);tw(better,'s',A.howCould,.8,1,out);
+
+  /* 3. An old, proven way: fifty years of practice */
+  s=sceneTo('An old, proven way','2 · a proven method',A.withThis-.15);t=s.t0;
+  chapter(s.chapter,t+.1);
+  init(gBetter,{o:1});tw(gBetter,'o',t,.5,0);
+  tw(pedLine,'d',t+.4,Math.max(1,A.minto-t-.8),1,sine);
+  tw(pedLab,'o',A.fifty+.2,.6,1);
+  [A.minto,A.goldratt,A.systems+1.2].forEach(function(d,i){tw(stops[i].tick,'d',d,.3,1,out);tw(stops[i].g,'o',d+.1,.7,1,out);tw(stops[i].g,'y',d+.1,.9,0,out);});
+
+  /* 4. Break it down: one tree, left to right */
+  s=sceneTo('Break it down','2 · a proven method',A['catch']-.15);t=s.t0;
+  init(gPed,{o:1});tw(gPed,'o',t,.5,0);
+  set(gLR,'o',t,1);tw(lrRoot,'o',t+.3,.7,1,out);
+  lr.forEach(function(b,i){var at=A.breakDown-.2+i*.45;tw(b.b,'d',at,.6,1,sine);tw(b.lab,'o',at+.35,.5,1);});
+  tw(lrRing,'d',A.instead+.2,1.3,1,sine);init(lrRing,{o:.7});tw(lrRing,'o',A.walk,.6,0);
+  grow(lrAg,A.walk+.3);tw(lrAgLab,'o',A.walk+.4,.4,1);
+  tw(lrRed,'d',A.exact-.4,.9,1,sine);
+  grow(lrDf,A.exact+.5);tw(lrDfLab,'o',A.exact+.6,.4,1);tw(lrUnder,'d',A.exact+.8,.7,1,sine);
+  [0,2,3].forEach(function(i){tw(lr[i].b,'o',A.usually,.8,.3);tw(lr[i].lab,'o',A.usually,.8,.3);});
+  init(lrAgG,{o:1});tw(lrAgG,'o',A.usually,.8,.35);
+
+  /* 5. It took an expert */
+  s=sceneTo('It took an expert','2 · a proven method',A.aiChanged-.15);t=s.t0;
+  tw(gLR,'o',t,.5,0);
+  tw(frame,'d',t+.2,1.2,1,sine);
+  tw(B1.g,'o',t+.3,.5,1);B1.ls.forEach(function(l,i){tw(l,'type',t+.6+i*.4,.4,1,lin);});
+  fig.forEach(function(p,i){tw(p,'d',A.days+i*.2,.35,1,out);});
+  tw(calBox,'d',A.days+.4,.6,1,sine);tw(calTop,'d',A.days+.8,.4,1,out);tw(calLab,'o',A.days+.8,.6,1);
+  cells.forEach(function(c,i){tw(c,'d',A.days+1.2+i*.15,.25,1,out);});
+  tw(B1.g,'o',A.consultants-.3,.35,0);tw(B2.g,'o',A.consultants,.4,1);
+  tw(B2.g,'o',A.soMostly-.5,.35,0);tw(B3.g,'o',A.soMostly-.2,.4,1);
+
+  /* 6. AI has changed that */
+  s=sceneTo('AI has changed that','3 · AI',A.youSay-.2);t=s.t0;
+  chapter(s.chapter,t+.1);
+  init(gFrame,{o:1});tw(gFrame,'o',t,.4,0);
+  nib.forEach(function(p,i){tw(p,'d',t+.3+[0,.55,.65,.75,.6,.65][i],i?.4:.7,1,sine);});
+  tw(gNib,'o',A.atRC+.3,.5,0);
+  [[1,A.atRC+1],[2,A.taught-.2],[0,A.forYou-.2]].forEach(function(p){tw(em[p[0]],'o',p[1],.6,1,out);tw(emLab[p[0]],'o',p[1]+.2,.5,1);});
+  tw(plus[0],'o',A.taught-.6,.4,1);tw(plus[1],'o',A.forYou-.6,.4,1);
+  tw(emRing,'d',A.forYou+.4,1,1,sine);
+  emLab.concat(plus).forEach(function(l){tw(l,'o',s.t1-.75,.35,0);});init(emRing,{o:.8});tw(emRing,'o',s.t1-.75,.5,0);
+  em.forEach(function(e){tw(e,'x',s.t1-.75,.65,800);tw(e,'s',s.t1-.75,.65,.55);tw(e,'o',s.t1-.65,.5,0);});
+
+  /* 7. Just say it */
+  s=sceneTo('Just say it','3 · AI',A.opens-.15);t=s.t0;
+  var TX=300,TY=372,nx=function(n){return TX+n*CW+10;},ny=function(slot){return TY+slotY(slot)-8;};
+  set(gNib,'x',t,TX-36);set(gNib,'y',t,TY-6);set(gNib,'s',t,.85);tw(gNib,'o',t+.2,.4,1);
+  frags.forEach(function(f,i){tw(f,'o',t+.3+i*.35,.6,1,out);tw(f,'x',t+.3+i*.35,.9,f._x,out);});
+  tw(sheet,'o',A.hand-.2,.5,1,out);tw(sheet,'x',A.hand-.2,.9,1340,out);
+  set(T,'x',t,TX);set(T,'y',t,TY);set(T,'s',t,1);
+  [L1,L2,L2v,L3,L4].forEach(function(L){set(L.t,'type',t,0);});
+  set(L2.g,'o',t,0);set(L2v.g,'o',t,1);set(q,'type',t,0);set(T,'o',t,1);
+  var dr=A.drafts-.9;
+  tw(q,'type',dr,.55,1,lin);tw(gNib,'x',dr,.55,TX+qW+10,lin);
+  [L1,L2v,L3,L4].forEach(function(L,i){var a=dr+.75+i*.45;
+    tw(gNib,'x',a-.12,.12,nx(0));tw(gNib,'y',a-.12,.12,ny(i));
+    typeLine(L,a,.33);tw(gNib,'x',a,.33,nx(L.n),lin);
+    if(i<3)tw(frags[i],'o',a,.6,.28);});
+  tw(sheet,'o',dr+1.6,.6,.35);
+  var cl=Math.max(A.clarifies,dr+2.7);
+  tw(gNib,'x',cl-.1,.3,nx(21));tw(gNib,'y',cl-.1,.3,ny(1));tw(gNib,'o',cl,.4,0);
+  tw(ask,'o',cl,.35,1);
+  tw(ask,'o',cl+1.2,.25,0);tw(L2v.g,'o',cl+1.25,.25,0);
+  set(L2.t,'type',cl+1.35,20/38);set(L2.g,'o',cl+1.35,1);tw(L2.t,'type',cl+1.4,.5,1,lin);
+  tw(who1,'o',Math.max(A.keeps+.2,cl+1.9),.4,1);tw(who3,'o',Math.max(A.keeps+.6,cl+2.3),.4,1);
+  tk.forEach(function(p,i){tw(p,'d',A.workThrough+.1+i*.4,.4,1,out);});
+
+  /* 8. Something opens up, and the tree keeps growing */
+  s=sceneTo('Something opens up','4 · it keeps growing',A.thatsRC-.15);t=s.t0;
+  chapter(s.chapter,t+.1);
+  var BX=120,BY=212,BS=.9;
+  init(gSay,{o:1});tw(gSay,'o',t,.4,0);
+  [who1,who3].forEach(function(w){tw(w,'o',t,.3,0);});init(tks,{o:1});tw(tks,'o',t,.3,0);
+  tw(T,'x',t,.8,BX);tw(T,'y',t,.8,BY);tw(T,'s',t,.8,BS);
+  var L4tw=init(mk('g',{},T),{y:slotY(3)});
+  tw(L3.g,'y',t+.4,.7,slotY(4));tw(L4.g,'y',t+.4,.7,slotY(5));tw(L4tw,'y',t+.4,.7,slotY(5));set(L4b.g,'y',t+.3,slotY(5));
+  typeLine(S1,t+1,.5);typeLine(S2,t+1.5,.5);
+  var ag=A.agree-.2,df=A.differ-.2,kg=A.keepsGrowing;
+  twig(L1.g,{seed:7,x:L1.w+14,y:-13,dir:-9,len:500,bend:-30,t0:ag,dur:1.4,tip:'leaf',
+    shoots:[{t:.3,a:-40,l:78,tip:'leaf'},{t:.56,a:40,l:72,tip:'gfruit'},{t:.8,a:-38,l:74,tip:'leaf'}],
+    singles:[{t:.16,side:1},{t:.44,side:-1},{t:.7,side:1},{t:.92,side:-1,at:kg+1.4},{t:.62,side:-1,at:kg+2.6}]});
+  twig(L4tw,{seed:23,x:L4.w+14,y:-13,dir:13,len:500,bend:30,t0:ag+.6,dur:1.4,tip:'leaf',
+    shoots:[{t:.3,a:42,l:92,tip:'leaf'},{t:.55,a:-38,l:80,tip:'leaf'},{t:.8,a:44,l:84,tip:'gfruit'}],
+    singles:[{t:.18,side:-1},{t:.44,side:1},{t:.68,side:-1},{t:.9,side:1,at:kg+2},{t:.58,side:1,at:kg+3.2}]});
+  grow(dabAt(S1.g,S1.w+24,-13,GREEN,5),ag+1);
+  twig(L2.g,{seed:41,x:L2.w+14,y:-13,dir:4,len:520,bend:24,t0:df,dur:1.4,tip:'fruit',
+    shoots:[{t:.32,a:-34,l:62,tip:'fruit'},{t:.6,a:38,l:70,tip:'fruit'},{t:.84,a:-32,l:58,tip:'leaf'}],
+    singles:[{t:.2,side:1},{t:.47,side:-1}]});
+  grow(dabAt(S2.g,S2.w+24,-13,RED,6),df+.9);
+  var next=init(mk('text',{x:S2.w+48,y:-2,class:'mono','font-size':30,style:'fill:'+RED},S2.g,'explore this next'),{o:0});
+  tw(next,'o',A.explore+.2,.5,1);
+  set(L4.g,'o',kg+.4,0);set(L4b.g,'o',kg+.4,1);typeLine(L5,kg+.4,.7);
+  tw(tick(mk('g',{},L5.g),L5.w+22),'d',kg+1.3,.45,1,out);
+  tw(date2,'o',A.nextTime,.5,1);
+  typeLine(S5,A.nextTime+.3,.6);
+  twig(S5.g,{seed:63,x:S5.w+14,y:-13,dir:5,len:230,bend:14,t0:A.nextTime+.9,dur:1,tip:'leaf',shoots:[{t:.5,a:40,l:56,tip:'leaf'}],singles:[{t:.3,side:-1}]});
+
+  /* 9. End card: holds for a few seconds after the voice ends */
+  s=scene('Reason Commons','',Math.round((A.end-T0+4.5)*100)/100);t=s.t0;
+  chapter('',t);
+  init(head,{o:1});tw(head,'o',t,.5,0);tw(T,'o',t,.6,0);
+  tw(paint,'o',t+.3,1.2,1);
+  tw(name,'o',t+.15,.6,1,out);tw(name,'y',t+.15,.8,0,out);
+  tw(endRule,'d',t+.7,.8,1,sine);
+  tw(tagline,'o',A.discussions-.1,.6,1);tw(url,'o',A.plans+1,.7,1);
+
+  /* captions: the script itself, at the times it is spoken */
+  CAPS.forEach(function(c){var k={t0:c[0],t1:c[1],text:c[2]};caps.push(k);for(var i=scenes.length-1;i>=0;i--)if(c[0]>=scenes[i].t0-.3){scenes[i].caps.push(k);break;}});
+
+  finalize();
+}
+
+/* ---------- player ---------- */
+var DUR=0,now=0,playing=false,last=0,idx=0;
+var capEl=document.getElementById('cap'),fill=document.getElementById('fill'),bar=document.getElementById('bar'),playBtn=document.getElementById('play'),timeEl=document.getElementById('time'),sceneEl=document.getElementById('scene');
+function fmt(t){t=Math.max(0,Math.floor(t));return Math.floor(t/60)+':'+('0'+t%60).slice(-2);}
+function sceneAt(t){for(var i=scenes.length-1;i>=0;i--)if(t>=scenes[i].t0)return i;return 0;}
+var capText=null;
+/* optional voiceover: if voiceover.mp3 loads from this folder it becomes the clock; if not, nothing changes */
+var audio=null,hasAudio=false,muteBtn=document.getElementById('mute');
+function muteLabel(){muteBtn.textContent=audio.muted?'sound off':'sound on';}
+function startAudio(){if(!hasAudio||!playing||now>=(audio.duration||0)-.05)return;var p=audio.play();if(p&&p.catch)p.catch(function(){audio.muted=true;muteLabel();var r=audio.play();if(r&&r.catch)r.catch(function(){});});}
+function setupAudio(){if(RM)return;try{audio=new Audio();audio.preload='auto';
+  audio.addEventListener('canplay',function(){if(hasAudio)return;hasAudio=true;muteBtn.hidden=false;muteLabel();try{audio.currentTime=Math.min(now,(audio.duration||now));}catch(e){}startAudio();});
+  audio.addEventListener('error',function(){hasAudio=false;muteBtn.hidden=true;});
+  muteBtn.onclick=function(){audio.muted=!audio.muted;muteLabel();};
+  audio.src='voiceover.mp3';}catch(e){hasAudio=false;}}
+function show(t,fromClock){
+  now=Math.max(0,Math.min(DUR,t));
+  if(hasAudio&&!fromClock){try{audio.currentTime=Math.min(now,audio.duration||now);}catch(e){}if(playing&&audio.paused)startAudio();}
+  var i=sceneAt(Math.min(now,DUR-.001)),s=scenes[i],text='',op=1;idx=i;
+  if(RM){render(s.still);text=s.caps.map(function(c){return c.text;}).join(' ');capEl.classList.add('all');}
+  else{render(now);for(var k=0;k<caps.length;k++){var c=caps[k];if(now>=c.t0&&now<c.t1){text=c.text;op=Math.max(0,Math.min(1,(now-c.t0)/.35,(c.t1-now)/.35));break;}}}
+  if(text!==capText){capEl.textContent=text;capText=text;}
+  capEl.style.opacity=op;
+  fill.style.width=((RM?s.t1:now)/DUR*100)+'%';
+  timeEl.textContent=RM?(i+1)+' / '+scenes.length:fmt(now)+' / '+fmt(DUR);
+  sceneEl.textContent=s.name;
+  bar.setAttribute('aria-valuenow',Math.round(now));
+}
+function frame(ts){if(!playing)return;var dt=Math.min(.1,(ts-last)/1000);last=ts;var t=(hasAudio&&!audio.paused&&!audio.ended&&audio.currentTime>0)?audio.currentTime:now+dt;if(t>=DUR){show(DUR,true);pause();playBtn.textContent='replay';return;}show(t,true);requestAnimationFrame(frame);}
+function play(){if(RM||playing)return;if(now>=DUR-.01)show(0);playing=true;playBtn.textContent='pause';last=performance.now();if(hasAudio){try{audio.currentTime=Math.min(now,audio.duration||now);}catch(e){}startAudio();}requestAnimationFrame(frame);}
+function pause(){playing=false;playBtn.textContent='play';if(hasAudio)audio.pause();}
+function toggle(){playing?pause():play();}
+function step(d){var i=Math.max(0,Math.min(scenes.length-1,idx+d));if(!RM&&d<0&&now-scenes[idx].t0>1.5)i=idx;show(scenes[i].t0+(RM?.01:0));}
+window.seekTo=function(t){pause();show(t);};
+
+function start(){
+  build();
+  DUR=T0;bar.setAttribute('aria-valuemax',Math.round(DUR));
+  scenes.slice(1).forEach(function(s){var k=document.createElement('i');k.className='tick';k.style.left=(s.t0/DUR*100)+'%';bar.appendChild(k);});
+  playBtn.onclick=function(){document.getElementById('start').hidden=true;toggle();};
+  document.getElementById('stage').onclick=function(){document.getElementById('start').hidden=true;RM?step(1):toggle();};
+  document.getElementById('restart').onclick=function(){document.getElementById('start').hidden=true;show(0);if(!RM)play();};
+  document.getElementById('prev').onclick=function(){step(-1);};
+  document.getElementById('next').onclick=function(){step(1);};
+  function seekFrom(e){var r=bar.getBoundingClientRect();show(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*DUR);}
+  var drag=false;
+  bar.addEventListener('pointerdown',function(e){drag=true;bar.setPointerCapture(e.pointerId);seekFrom(e);});
+  bar.addEventListener('pointermove',function(e){if(drag)seekFrom(e);});
+  bar.addEventListener('pointerup',function(){drag=false;});
+  document.addEventListener('keydown',function(e){
+    if(e.target.tagName==='BUTTON'&&(e.key===' '||e.key==='Enter'))return;
+    if(e.key===' '){e.preventDefault();RM?step(1):toggle();}
+    else if(e.key==='ArrowRight'){e.preventDefault();step(1);}
+    else if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}
+    else if(e.key==='Home'){show(0);}
+  });
+  setupAudio();
+  if(params.has('t')){show(parseFloat(params.get('t'))||0);pause();}
+  else if(RM){show(0);}
+  else{var sb=document.getElementById('start');show(DUR);playBtn.textContent='play';sb.hidden=false;
+    sb.onclick=function(e){e.stopPropagation();sb.hidden=true;show(0);play();};}
+  window.scenes=scenes;window.caps=caps;document.documentElement.dataset.ready='1';
+}
+var fonts=['500 46px Literata','italic 400 34px Literata','400 40px "IBM Plex Mono"','500 40px "IBM Plex Mono"'];
+var ready=document.fonts&&document.fonts.load?Promise.all(fonts.map(function(f){return document.fonts.load(f,'Could AI ├─ “”');})):Promise.resolve();
+Promise.race([ready,new Promise(function(r){setTimeout(r,3000);})]).then(start,start);
+})();
+</script>
+</body>
+</html>
