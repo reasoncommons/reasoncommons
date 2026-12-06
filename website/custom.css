@@ -924,3 +924,9 @@ a.rc-card:hover {
 [data-theme="dark"] .rc2-cover img { mix-blend-mode: normal; filter: invert(0.88); }
 /* Flowershow's 404 page paints its own grey; use the site's paper colour */
 .not-found { background: var(--color-background, #f6f6f3); }
+/* Blog figures: screenshots and paper pages get a hairline so white pages don't bleed into the paper; diagrams sit bare */
+.rc-shot { margin: 28px 0; }
+.rc-shot img { display: block; width: 100%; height: auto; margin: 0 0 8px; border: 1px solid var(--rch-rule); }
+[data-theme="dark"] .rc-shot img { filter: brightness(0.9); }
+.rc-diagram-fig { margin: 36px 0; }
+.rc-diagram-fig svg { margin: 0 0 10px; }
