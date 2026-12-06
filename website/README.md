@@ -320,6 +320,9 @@ I want to think through: (your question, however rough).
 </div>
 <p class="rch-cta"><a class="rch-go" href="/skills">Get the skills</a> <span>or <a href="/book">book a free session with a founder</a></span></p>
 <div class="rch-foot">
+<div>
 <p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="/ltp">Read the Guide</a>.</p>
+<p>Why the name? <a href="/commons">Why "Commons"</a>.</p>
+</div>
 </div>
 </div>
