@@ -1,7 +1,7 @@
 ---
 title: Explainers track (sub-session goal)
 created: 2026-12-05
-status: active (version 4 republished 6 Dec with the restructured script and a new voice take; waiting for Rufus to watch and pick a voice; step 3 next); session `reasoncommons-explainers`, worktree `.worktrees/rc-explainers`, bead `reasoncommons-91c.23` (and `.28`)
+status: done bar Rufus's pick (explainer live at reasoncommons.com/intro and on the home page; briefs for further explainers written, 6 Dec); session `reasoncommons-explainers`, worktree `.worktrees/rc-explainers`, bead `reasoncommons-91c.23` (and `.28`)
 ---
 
 # Explainers track
@@ -15,6 +15,8 @@ status: active (version 4 republished 6 Dec with the restructured script and a n
 **Update, 5 Dec evening.** Rufus dictated his own draft and approved the tightened script (`docs/marketing/animations/2026-12-05-whole-story-script.md`). Version 3 is at the same artifact URL: one continuous ElevenLabs take (94.9s), the timeline re-timed to it from the take's own timestamps, every sentence also a caption (`three-things/voiceover.json`). What we learned about writing scripts is in `docs/marketing/explainers/voiceover-scripts.md`.
 
 **Update, 6 Dec.** Rufus's notes on version 3: too many pauses in the voice, history before the tree, a left-to-right tree, pictures not repeated words, "What should we do about AI?" as the question. Version 4 has all of these. The voice is now the professional clone on `eleven_v4` (the `eleven_multilingual_v2` take had 49 pauses of over 0.3s; this one has 29, all at sentence ends). To re-record or re-time: `voice-take.py` then `make-timing.py` in `three-things/`; the timeline is written against anchor phrases, so a new take needs no hand re-timing. The script-writing guide is now also the `voiceover-script` skill in `rufuspollock/skills`.
+
+**Update, 6 Dec, later.** Rufus approved version 4 with voice A. It is live at https://reasoncommons.com/intro (player files in `website/video/`, copied from `three-things/`) and embedded on the home page under the headline. Step 3: eight briefs in `docs/marketing/plans/2026-12-06-further-explainers.md`, nothing built; Rufus picks. Skills: `voiceover-script` and `animated-explainer` in `rufuspollock/skills`.
 
 ## Order of work
 

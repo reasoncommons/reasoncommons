@@ -21,6 +21,10 @@
         "href": "/blog"
       },
       {
+        "name": "Cases",
+        "href": "/cases"
+      },
+      {
         "name": "About",
         "href": "/about"
       }
