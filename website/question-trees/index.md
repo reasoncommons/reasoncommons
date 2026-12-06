@@ -203,6 +203,12 @@ showSidebar: false
 <p>I want to think through: (your question, however rough). Start with the situation, complication and question, then draw a question tree.</p>
 </div>
 <p class="rch-body">The skill was built for the full method, so it may offer to take a stuck goal further. A question tree is a fine place to stop.</p>
+<p class="rch-body"><b>Only want the three sentences?</b> A smaller skill starts with step 1. Talk or paste in whatever you have, however rough. It sorts your own words into a situation, a complication and a question, asks only about what is missing, and holds back on answers until you have agreed the question. Then it can draw a first tree if you want one.</p>
+<div class="rch-prompt">
+<p>Read https://raw.githubusercontent.com/rufuspollock/skills/main/skills/scq/SKILL.md and use it.</p>
+<p>Here is what I'm trying to work out: (say it however it comes).</p>
+</div>
+<p class="rch-body">It comes from Rufus Pollock's <a href="https://github.com/rufuspollock/skills/tree/main/skills/scq">skills collection</a>, where it is used for quick planning.</p>
 <p class="rch-links"><a href="/skills">Get the skills →</a></p>
 </div>
 <div class="rc2-section" id="origins">
