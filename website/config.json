@@ -25,8 +25,16 @@
         "href": "/cases"
       },
       {
+        "name": "Tree render",
+        "href": "/tree-render"
+      },
+      {
         "name": "About",
         "href": "/about"
+      },
+      {
+        "name": "Book a session",
+        "href": "/book"
       }
     ],
     "logo": "/images/brand/tree-nav.png"
