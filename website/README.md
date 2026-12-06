@@ -318,7 +318,7 @@ I want to think through: (your question, however rough).
 
 </div>
 </div>
-<p class="rch-cta"><a class="rch-go" href="/skills">Get the skills</a></p>
+<p class="rch-cta"><a class="rch-go" href="/skills">Get the skills</a> <span>or <a href="/book">book a free session with a founder</a></span></p>
 <div class="rch-foot">
 <p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="/ltp">Read the Guide</a>.</p>
 </div>
