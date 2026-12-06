@@ -31,7 +31,9 @@
     ],
     "logo": "/images/brand/tree-nav.png"
   },
-  "contentExclude": [],
+  "contentExclude": [
+    "/library/pyramid-principle-minto"
+  ],
   "contentHide": [
     "/dashboard/assets",
     "/dashboard/projects",
