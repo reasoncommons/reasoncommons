@@ -765,13 +765,13 @@ a.rc-card:hover {
 /* Wide: the picture bleeds past the column. */
 .rch-story-wide { width: min(1360px, calc(100vw - 48px)); margin-left: calc((100% - min(1360px, calc(100vw - 48px))) / 2); }
 .rch-story-wide img { width: 100%; }
-/* Detail crop: full column, text set beside on wide screens. */
-.rch-story-detail img { width: 100%; }
+/* Full-width items: picture across the column; on wide screens the label
+   sits in a narrow left column and the words beside it. */
+.rch-story-item > img { width: 100%; }
 @media (min-width: 900px) {
-  .rch-story-detail .rch-story-text { display: grid; grid-template-columns: 220px minmax(0, 1fr); column-gap: 48px; max-width: none; }
-  .rch-story-detail .rch-story-text > .rch-label { grid-row: 1 / span 3; padding-top: 10px; }
-  .rch-story-detail .rch-story-text > * { grid-column: auto; }
-  .rch-story-detail .rch-story-text > .rch-h3, .rch-story-detail .rch-story-text > .rch-body { grid-column: 2; }
+  .rch-story-item:not(.rch-story-split):not(.rch-story-pair):not(.rch-story-now) > .rch-story-text { display: grid; grid-template-columns: 240px minmax(0, 640px); column-gap: 48px; max-width: none; margin-top: 30px; }
+  .rch-story-item:not(.rch-story-split):not(.rch-story-pair):not(.rch-story-now) > .rch-story-text > .rch-label { grid-column: 1; grid-row: 1 / span 4; padding-top: 12px; }
+  .rch-story-item:not(.rch-story-split):not(.rch-story-pair):not(.rch-story-now) > .rch-story-text > :not(.rch-label) { grid-column: 2; }
 }
 /* Split: picture and words side by side; flip swaps sides. */
 .rch-story-split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 64px; align-items: center; }
@@ -794,16 +794,17 @@ a.rc-card:hover {
 .rch-story-diagram .lf { fill: var(--color-accent); }
 .rch-story-diagram .sh { fill: var(--rch-differ); }
 .rch-story-diagram figcaption { text-align: center; margin-top: 12px; }
-/* Today: the home page's tree. */
-.rch-story-now .rch-tree { font-size: 14px; padding: 22px 24px; overflow-x: auto; }
+/* Today: the home page's tree, larger, centred. */
+.rch-story-now { max-width: 720px; margin: 0 auto; padding-top: 88px; }
+.rch-story-now .rch-story-text { margin-top: 0; }
+.rch-story-now .rch-tree { margin-top: 32px; font-size: 18px; line-height: 1.75; padding: 30px 34px; overflow-x: auto; }
 .rch-story-now .rch-tree > div { white-space: pre; }
 .rch-story-now .rch-tree + .rch-label { margin-top: 10px; }
 .rch-story p.rch-story-cta { margin-top: 72px; padding: 36px 0 0; border-top: 1px solid var(--color-foreground); border-bottom: 0; align-items: center; }
 .rch-story p.rch-story-back { margin-top: 22px; }
 .rch-story-credits { margin: 72px 0 64px; padding-top: 20px; border-top: 1px solid var(--rch-rule); }
-.rch-story-credits ol { margin: 12px 0 0; padding-left: 1.6em; columns: 2; column-gap: 48px; font-size: 12.5px; line-height: 1.55; color: var(--rch-muted); }
+.rch-story-credits ol { list-style: none; margin: 12px 0 0; padding: 0; columns: 2; column-gap: 48px; font-size: 12.5px; line-height: 1.55; color: var(--rch-muted); }
 .rch-story-credits li { margin: 0 0 6px; padding: 0; break-inside: avoid; }
-.rch-story-credits li::marker { font-family: var(--rch-mono); font-size: 11px; }
 @media (max-width: 820px) {
   .rch-story-hero { padding: 40px 0 24px; }
   .rch-story .rch-story-hero p.rch-lede { font-size: 18.5px; }
@@ -817,6 +818,7 @@ a.rc-card:hover {
   .rch-story-text { margin-top: 20px; }
   .rch-story p.rch-body { font-size: 16.5px; }
   .rch-story-diagram { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 24px 18px; }
-  .rch-story-now .rch-tree { font-size: 12px; padding: 14px; }
+  .rch-story-now { padding-top: 56px; }
+  .rch-story-now .rch-tree { font-size: 12.5px; padding: 14px 16px; }
   .rch-story-credits ol { columns: 1; }
 }

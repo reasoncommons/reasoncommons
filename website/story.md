@@ -25,12 +25,13 @@ created: 2026-12-06
 <p class="rch-body">Hannah Cohoon was a Shaker sister in Hancock, Massachusetts, with no training as an artist. She painted this tree as she had seen it: every green leaf edged with flame. One trunk, many branches, each leaf in its place. Our own small tree mark is drawn from it.</p>
 </div>
 </div>
-<div class="rch-story-item rch-story-detail">
-<img src="/images/story/blazing-note.jpg" width="1600" height="431" alt="Detail of the same painting: the base of the trunk on its green mound, and under it lines of fine handwriting in brown ink." loading="lazy" />
+<div class="rch-story-item rch-story-split rch-story-flip rch-story-close">
+<div class="rch-story-pic"><img src="/images/story/blazing-leaves.jpg" width="820" height="680" alt="Close up of the same painting: dark green leaves on thin brown branches, every leaf fringed with little curling orange flames." loading="lazy" /></div>
 <div class="rch-story-text">
-<p class="rch-label">Detail · her note at the foot</p>
+<p class="rch-label">1845 · close up, and her note under the tree</p>
 <h3 class="rch-h3">“As distinctly as I ever saw a natural tree”</h3>
-<p class="rch-body">Under the tree she wrote down what she saw. The light streaming from the leaves “resembles so many torches”, and she was careful not to take hold of the tree “lest the blaze should touch my hand”. She signed it as seen and received, and “drawn and painted by the same hand”.</p>
+<p class="rch-body">Under the tree she wrote down what she saw. The light streaming from the leaves “resembles so many torches”. She would not take hold of the tree, she wrote, “lest the blaze should touch my hand”.</p>
+<p class="rch-body">She signed it as seen and received, and “drawn and painted by the same hand”.</p>
 </div>
 </div>
 <div class="rch-story-item rch-story-split rch-story-split-wide">
@@ -52,30 +53,26 @@ created: 2026-12-06
 <div>
 <img src="/images/story/af-klint-tree-of-knowledge.jpg" width="1000" height="1496" alt="A watercolour of a tree shaped like a large green leaf on top of a brown globe. Coloured bands run down the trunk; two white birds sit in a pink space at the centre and a red heart where trunk meets root." loading="lazy" />
 <p class="rch-label">1913–15 · Hilma af Klint</p>
-<h3 class="rch-h3">Knowledge that grows from its roots as well as its branches</h3>
-<p class="rch-body">The Swedish painter made eight watercolours called the Tree of Knowledge. This is the first. The roots below are as full as the crown above, with birds and a heart where they meet. In her picture, knowledge is something that grows.</p>
+<h3 class="rch-h3">Roots as full as the crown</h3>
+<p class="rch-body">The Swedish painter made eight watercolours called the Tree of Knowledge. This is the first, with birds and a heart where crown and roots meet. In her picture, knowledge is something that grows.</p>
 </div>
 </div>
 <div class="rch-story-chapter">
 <p class="rch-label">II · Trees of knowledge</p>
-<h2 class="rch-h2">Setting out what is known, so you can find your way in it</h2>
+<h2 class="rch-h2">Finding your way in what is known</h2>
 </div>
-<div class="rch-story-item rch-story-split">
-<div class="rch-story-pic"><img src="/images/story/encyclopedie-tree.jpg" width="1196" height="1600" alt="An engraved chart in French. Words in capitals are joined by curly brackets that split again and again from left to right, filling the page." loading="lazy" /></div>
-<div class="rch-story-text">
-<p class="rch-label">1751 · Diderot and d’Alembert, the Encyclopédie</p>
+<div class="rch-story-item rch-story-pair rch-story-pair-print">
+<div>
+<img src="/images/story/encyclopedie-tree.jpg" width="1196" height="1600" alt="An engraved chart in French. Words in capitals are joined by curly brackets that split again and again from left to right, filling the page." loading="lazy" />
+<p class="rch-label">1751 · Diderot and d’Alembert</p>
 <h3 class="rch-h3">All of knowledge as one tree, with brackets for branches</h3>
-<p class="rch-body">The great French Encyclopédie opened with this chart. It splits what people know into three, memory, reason and imagination, then splits each part again, down to single arts and sciences. The idea came from Francis Bacon.</p>
-<p class="rch-body">You can see the whole at once, and find your own place in it.</p>
+<p class="rch-body">The great French Encyclopédie opened with this chart. It splits what people know into three, memory, reason and imagination, then splits each part again, down to single arts and sciences. The idea came from Francis Bacon. You can see the whole at once, and find your own place in it.</p>
 </div>
-</div>
-<div class="rch-story-item rch-story-split rch-story-flip">
-<div class="rch-story-pic"><img src="/images/story/talmud-page.jpg" width="863" height="1400" alt="A printed page in Hebrew. A block of large type sits in the centre under an ornate framed word; columns of smaller type wrap around it on every side." loading="lazy" /></div>
-<div class="rch-story-text">
-<p class="rch-label">Vilna edition · the Talmud, its first page</p>
+<div>
+<img src="/images/story/talmud-page.jpg" width="863" height="1400" alt="A printed page in Hebrew. A block of large type sits in the centre under an ornate framed word; columns of smaller type wrap around it on every side." loading="lazy" />
+<p class="rch-label">The Talmud · Vilna edition</p>
 <h3 class="rch-h3">Many voices around one text, across the centuries</h3>
-<p class="rch-body">A short passage sits in the middle of the page. Around it, in different type, come the comments of later readers, and comments on those comments.</p>
-<p class="rch-body">The page holds a conversation that went on for hundreds of years, and shows who said what. A tree of thought can keep its voices too.</p>
+<p class="rch-body">On its first page, a short passage sits in the middle. Around it, in different type, come the comments of later readers, and comments on those comments. The page holds a conversation that went on for hundreds of years, and shows who said what. A tree of thought can keep its voices too.</p>
 </div>
 </div>
 <div class="rch-story-chapter">
@@ -85,8 +82,8 @@ created: 2026-12-06
 <div class="rch-story-item">
 <div class="rch-story-wide"><img src="/images/story/humboldt-chimborazo.jpg" width="1600" height="728" alt="A coloured print of a mountain in cross-section under a blue sky: forest on the left slope, snow at the peak, the right slope written over with the names of plants. Columns of small text stand on either side." loading="lazy" /></div>
 <div class="rch-story-text">
-<p class="rch-label">1807 · Alexander von Humboldt and Aimé Bonpland</p>
-<h3 class="rch-h3">A whole mountain as one argument</h3>
+<p class="rch-label">1807 · Humboldt and Bonpland</p>
+<h3 class="rch-h3">A whole mountain on one page</h3>
 <p class="rch-body">After their travels in the Andes, Humboldt and Bonpland drew the volcano Chimborazo in cross-section and wrote on it the plants that grow at each height. Columns of measurements stand either side. One big picture, with notes, does the work of many small charts.</p>
 </div>
 </div>
@@ -99,8 +96,8 @@ created: 2026-12-06
 <p class="rch-body">Charts like this were studied on land, and the knowledge carried in the head at sea. A few lines, and every one of them means something.</p>
 </div>
 </div>
-<div class="rch-story-item rch-story-split">
-<div class="rch-story-pic"><img src="/images/story/klee-highways-byways.jpg" width="1100" height="1332" alt="A painting made of thin horizontal bands of orange, blue, green, pink and yellow. A wider road of colour runs up the middle, narrowing towards a blue sky, with smaller paths branching off at the sides." loading="lazy" /></div>
+<div class="rch-story-item">
+<img src="/images/story/klee-detail.jpg" width="1100" height="700" alt="Detail of a painting made of thin horizontal bands of orange, blue, green, pink and yellow. A wider road of colour runs up the middle, with smaller paths branching off at the sides." loading="lazy" />
 <div class="rch-story-text">
 <p class="rch-label">1929 · Paul Klee</p>
 <h3 class="rch-h3">One main path, and the byways off it</h3>
@@ -140,13 +137,17 @@ created: 2026-12-06
 </div>
 <div class="rch-story-text">
 <p class="rch-label">1965 · Christopher Alexander</p>
-<h3 class="rch-h3">A city is not a tree, and neither is thought</h3>
+<h3 class="rch-h3">A city is not a tree: where branches touch</h3>
 <p class="rch-body">In a famous essay, the architect Christopher Alexander showed that planned towns are often laid out as trees, where each part belongs to just one larger part. Living cities are richer: their parts overlap, like a street corner where people wait for the lights and glance at the newspapers on the rack.</p>
 <p class="rch-body">Thinking is like that too. A tree is the clearest place to start, as long as it can also show where two branches touch. (Drawn after his diagrams.)</p>
 </div>
 </div>
-<div class="rch-story-item rch-story-split rch-story-now">
-<div class="rch-story-pic">
+<div class="rch-story-item rch-story-now">
+<div class="rch-story-text">
+<p class="rch-label">Today · you and an AI</p>
+<h3 class="rch-h3">Now anyone can grow one</h3>
+<p class="rch-body">Trees like these took a great artist, a scholar or a lot of time. Now an AI can draft a first tree of your question in seconds, and keep it up to date as you go. You do the thinking and decide how the tree grows; the AI does the bookkeeping.</p>
+</div>
 <div class="rch-tree">
 <div class="q">How do we make more sales next quarter?</div>
 <div>├─ More people hear of us <b class="d">◆</b></div>
@@ -154,21 +155,14 @@ created: 2026-12-06
 <div>├─ Each one buys more</div>
 <div>└─ What's in the way? <b class="o">○</b></div>
 </div>
-<p class="rch-label"><b class="d">◆</b> views differ · ○ open · an illustration</p>
-</div>
-<div class="rch-story-text">
-<p class="rch-label">Today · you and an AI</p>
-<h3 class="rch-h3">Now anyone can draw one</h3>
-<p class="rch-body">Trees like these took a great artist, a scholar or a lot of time. Now an AI can draft a first tree of your question in seconds, and keep it up to date as you go.</p>
-<p class="rch-body">You do the thinking and decide how the tree grows. The AI does the bookkeeping.</p>
-</div>
+<p class="rch-label"><b class="d">◆</b> views differ · ○ still open</p>
 </div>
 <p class="rch-cta rch-story-cta"><a class="rch-go" href="/">See how it works</a> <span><a href="/skills">or get the skills</a></span></p>
-<p class="rch-links rch-story-back"><a href="/#how">Where the method comes from: an old approach, from Ishikawa to Goldratt →</a></p>
+<p class="rch-links rch-story-back"><a href="/#how">Where this way of working comes from →</a></p>
 <div class="rch-story-credits">
 <p class="rch-label">Pictures</p>
 <ol>
-<li>Hannah Cohoon, <i>A Tree of Light or Blazing Tree</i>, 1845. Hancock Shaker Village. Public domain, via Wikimedia Commons.</li>
+<li>Hannah Cohoon, <i>A Tree of Light or Blazing Tree</i>, 1845, with a close up. Hancock Shaker Village. Public domain, via Wikimedia Commons.</li>
 <li>Hannah Cohoon, <i>The Tree of Life</i>, 1854. Hancock Shaker Village. Public domain, via Wikimedia Commons.</li>
 <li>Charles Darwin, Notebook B, 1837, p. 36. Cambridge University Library. Public domain, via Wikimedia Commons.</li>
 <li>Hilma af Klint, <i>Tree of Knowledge, No. 1</i>, 1913–15. Hilma af Klint Foundation; photographed at Glenstone. Via Wikimedia Commons.</li>
@@ -176,8 +170,8 @@ created: 2026-12-06
 <li>Talmud, Berakhot 2a, Vilna edition. Public domain, via Wikimedia Commons.</li>
 <li>Humboldt and Bonpland, <i>Naturgemälde der Anden</i>, 1807. Zentralbibliothek Zürich. Public domain, via Wikimedia Commons.</li>
 <li>Marshall Islands stick chart (rebbelib). Library of Congress, via Wikimedia Commons.</li>
-<li>Paul Klee, <i>Hauptweg und Nebenwege</i>, 1929. Museum Ludwig, Cologne. Photo Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons.</li>
-<li>Charles Gaines, <i>Working Drawings for Numbers and Trees #5</i>, 1989–90. Whitney Museum of American Art, gift of Laurie Tisch. © Charles Gaines; shown here for comment.</li>
+<li>Paul Klee, <i>Hauptweg und Nebenwege</i>, 1929. Museum Ludwig, Cologne. Detail; photo Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons.</li>
+<li>Charles Gaines, <i>Working Drawings for Numbers and Trees #5</i>, 1989–90. Whitney Museum of American Art, gift of Laurie Tisch. © Charles Gaines; reproduced for discussion.</li>
 <li>Diagrams drawn for this page after Christopher Alexander, “A City is Not a Tree”, <i>Architectural Forum</i>, 1965.</li>
 </ol>
 </div>
