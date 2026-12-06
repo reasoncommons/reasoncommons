@@ -35,25 +35,25 @@ showSidebar: false
 <div class="rc2-section" id="remind">
 <h2 class="rch-h2">Remind, don't inform</h2>
 <p class="rch-body">The opening is a short story the reader already knows. It tells them nothing new. It reminds them where things stand and what went wrong, so that by the end they are asking the same question you are about to answer.</p>
-<p class="rch-body">That is why it works. People agree more readily with what they already accept, and a reader nodding along through the situation and complication is ready for your answer. Minto puts it in six words: introductions are meant to remind rather than to inform.</p>
+<p class="rch-body">That is why it works. A reader who has nodded through the first two sentences is ready to hear your answer. Minto's rule: openings remind; they don't inform.</p>
 <p class="rch-body">So new facts, evidence and charts stay out. They belong under the answer, where they support it. Put a fact the reader doesn't know into the opening and they start questioning it instead of following the story.</p>
 </div>
 <div class="rc2-section" id="each">
 <h2 class="rch-h2">What each sentence does</h2>
 <p class="rch-body"><b>The situation</b> is a plain statement the reader will accept without thinking: they know it already, or it is easily checked. It anchors the story in a time and place. If you can't find an agreeable opening statement about your subject, you may have the wrong subject.</p>
 <p class="rch-body"><b>The complication</b> answers the reader's "Yes, I know that. So what?" It is what changed, or what is in the way, and it creates the tension that makes a question necessary. It is a complication in the story sense, not always a problem: "a competitor has offered to buy us" is a complication too.</p>
-<p class="rch-body"><b>The question</b> is the one the complication raises. There is only ever one. If you have two, they are usually one in disguise: "should we enter this market, and if so how?" is really "how should we enter this market?"</p>
+<p class="rch-body"><b>The question</b> is the one the complication raises. There is only ever one. If you have two, they are usually one in disguise: "why are sales flat, and what should we do?" is really "what should we do about flat sales?"</p>
 <p class="rch-body">The test is simple. Read the complication and see whether it raises your question at once. If it doesn't, change one of them until it does.</p>
 <div class="rch-say">
 <p><b>Situation.</b> We sell software online, and sales grew every year until last year.</p>
 <p><b>Complication.</b> For a year they have been flat. We can afford one big push this quarter, and the team is split: fix the product, or spend on marketing.</p>
 <p><b>Question.</b> Where should this quarter's push go to grow sales most?</p>
 </div>
-<p class="rch-body">How long should it be? Minto answers with an old riddle: how long should a man's legs be? Long enough to reach the ground. A colleague who asked you the question needs one sentence ("You asked whether…"). A reader new to the subject may need a paragraph each. Rarely more.</p>
+<p class="rch-body">How long should it be? Long enough that you and the reader are standing in the same place, and no longer. A colleague who asked you the question needs one sentence ("You asked whether…"). A reader new to the subject may need a paragraph each. Rarely more.</p>
 </div>
 <div class="rc2-section" id="shapes">
-<h2 class="rch-h2">Four common shapes</h2>
-<p class="rch-body">Most openings follow one of a few patterns. Spotting yours speeds up the writing.</p>
+<h2 class="rch-h2">Common shapes</h2>
+<p class="rch-body">Most openings follow one of a few patterns. Minto sketches four basic ones; spotting yours speeds up the writing.</p>
 <div class="rch-tree">
 <div class="q">Situation → complication → question</div>
 <div>├─ We have a task → something stops us</div>
@@ -66,7 +66,7 @@ showSidebar: false
 <div>   → Why not?</div>
 </div>
 <p class="rch-body">Behind them sit four basic questions: what should we do, how should we do it, should we do it, and why did it happen? Most working documents answer the first.</p>
-<p class="rch-body">Minto lists many more in her appendix: asking for money, choosing between options, proposing work to a client, reporting progress. Each has its own typical situation and complication. Choosing between options is a useful one to know: the situation is that we want something, the complication is that there are several ways to get it, and the question is which makes most sense.</p>
+<p class="rch-body">In working documents these turn up as familiar kinds: giving an instruction, asking for money, explaining how to do something, choosing between options. Her appendix has many more, each with its typical situation and complication. Choosing between options is a useful one to know: the situation is that we want something, the complication is that there are several ways to get it, and the question is which makes most sense.</p>
 </div>
 <div class="rc2-section" id="order">
 <h2 class="rch-h2">Change the order for tone</h2>
@@ -115,11 +115,10 @@ showSidebar: false
 <div class="rc2-section" id="slips">
 <h2 class="rch-h2">Common slips</h2>
 <p class="rch-body"><b>New facts in the opening.</b> Anything the reader doesn't know or might dispute pulls them out of the story. Move it under the answer.</p>
-<p class="rch-body"><b>A situation that is an opinion.</b> "Our marketing is weak" is a claim to argue for, not a place to start.</p>
 <p class="rch-body"><b>Two questions.</b> Merge them, or pick the one that matters.</p>
-<p class="rch-body"><b>History told at length.</b> Background belongs in the opening, briefly, as the story. A long history anywhere else crowds out the ideas.</p>
+<p class="rch-body"><b>History that spreads.</b> Keep background short and in the opening; don't let it spread into the body, where only ideas belong.</p>
 <p class="rch-body"><b>An opening that announces instead of answers.</b> "This report has six sections" tells the reader nothing. Give them the question and the answer.</p>
-<p class="rch-body">Minto says more botches are made of openings than of any other part of a document. It is worth the extra ten minutes.</p>
+<p class="rch-body">In Minto's experience, openings go wrong more often than any other part. They are worth the extra ten minutes.</p>
 </div>
 <div class="rc2-section" id="read">
 <p class="rch-label">Read more</p>

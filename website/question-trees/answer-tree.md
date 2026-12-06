@@ -40,13 +40,14 @@ showSidebar: false
 <p class="rch-body"><b>1. Each point sums up the points under it.</b> Read the points in a group and ask what they add up to. That is the point above them.</p>
 <p class="rch-body"><b>2. The points in a group are the same kind of thing.</b> The test: you can name them with one plural word, such as reasons, steps, problems or options. Apples and pears are fruit; apples and chairs are only "things", and that tells you the group is wrong.</p>
 <p class="rch-body"><b>3. The points in a group are in a deliberate order.</b> There is a reason the second comes second. More on that <a href="#order">below</a>.</p>
+<p class="rch-body">If you started from a question tree, each answer sits where its question was. Our sales example, answered:</p>
 <div class="rch-tree">
 <div class="q">Fix sign-up; hold the marketing spend</div>
 <div>├─ Visits are up, so reach isn't the problem</div>
 <div>├─ Buying is down, and sign-up is why</div>
-<div>└─ Customers who stay already buy more</div>
+<div>└─ Customers already buy more each year</div>
 </div>
-<p class="rch-body">Three reasons, one plural word, each in the order of the journey a customer takes: hear, buy, stay.</p>
+<p class="rch-body">Three reasons, one plural word, in the order of the sales arithmetic: how many hear of us, how many of them buy, how much each spends.</p>
 </div>
 <div class="rc2-section" id="dialogue">
 <h2 class="rch-h2">A conversation, top to bottom</h2>
@@ -59,7 +60,7 @@ showSidebar: false
 <div>   ├─ 2 in 100 visitors buy, down from 3</div>
 <div>   └─ Most who give up do so at sign-up</div>
 </div>
-<p class="rch-body">This gives a test for every level: does it answer the question the point above raises, and only that? A point that answers a question nobody has asked yet belongs somewhere else, or nowhere.</p>
+<p class="rch-body">This gives a test for every level: does it answer the question the point above raises, and only that? A point that answers a question nobody has asked yet belongs somewhere else, or can probably go.</p>
 </div>
 <div class="rc2-section" id="across">
 <h2 class="rch-h2">Groups and chains</h2>
@@ -67,10 +68,10 @@ showSidebar: false
 <p class="rch-body"><b>A group:</b> several points of the same kind, each standing on its own, which together lead to the point above. Three reasons, four steps, two options. Minto calls this induction.</p>
 <p class="rch-body"><b>A chain:</b> a short argument in which each point leans on the one before. Something is true; here is something about it; therefore this follows. Minto calls this deduction.</p>
 <div class="rch-tree">
-<div class="q">So fix sign-up before buying more visits</div>
+<div class="q">More visits would mostly be wasted for now</div>
 <div>├─ More visits only help if visitors can buy</div>
 <div>├─ Most who try to buy give up at sign-up</div>
-<div>└─ Therefore: more visits would be wasted</div>
+<div>└─ Therefore: most extra visits are wasted</div>
 </div>
 <p class="rch-body">Use groups near the top. A reader can take in a group point by point, and each point gets settled in one place. A chain makes them hold every step in mind until the "therefore", and repeat your journey to the answer. Keep chains lower down, where they are short. The exception: if your answer will surprise the reader, a chain at the top can walk them to it.</p>
 </div>
@@ -78,9 +79,9 @@ showSidebar: false
 <h2 class="rch-h2">Put each group in order</h2>
 <p class="rch-body">The order of a group comes from how you found its points. There are three kinds.</p>
 <p class="rch-body"><b>Time order,</b> for steps in a process: first this, then that. Use it whenever the points are actions.</p>
-<p class="rch-body"><b>Structure order,</b> for the parts of a whole: hear, buy, stay; north, south, east, west. Follow the structure as you would draw it. The parts must have no gaps and no overlaps.</p>
+<p class="rch-body"><b>Structure order,</b> for the parts of a whole: reach, buying, spend; north, south, east, west. Follow the structure as you would draw it, with no gaps and no overlaps.</p>
 <p class="rch-body"><b>Order of importance,</b> for things of a kind: three reasons, four risks. Put the strongest first.</p>
-<p class="rch-body">If you can't find any order in a group, something is wrong with it: the points don't belong together, or the thinking isn't finished. Keep each group to three to five points. More than that, and some of them belong together in a smaller group.</p>
+<p class="rch-body">If you can't find any order in a group, something is wrong with it: the points don't belong together, or the thinking isn't finished. Keep each group to no more than four or five points. More than that, and some of them belong together in a smaller group.</p>
 </div>
 <div class="rc2-section" id="summarise">
 <h2 class="rch-h2">Say the point, not the topic</h2>
@@ -99,13 +100,13 @@ showSidebar: false
 <div>└─ Show the error on phones</div>
 </div>
 <p class="rch-body">For <b>actions,</b> the point above is what doing them achieves, as specific as you can make it. "Improve sign-up" can't be checked; "halve the drop-out by March" can. Word each action so you can picture it done.</p>
-<p class="rch-body">Minto's own words for this step: the act of summing up a group is the act of completing the thinking.</p>
+<p class="rch-body">Minto's point: until you can sum up a group, the thinking isn't finished.</p>
 </div>
 <div class="rc2-section" id="build">
 <h2 class="rch-h2">Top down or bottom up</h2>
 <p class="rch-body"><b>Top down</b> is faster when you roughly know your answer. Write the question and the answer. Check the <a href="/question-trees/opening">opening</a> leads to the question. Ask what question the answer raises, and decide whether a group or a chain answers it. Fill in that level, then repeat for each point.</p>
 <p class="rch-body"><b>Bottom up</b> is for when you have a pile of points and no clear answer yet. List everything you want to say. Work out how the points relate: which cause which, which repeat, what is missing. Draw a conclusion from each cluster. Then work back to the question these conclusions answer, and write the opening.</p>
-<p class="rch-body">Try top down first. Minto's warning: once a sentence is written it looks chiselled in gold, and you won't want to change it.</p>
+<p class="rch-body">Try top down first. Once a sentence is written down it is hard to let go of, so it pays to get the shape right before you write.</p>
 </div>
 <div class="rc2-section" id="slips">
 <h2 class="rch-h2">Common slips</h2>
@@ -119,6 +120,7 @@ showSidebar: false
 <p class="rch-label">Read more</p>
 <p class="rch-body">This page draws on chapters 1 to 3 and 5 to 7 of Barbara Minto, <i>The Minto Pyramid Principle: Logic in Writing, Thinking and Problem Solving</i> (Minto International, 2010).</p>
 <p class="rch-links"><a href="/question-trees/defining-the-problem">Next: defining the problem →</a></p>
+<p class="rch-body">These pages follow Minto's order, which starts from writing. When you are solving a problem rather than writing one up, defining the problem comes first.</p>
 </div>
 </div>
 <div class="rc2-foot rc2-foot-rule">

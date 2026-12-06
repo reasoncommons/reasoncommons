@@ -46,7 +46,7 @@ showSidebar: false
 <p class="rch-body"><b>The disturbing event:</b> what upset things. A new rival, a new system, or just the moment someone noticed. If you don't know what it was, skip it.</p>
 <p class="rch-body"><b>What you get now</b> that you don't like: sales flat for a year.</p>
 <p class="rch-body"><b>What you want instead:</b> sales growing 20% a year again.</p>
-<p class="rch-body">Then add one more thing: what, if anything, has already been tried. Minto says forgetting to ask this is one of the commonest mistakes.</p>
+<p class="rch-body">Then add one more thing: whether a fix has already been suggested or tried. If it has, that changes the question.</p>
 </div>
 <div class="rc2-section" id="where">
 <h2 class="rch-h2">Where you are decides the question</h2>
@@ -68,16 +68,12 @@ showSidebar: false
 <div>└─ Know what we want, not if we're there</div>
 <div>   → Do we have a problem at all?</div>
 </div>
-<p class="rch-body">The first three are the most common. Once you know which you are in, the <a href="/question-trees/opening">opening</a> almost writes itself: the scene is the situation, and the last thing the reader already knows is the complication.</p>
+<p class="rch-body">The first five are common; the last two are rare. The <a href="/question-trees/opening#shapes">opening</a> page shows the four simplest as short stories. Once you know which you are in, the <a href="/question-trees/opening">opening</a> almost writes itself: the scene is the situation, and the last thing the reader already knows is the complication.</p>
 </div>
 <div class="rc2-section" id="structure">
 <h2 class="rch-h2">Picture it before gathering data</h2>
-<p class="rch-body">The usual instinct is to gather everything first and think later. Minto reports one consulting firm estimating that 60% of its fact-finding was wasted that way. With no structure, there is no way to tell which facts matter.</p>
-<p class="rch-body">Instead, draw the opening scene and split it with no gaps and no overlaps. The problem must lie in one of the parts. There are three ways to split:</p>
-<p class="rch-body"><b>By the parts of a process or structure:</b> hear, try, buy, stay.</p>
-<p class="rch-body"><b>By the arithmetic:</b> sales are visitors, times the share who buy, times what each spends.</p>
-<p class="rch-body"><b>By kinds of cause:</b> things we control, and things we don't; fixed costs, and costs that vary.</p>
-<p class="rch-body">This is the tree on the <a href="/question-trees">introduction</a> page. It came from the arithmetic, which is why it covers everything.</p>
+<p class="rch-body">The usual instinct is to gather everything first and think later. Minto reports one consulting firm reckoning that most of its fact-finding was wasted that way. With no structure, there is no way to tell which facts matter.</p>
+<p class="rch-body">Instead, draw the opening scene and split it with no gaps and no overlaps, so the problem must lie in one of the parts. You can split by the steps of a process, by the arithmetic, or by kinds of cause. The <a href="/question-trees#break">introduction</a> split the sales arithmetic; splitting the customer's path gives the tree below instead. Either works if it has no gaps.</p>
 </div>
 <div class="rc2-section" id="yesno">
 <h2 class="rch-h2">Ask questions you can settle</h2>
@@ -94,12 +90,12 @@ showSidebar: false
 </div>
 <div class="rc2-section" id="two">
 <h2 class="rch-h2">Two trees: causes and fixes</h2>
-<p class="rch-body">The tree above finds where the problem lies. Once you know, a second tree finds what to do about it: every way to close the gap, split with no gaps and no overlaps, so you can weigh each by what it gains and what it risks.</p>
+<p class="rch-body">The tree above finds where the problem lies. Once you know, a second tree finds what to do about it: the ways to close the gap, split by the same kind of structure, so you can weigh each by what it gains and what it risks.</p>
 <div class="rch-tree">
-<div class="q">How could we get more of them buying?</div>
-<div>├─ Make sign-up easier</div>
-<div>├─ Make the offer clearer</div>
-<div>└─ Make the price easier to say yes to</div>
+<div class="q">How could more triers become buyers?</div>
+<div>├─ Help them find the right offer</div>
+<div>├─ Make signing up easier</div>
+<div>└─ Make paying easier</div>
 </div>
 <p class="rch-body">Keep the two apart. One asks why, the other asks how; mixing them in one tree muddles both. Together they become the answer tree: the cause you found and the fix you chose, at the top, with the evidence underneath.</p>
 </div>
