@@ -436,7 +436,11 @@ a.rc-card:hover {
    beside it, small mono links, and one fine ink rule under it. */
 .site-navbar { font-family: var(--font-body); background-color: var(--color-background); border: 0; box-shadow: none; }
 .site-navbar-inner { max-width: 1068px; width: calc(100% - 32px); padding: 0; border-bottom: 1px solid var(--color-foreground); }
+/* The mark: Hannah Cohoon's Tree of Light or Blazing Tree (1845), its paper cleared. */
 .site-navbar-site-logo { display: none; }
+/* Drawn from the full-size file rather than Flowershow's 64px resize, so it stays sharp. */
+.site-navbar-site-name::before { content: ""; display: inline-block; width: 51px; height: 34px; margin-right: 10px; vertical-align: middle; background: url("/images/brand/tree-nav.png") center / contain no-repeat; }
+[data-theme="dark"] .site-navbar-site-name::before { background-color: #f6f6f3; border-radius: 2px; }
 .site-navbar-site-title { flex-grow: 1 !important; }
 .site-navbar-search-container { flex-grow: 0 !important; }
 .site-navbar-links-container { flex-grow: 0 !important; }

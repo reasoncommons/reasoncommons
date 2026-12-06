@@ -17,3 +17,5 @@ Images in `website/images/home/`, used on the relaunched home page. Rufus's call
 Not used: a larger black-and-white portrait found on Baidu Baike's entry for Minto, because no caption names her and it looks machine-enlarged.
 
 - `ishikawa.jpg`: Kaoru Ishikawa, portrait. From https://www.toolshero.com/toolsheroes/kaoru-ishikawa/ (cropped, a name overlay painted out). Identity checked against the JUSE memorial page, https://www.juse.jp/ishikawa/e/man/. Used as fair use; rights not cleared.
+
+- `website/images/brand/tree-nav.png`, `tree-32.png`, `tree-180.png`: the site mark, from Hannah Cohoon, *Tree of Light or Blazing Tree*, 1845, public domain. Source: https://commons.wikimedia.org/wiki/File:Hannah_Cohoon,_Tree_of_Life_or_Blazaing_Tree,_1845.jpg . Paper cleared to transparent; the top bar uses the whole tree, the browser tab a square crop on the site's paper colour. Made 6 Dec 2026.
