@@ -29,6 +29,7 @@ Reason Commons helps people and groups work out what they are trying to achieve 
 | Reason Commons skill (ltp) — install + copy-paste prompts | `skills/` (see `skills/README.md`); `skills/ltp-v2/` is the faster, draft-first variant, invoked as `/ltp-v2` |
 | **Writing a scrolling visual explainer** — principles, patterns, worked teardown | [standalone scrollable-explainer skill](https://github.com/rufuspollock/scrollable-explainer/blob/main/SKILL.md) — **read before drafting scrolling explainers** |
 | The explainer series itself | `website/explainers/`; process material in `docs/marketing/explainers/` |
+| **Marketing and content pieces** (records, social copy, media for each explainer and post) | Private repo [reasoncommons/marketing](https://github.com/reasoncommons/marketing), `pieces/` |
 | **Writing a voiceover or spoken script** (rules and a worked before/after example) | `docs/marketing/explainers/voiceover-scripts.md` (**read before drafting any voiceover**) |
 | **Explainers v2** — the rework into short illustrated chapters | `docs/marketing/plans/2026-09-18-explainers-v2.md`; state in beads (`bd ready --label explainers-v2`) |
 

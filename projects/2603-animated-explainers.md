@@ -28,10 +28,10 @@ A set of short films, each built from a script first, each working with the soun
 ## How to make one
 
 1. Rufus talks a rough draft; tighten it into a script in Markdown, following the [voiceover guide](../docs/marketing/explainers/voiceover-scripts.md); get his OK in text.
-2. One voice take: his professional clone ("Rufus Pollock (PVC)") on `eleven_v4`.
+2. One voice take: his professional clone ("Rufus Pollock (PVC)") on `eleven_v4`, stability 0.9, speed 0.93 (the "calmest" take, Rufus's pick for new pieces).
 3. Animate, timed to the audio: see the `animated-explainer` skill in `rufuspollock/skills`, and `voice-take.py` and `make-timing.py` beside the first piece.
 4. Check it in real time; show Rufus as a Claude artifact; after his OK, publish on the site.
-5. Give it a cover (`docs/marketing/animations/player-cover.py`), copy it to the site (`sync-site.py`), and render an MP4 for social media (`render-mp4.mjs`, 1080p with captions, opening on the cover). Rendered files live in `~/src/reasoncommons/media/` and as downloads on each page.
+5. Give it a cover (`docs/marketing/animations/player-cover.py`), copy it to the site (`sync-site.py`), and render an MP4 for social media (`render-mp4.mjs`, 1080p with captions, opening on the cover). Each piece's record, social copy and media (in `media/`, kept out of git, and on Drive) live in the [reasoncommons/marketing](https://github.com/reasoncommons/marketing) repo; the MP4 is also a download on each page.
 
 ## Key files
 
