@@ -24,7 +24,6 @@ showSidebar: false
 <li><a href="#idea">Six trees, six questions</a></li>
 <li><a href="#example">A worked example</a></li>
 <li><a href="#contents">The chapters</a></li>
-<li><a href="#lighter">A lighter way in</a></li>
 </ul>
 <p class="rch-label">Chapters</p>
 <ul>
@@ -38,7 +37,6 @@ showSidebar: false
 <li><a href="/ltp/08-next-action">08 The next step</a></li>
 <li><a href="/ltp/09-assumptions-and-questions">09 Assumptions and open questions</a></li>
 <li><a href="/ltp/00-coverage-and-evidence">A Where the example came from</a></li>
-<li><a href="/ltp/question-trees">B Question trees</a></li>
 </ul>
 </aside>
 <div class="rc2-section" id="idea">
@@ -82,12 +80,6 @@ showSidebar: false
 <li><a href="/ltp/00-coverage-and-evidence"><b>A</b><span class="t">Appendix: where the example came from</span><span class="w">What was read, and what each part rests on.</span></a></li>
 </ol>
 <p class="rch-links"><a href="/library">Three books worth starting with, in the reading list →</a></p>
-</div>
-<div class="rc2-section" id="lighter">
-<p class="rch-label">A lighter way in</p>
-<h2 class="rch-h2">Question trees</h2>
-<p class="rch-body">Not every problem needs six trees. Often it is enough to say where things stand, what has changed and what you need to work out, then break the question into smaller ones. This is the shape on the home page, and the skill works with it too.</p>
-<p class="rch-links"><a href="/ltp/question-trees">Read about question trees →</a></p>
 </div>
 </div>
 <div class="rc2-foot rc2-foot-rule">
