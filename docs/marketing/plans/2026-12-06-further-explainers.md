@@ -1,7 +1,7 @@
 ---
 title: Further explainers (briefs)
 created: 2026-12-06
-status: briefs for Rufus to pick from; nothing built
+status: Rufus picked 1 (Pinker and Alexander) first, as a video plus a scrolling page, 6 Dec; nothing built
 ---
 
 # Further explainers: briefs
@@ -9,6 +9,9 @@ status: briefs for Rufus to pick from; nothing built
 Eight short pieces to follow [Reason Commons in two minutes](../animations/2026-12-05-whole-story-script.md), each with a different take. These are briefs only. Step 3 of the [explainers track](2026-12-05-explainers-track.md). Each script would be written by the [voiceover guide](../explainers/voiceover-scripts.md): Rufus talks a rough draft first, then we tighten. Real cases and their source marks are in the [research notes](../blog-drafts/2026-12-05-discussions-could-be-better-research.md).
 
 ## 1. Where exactly do they differ?
+
+**Rufus, 6 Dec: make this first, "really topical". Make it as a pair: the video, and a page that reads as a scrolling story of text and pictures, built from the same script and drawings.**
+
 
 - **Length:** 1 min.
 - **The one point:** Two careful people can write thousands of words to each other and never set down, side by side, the few questions they really differ on.
@@ -65,6 +68,9 @@ Eight short pieces to follow [Reason Commons in two minutes](../animations/2026-
 
 ## 6. Thinking that builds up
 
+**Rufus gave his spoken draft for this on 6 Dec: [the commons story, his notes](../explainers/2026-12-06-commons-vision-rufus-dictation.md). The script starts from it. The idea, in his words: trees relate to each other and can be woven together into a commons of reason; an answer found in one place flows through to the trees that depend on it, as in science but far more effectively; and unlike discourse graphs and similar projects it is pragmatic: useful to you today, building up towards the commons.**
+
+
 - **Length:** 1 to 2 min.
 - **The one point:** When a group keeps its thinking in one growing tree, each conversation builds on the last, and that shared tree is the commons.
 - **For and where:** Communities, movements and funders, and anyone who asks about the name. A vision post, a talk, the about page.
@@ -72,7 +78,7 @@ Eight short pieces to follow [Reason Commons in two minutes](../animations/2026-
 - **Beats:** Good thoughts scatter and the same points come round again. In a shared tree each thought has a place and keeps the name of who said it, and nothing counts as agreed until people accept it. A new report or post is read against the tree, so it adds to what is there. Today that works for you and your team; next is a whole community, and one day a whole field.
 - **Key picture:** One large tree with many small pens at work on it, each new leaf carrying initials; behind it, faint in green, an orchard.
 - **Real example:** The clean energy tree in the annotation demo, with three real reports read against it.
-- **Needs first:** Rufus's decision on how far the vision goes and how plainly to say "next". One plain sentence for what "commons" means here.
+- **Needs first:** Tighten Rufus's spoken draft into a script. Decide how plainly to say "next" for the woven commons. Find one real pair of linked trees to show (an AI tree and a "how society is changing" tree).
 
 ## 7. Just say it roughly
 
