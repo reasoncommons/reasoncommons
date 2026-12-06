@@ -204,9 +204,14 @@ created: 2026-06-06
 <p class="rch-label">Start</p>
 <h2 class="rch-h2">Try it</h2>
 <p class="rch-body">Paste this into Claude, Codex or another AI agent, with your own question. It tells your AI to read our skill, then asks your question.</p>
-<div class="rch-prompt">
-<p>Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.</p>
-<p>I want to think through: (your question, however rough).</p>
+<div class="rch-prompt rch-prompt-copy">
+
+```text
+Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.
+
+I want to think through: (your question, however rough).
+```
+
 </div>
 </div>
 <p class="rch-cta"><a class="rch-go" href="/skills">Get the skills</a></p>
