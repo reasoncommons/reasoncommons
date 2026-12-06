@@ -824,6 +824,7 @@ a.rc-card:hover {
 }
 /* Story page, Dec 2026 reorder: narrower portraits, the working books. */
 .rch-story-pic-narrow img { max-width: 460px; margin: 0 auto; }
+.rch-story-split-wide.rch-story-flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); }
 .rch-story-books-intro { padding-top: 0; }
 .rch-story-books { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 40px; }
 .rch-story-books > div { min-width: 0; }
@@ -837,4 +838,5 @@ a.rc-card:hover {
   .rch-story-books > div > img { grid-row: 1 / span 3; }
   .rch-story .rch-story-books img { height: auto; width: 96px; margin: 0; }
   .rch-story-pic-narrow img { max-width: 100%; }
+  .rch-story-split-wide.rch-story-flip { grid-template-columns: minmax(0, 1fr); }
 }
