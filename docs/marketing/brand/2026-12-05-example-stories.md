@@ -1,7 +1,7 @@
 ---
 title: Example stories (which question we show)
 created: 2026-12-05
-status: brainstorm for Rufus; nothing on the site changed
+status: brainstorm for Rufus; superseded 2026-12-06 by 2026-12-06-example-stories-final.md
 ---
 
 # Example stories
