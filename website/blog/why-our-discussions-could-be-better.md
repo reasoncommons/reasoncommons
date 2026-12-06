@@ -29,7 +29,7 @@ Here is my own reading of the exchange so far, as a small tree.
 Could AI end humanity, and what should we do about it?
 ├─ Where they agree
 │  ├─ AI is dangerous and safety work matters
-│  ├─ Oversight, liability, kill switches
+│  ├─ Safety rules and research are worth backing
 │  ├─ Newer models are smarter than older ones
 │  └─ A live debate is a poor way to find the truth
 ├─ Where they really differ
@@ -43,15 +43,16 @@ Could AI end humanity, and what should we do about it?
    ├─ Tone: who insulted whom
    ├─ Certainty: Pinker argues against 100 percent,
    │  and Alexander holds 25 to 30
-   ├─ Old scenarios that Alexander says nobody holds
+   ├─ Views Alexander says nobody holds:
+   │  100 percent doom, an all-powerful AI
    └─ Whether to hold a live debate at all
 ```
 
-The first branch is large. In [his first letter](https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/) Pinker writes that "the dangers of AI are real", and lists what he backs: "independent oversight, mandatory investigations of accidents, liability for damage, humans in the loop, kill switches". In the essays these points of agreement are scattered, not gathered.
+The first branch is large. In [his first letter](https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/) Pinker writes that "the dangers of AI are real", and lists what he backs: "independent oversight, mandatory investigations of accidents, liability for damage, humans in the loop, kill switches". That list is Pinker's own; Alexander has not signed up to it item by item, but both want safety work done. In the essays these points of agreement are scattered, not gathered.
 
 The middle branch is where the real work is: six questions that could be taken one at a time. On one of them, the chain of steps, Alexander has not yet published an answer.
 
-The third branch takes up a large share of the words. Alexander's letter lists eleven complaints about how Pinker has described people who worry about AI. Pinker's first letter opens with an apology and a defence of his word choices. None of this bears on the six questions.
+The third branch takes up a large share of the words. Alexander's letter lists eleven complaints about how Pinker has described people who worry about AI. Pinker's first letter, after declining the debate, apologises "for any inadvertent offence" and defends his word choices. None of this bears on the six questions.
 
 ## It is mostly not about reasoning
 
@@ -69,7 +70,7 @@ The same study found something else. The two groups had been arguing about the n
 
 These people had come to work it through together. What the structure gave them was a clear view of where they actually differed. I think that is where a tree is most useful: for people already discussing in good faith, who want to see where they really differ.
 
-Sometimes that is enough to end the conflict. In 2010 Kahneman and Deaton reported that happiness stops rising with income at about $75,000 a year. In 2021 Killingsworth reported that it keeps rising. Then Kahneman and Killingsworth [worked on it together](https://www.pnas.org/doi/10.1073/pnas.2208661120), with Barbara Mellers as referee. [They found](https://www.eurekalert.org/news-releases/981848) that happiness flattens for an unhappy minority, about the least happy fifth, and keeps rising for most others. Both results were right, about different people. Thirteen years of apparent conflict ended once the two sides worked out together what exactly they differed on.
+Sometimes that is enough to end the conflict. In 2010 Daniel Kahneman and Angus Deaton [reported](https://doi.org/10.1073/pnas.1011492107) that happiness stops rising with income at about $75,000 a year. In 2021 Matthew Killingsworth [reported](https://doi.org/10.1073/pnas.2016976118) that it keeps rising. Then Kahneman and Killingsworth [worked on it together](https://www.pnas.org/doi/10.1073/pnas.2208661120), with Barbara Mellers as referee. [They found](https://www.eurekalert.org/news-releases/981848) that happiness flattens for an unhappy minority, about the least happy fifth, and keeps rising for most others. Both results were right, about different people. Thirteen years of apparent conflict ended once the two sides worked out together what exactly they differed on.
 
 Sometimes one question turns out to be two. In 2023 a Cochrane review was widely reported as showing that masks do not work. Cochrane's editor-in-chief [then said](https://www.cochrane.org/about-us/news/statement-physical-interventions-interrupt-or-reduce-spread-respiratory-viruses-review) that it had tested programmes to promote mask wearing, and could not say whether a mask protects the person wearing it. Two branches had been treated as one.
 
