@@ -9,8 +9,8 @@ created: 2026-06-06
 
 <div class="rch">
 <div class="rch-hero rch-hero-split">
+<p class="rch-label rch-hero-kicker">Skills for Claude and Codex · updated 5 Dec 2026</p>
 <div class="rch-hero-text">
-<p class="rch-label">Skills for Claude and Codex · updated 5 Dec 2026</p>
 <h1 class="rch-h1"><span>Have better discussions.</span> <span>Make better plans.</span></h1>
 <p class="rch-lede">There is a proven way to think through hard questions: lay out the reasoning as a tree. Industry has used it for decades, but rarely anyone else, because the trees took an expert to build and keep up. AI changes that.</p>
 <p class="rch-lede rch-lede-2">Reason Commons brings the method to the AI you already use.</p>

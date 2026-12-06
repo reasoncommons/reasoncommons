@@ -14,6 +14,7 @@ showSidebar: false
 <p class="rch-label"><a href="/question-trees">Question trees</a> · going deeper</p>
 <h1 class="rch-h1">Defining the problem</h1>
 <p class="rch-lede">When the question is about a problem, it pays to define the problem before you break it down. Then the questions in your tree come from how the problem actually arises, not from a brainstorm. This page follows Barbara Minto's method for doing that.</p>
+<figure class="rc2-cover"><img src="/images/question-trees/minto-pyramid-principle.jpg" width="600" height="878" alt="The title page of The Minto Pyramid Principle: Logic in Writing, Thinking and Problem Solving, by Barbara Minto, with the title set as a pyramid of words." loading="lazy" /><figcaption class="rch-label">Barbara Minto, <i>The Minto Pyramid Principle</i></figcaption></figure>
 </div>
 <aside class="rc2-toc">
 <p class="rch-label">On this page</p>

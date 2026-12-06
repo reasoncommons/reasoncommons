@@ -13,6 +13,7 @@ showSidebar: false
 <p class="rch-label"><a href="/question-trees">Question trees</a> · going deeper</p>
 <h1 class="rch-h1">Writing the opening</h1>
 <p class="rch-lede">Three sentences, a situation, a complication and a question, decide what everything after them is about. Get them right and the rest falls into place. This page goes further into how to write them, drawing on Barbara Minto's <i>The Pyramid Principle</i>.</p>
+<figure class="rc2-cover"><img src="/images/question-trees/minto-pyramid-principle.jpg" width="600" height="878" alt="The title page of The Minto Pyramid Principle: Logic in Writing, Thinking and Problem Solving, by Barbara Minto, with the title set as a pyramid of words." loading="lazy" /><figcaption class="rch-label">Barbara Minto, <i>The Minto Pyramid Principle</i></figcaption></figure>
 </div>
 <aside class="rc2-toc">
 <p class="rch-label">On this page</p>

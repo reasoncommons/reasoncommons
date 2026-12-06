@@ -874,7 +874,9 @@ a.rc-card:hover {
 .rch-tree .i2 { padding-left: 6ch; }
 
 /* Home hero: text left, small click-through to the intro video right; stacks on phones */
-.rch-hero-split { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 40px; align-items: center; }
+.rch-hero-split { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: 40px; row-gap: 0; align-items: start; }
+.rch-hero-split .rch-hero-kicker { grid-column: 1 / -1; }
+.rch-hero-split .rch-hero-video { margin-top: 12px; }
 .rch-hero-text { min-width: 0; }
 .rch-hero-video { display: grid; gap: 10px; text-decoration: none; color: inherit; }
 .rch-hero-video-pic { position: relative; display: block; }
@@ -892,3 +894,21 @@ a.rc-card:hover {
 .rc2-portrait { max-width: 220px; margin: 4px 0 20px; }
 .rc2-portrait img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; filter: grayscale(1) contrast(1.03); margin: 0; }
 .rc2-portrait figcaption { margin-top: 8px; }
+
+/* Question trees: book cover and pyramid diagram */
+.rc2-figrow { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; margin: 4px 0 20px; }
+.rc2-figrow .rc2-portrait { margin: 0; }
+.rc2-cover { max-width: 170px; margin: 20px 0 8px; }
+.rc2-figrow .rc2-cover { margin: 0; }
+.rc2-cover img { display: block; width: 100%; height: auto; margin: 0; }
+.rc2-cover figcaption { margin-top: 8px; }
+.rc2-diagram { margin: 8px 0 24px; }
+.rc2-diagram svg { display: block; width: 100%; height: auto; max-width: 640px; color: inherit; }
+.rc2-diagram rect { fill: var(--rch-paper-2); stroke: var(--rch-rule); stroke-width: 1.5; }
+.rc2-diagram rect.top { stroke: currentColor; }
+.rc2-diagram path { fill: none; stroke: var(--rch-muted); stroke-width: 1.5; }
+.rc2-diagram text { fill: currentColor; font-family: var(--rch-mono); font-size: 14px; text-anchor: middle; dominant-baseline: middle; }
+.rc2-diagram text.small { font-size: 12px; fill: var(--rch-muted); }
+.rc2-diagram figcaption { margin-top: 10px; }
+.rc2-cover img { mix-blend-mode: multiply; }
+[data-theme="dark"] .rc2-cover img { mix-blend-mode: normal; filter: invert(0.88); }
