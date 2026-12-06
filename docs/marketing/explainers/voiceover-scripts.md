@@ -22,6 +22,15 @@ How to write a script that Rufus will read aloud (or his cloned voice will) for 
 10. **Keep the script in Markdown, in the repo, and show it inline in chat.** No artifact page for a draft script.
 11. **Script before anything else.** No audio or animation until Rufus has OK'd the text. Then one voice take from the whole script, and time the pictures to the audio.
 
+## Added on 6 Dec 2026, after the first recording
+
+12. **A full stop is a pause.** Text-to-speech pauses at every full stop, so a run of short sentences sounds artificial. Join them with commas inside a passage, and use a paragraph break only where you want a real pause between moments.
+13. **Say "for example" before examples.**
+14. **Once captions carry the words, use the screen for pictures.** Don't repeat the caption as big text.
+15. **Tell the history before the demonstration.** "People discovered structures that help us reason better; Minto; Goldratt" comes first, then how the tree works.
+
+These rules also live in the `voiceover-script` skill, and the recording and animation steps in the `animated-explainer` skill, both in [rufuspollock/skills](https://github.com/rufuspollock/skills).
+
 ## Worked example: the whole-story explainer, 5 Dec 2026
 
 ### 1. The agent's draft (turned down)
