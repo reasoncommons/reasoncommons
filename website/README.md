@@ -220,7 +220,7 @@ I want to think through: (your question, however rough).
 <div>
 <p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="/ltp">Read the Guide</a>.</p>
 <p>Made by Rufus Pollock and David Joseph. <a href="/about">About</a>.</p>
-<p class="rch-footnav"><a href="/motivation">The long version</a> <a href="/glossary">Glossary</a> <a href="/story">Trees of thought, in pictures</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Explainers</a> <a href="/tree-render">Tree render</a></p>
+<p class="rch-footnav"><a href="/motivation">The long version</a> <a href="/glossary">Glossary</a> <a href="/story">Trees of thought, in pictures</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Earlier explainers</a> <a href="/tree-render">Tree render</a></p>
 </div>
 <div>
 <p>Occasional updates, monthly at most.</p>
