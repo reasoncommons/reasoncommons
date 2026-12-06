@@ -1,6 +1,6 @@
 ---
 title: "A lighter way in: question trees"
-description: Before the six trees, there is a simpler shape: set out where you are and what has changed, ask the question, then break it into smaller questions.
+description: Before the six trees, there is a simpler shape. Set out where you are and what has changed, ask the question, then break it into smaller questions.
 ---
 
 The six trees in this guide are thorough, and sometimes more than you need. For many problems a lighter shape does the job: a short framing of the situation, then a tree of questions. It is the shape on the [home page](/), and it is how consultants have been trained to think for decades.
