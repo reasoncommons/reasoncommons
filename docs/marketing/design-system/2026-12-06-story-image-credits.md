@@ -23,10 +23,8 @@ Pictures on [/story](https://reasoncommons.com/story) (`website/story.md`), in p
 | `stick-chart.jpg` | Marshall Islands stick chart, rebbelib type | Library of Congress 2010586182, via Wikimedia Commons; via `2026-12-04-character-board/stickchart.jpg` | No known restrictions |
 | `klee-detail.jpg` | Detail (landscape crop of the middle) of Paul Klee, *Hauptweg und Nebenwege*, 1929, oil on canvas, Museum Ludwig, Cologne | Wikimedia Commons, photo by Raimond Spekking, frame cropped out; via `2026-12-04-character-board/klee.jpg` | Photo CC BY-SA 4.0; painting public domain in the EU (Klee d. 1940) |
 | `gaines-numbers-trees.jpg` | Charles Gaines, *Working Drawings for Numbers and Trees #5*, 1989–90, ballpoint pen, graphite pencil and correction fluid on paper, Whitney Museum of American Art, gift of Laurie Tisch (2012.35) | https://whitney.org/collection/works/40906 (image `https://whitneymedia.org/assets/artwork/40906/2012_35_cropped.jpg`, sheet edges trimmed) | © Charles Gaines; fair use for comment |
-| `cover-ishikawa.jpg` | Kaoru Ishikawa, *What Is Total Quality Control? The Japanese Way*, trans. David J. Lu, Prentice-Hall | Open Library cover, ISBN 9780139524332 | In copyright; fair use for discussion |
-| `cover-minto.jpg` | Barbara Minto, *The Pyramid Principle*, FT Prentice Hall | Open Library cover, ISBN 9780273710516 | In copyright; fair use for discussion |
-| `cover-goal.jpg` | Eliyahu M. Goldratt and Jeff Cox, *The Goal*, North River Press (25th anniversary edition) | Open Library cover, ISBN 9780884271956 | In copyright; fair use for discussion |
-| (inline SVG) | Two diagrams drawn for the page after Christopher Alexander, "A City is Not a Tree", *Architectural Forum*, April and May 1965 | Our own drawing; the originals at patternlanguage.com are only 150px wide | Ours |
+| `/images/home/ishikawa.jpg`, `minto.jpg`, `goldratt.jpg` | Portraits of Kaoru Ishikawa, Barbara Minto and Eli Goldratt, reused from the home page and shown greyscale 4:3 | See `2026-12-05-home-image-credits.md` | Fair use |
+| (inline SVG) | Three step diagrams drawn for the page (tree, shared parts, loops; the same points throughout), the middle one after Christopher Alexander, "A City is Not a Tree", *Architectural Forum*, April and May 1965 | Our own drawing; the originals at patternlanguage.com are only 150px wide | Ours |
 
 ## Skipped
 
@@ -41,3 +39,7 @@ A fresh subagent critiqued the first preview. Applied: the handwriting strip (wh
 ## Second review, after the reorder (2026-12-06)
 
 Applied: the Encyclopédie root close-up recropped to include the title and set beside its text; Klee set beside its text; the Cotopaxi close-up cut (soft when enlarged, and the Humboldt run sagged); one-paragraph columns text; section heading "Pages that hold many voices, and maps of the way"; fewer closing morals; Talmud dated 1880–86; new af Klint and Gaines lines; the ending aligned left with the button. Not applied: a different example tree at the end (the home page leads with the sales example), a quieter edition of *The Goal*, and the site-wide phone header wrap.
+
+## Third round (2026-12-06)
+
+Rufus asked for portraits instead of book covers (the covers `cover-*.jpg` were removed from `website/images/story/`), and a new ending: a tree, branches that meet (Alexander; linked to Wikipedia's tree and directed acyclic graph), and loops, "an ecosystem of thought".

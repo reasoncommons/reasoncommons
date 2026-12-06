@@ -202,7 +202,7 @@ created: 2026-12-06
 <img src="/images/home/minto.jpg" width="532" height="399" alt="Barbara Minto, smiling, seated in a grey check jacket." loading="lazy" />
 <p class="rch-label">From the 1960s</p>
 <h3 class="rch-h3">Barbara Minto</h3>
-<p class="rch-body">At McKinsey she taught consultants to set out an argument as a pyramid, each point resting on the ones beneath it. Her book <i>The Pyramid Principle</i> is still how many firms teach it.</p>
+<p class="rch-body">At McKinsey she taught consultants to set out an argument as a pyramid, each point resting on the ones beneath it. Her book <i>The Pyramid Principle</i> is still how many firms teach clear writing.</p>
 </div>
 <div>
 <img src="/images/home/goldratt.jpg" width="1000" height="750" alt="Eli Goldratt, in a white shirt." loading="lazy" />
@@ -211,7 +211,7 @@ created: 2026-12-06
 <p class="rch-body">A physicist who wrote <i>The Goal</i>, a novel about a factory manager, and built a method of trees for finding what really stands in the way.</p>
 </div>
 </div>
-<p class="rch-links rch-story-people-link"><a href="/#how">More on these three, on the home page →</a></p>
+<p class="rch-links rch-story-people-link"><a href="/#how">More on all three on the home page →</a></p>
 <div class="rch-story-chapter">
 <p class="rch-label">VII · More than a tree</p>
 <h2 class="rch-h2">From a tree to an ecosystem of thought</h2>
@@ -246,7 +246,7 @@ created: 2026-12-06
 <p class="rch-label">2 · 1965 · Christopher Alexander</p>
 <h3 class="rch-h3">Branches that meet</h3>
 <p class="rch-body">Often one idea rests on two others, so a part is shared between branches. In his essay “A City is Not a Tree”, the architect Christopher Alexander showed that living cities work like this: their parts overlap, like a street corner where people wait for the lights and glance at the newspapers on the rack.</p>
-<p class="rch-body">Mathematicians call this a <a href="https://en.wikipedia.org/wiki/Directed_acyclic_graph">directed acyclic graph</a>: arrows that join and share, but never loop back.</p>
+<p class="rch-body">Mathematicians call this a <a href="https://en.wikipedia.org/wiki/Directed_acyclic_graph">directed acyclic graph</a>: links that run one way, join and share, but never loop back.</p>
 </div>
 </div>
 <div class="rch-story-item rch-story-split rch-story-step">
@@ -256,22 +256,22 @@ created: 2026-12-06
 <defs><marker id="rcs-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker></defs>
 <g class="ln"><line x1="150" y1="30" x2="85" y2="100"/><line x1="150" y1="30" x2="215" y2="100"/><line x1="85" y1="100" x2="45" y2="175"/><line x1="85" y1="100" x2="125" y2="175"/><line x1="215" y1="100" x2="175" y2="175"/><line x1="215" y1="100" x2="255" y2="175"/><line x1="85" y1="100" x2="175" y2="175"/><line x1="215" y1="100" x2="125" y2="175"/></g>
 <g class="lp"><path d="M262,168 C298,130 292,44 162,27" marker-end="url(#rcs-arrow)"/><path d="M38,168 C4,140 18,96 72,98" marker-end="url(#rcs-arrow)"/></g>
-<circle class="nd" cx="150" cy="30" r="8"/><circle class="nd" cx="85" cy="100" r="8"/><circle class="nd" cx="215" cy="100" r="8"/><circle class="sh" cx="45" cy="175" r="9"/><circle class="lf" cx="125" cy="175" r="9"/><circle class="lf" cx="175" cy="175" r="9"/><circle class="sh" cx="255" cy="175" r="9"/>
+<circle class="nd" cx="150" cy="30" r="8"/><circle class="nd" cx="85" cy="100" r="8"/><circle class="nd" cx="215" cy="100" r="8"/><circle class="nd" cx="45" cy="175" r="8"/><circle class="nd" cx="125" cy="175" r="8"/><circle class="nd" cx="175" cy="175" r="8"/><circle class="nd" cx="255" cy="175" r="8"/>
 </svg>
 </div>
 </div>
 <div class="rch-story-text">
 <p class="rch-label">3 · An ecosystem of thought</p>
 <h3 class="rch-h3">Thought is more than a tree, just as a city is</h3>
-<p class="rch-body">Real thinking loops back. A conclusion changes what we look for, and that changes what we find.</p>
-<p class="rch-body">Like a city, thought loops back upon itself. It reflects, and it evolves.</p>
+<p class="rch-body">Thinking also loops back upon itself. What we conclude changes what we look for, and what we find changes the question.</p>
+<p class="rch-body">It reflects, and it evolves.</p>
 </div>
 </div>
 <div class="rch-story-item rch-story-now">
 <div class="rch-story-text">
 <p class="rch-label">Today · you and an AI</p>
 <h3 class="rch-h3">Start with a tree</h3>
-<p class="rch-body">Trees like these took a great artist, a scholar or a lot of time. Now an AI can draft a first tree of your question in seconds, and keep it up to date as you go. You do the thinking and decide how it grows; the AI does the bookkeeping.</p>
+<p class="rch-body">The trees in this story took a great artist, a scholar or a lot of time. Now an AI can draft a first tree of your question in seconds, and keep it up to date as you go. You do the thinking and decide how it grows; the AI does the bookkeeping.</p>
 </div>
 <div class="rch-tree">
 <div class="q">How do we make more sales next quarter?</div>
