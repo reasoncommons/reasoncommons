@@ -735,3 +735,10 @@ a.rc-card:hover {
   .rc2-contents .t { font-size: 20px; }
   .rc2 .rch-tree.rc2-tree-small { font-size: 10.5px; padding: 12px; }
 }
+
+/* Home "Try it": the prompt is a code block so it gets Flowershow's copy button; dressed as the prompt box. */
+.rch .rch-prompt-copy { padding: 0; position: relative; }
+.rch .rch-prompt-copy pre { margin: 0 !important; padding: 18px 56px 18px 20px !important; background: transparent !important; border: 0 !important; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--rch-mono); font-size: 13.5px; line-height: 1.65; }
+.rch .rch-prompt-copy pre, .rch .rch-prompt-copy pre code, .rch .rch-prompt-copy pre code * { color: var(--color-foreground) !important; }
+.rch .rch-prompt-copy pre code { white-space: pre-wrap; overflow-wrap: anywhere; background: transparent; font-size: inherit; padding: 0; }
+.rch .rch-prompt-copy .pre-copy-button { opacity: 1; }
