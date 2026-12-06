@@ -42,8 +42,8 @@ date: 2026-12-06
 </div>
 <div class="rch-section pa-q">
 <p class="rch-label">Question 2 of 5</p>
-<h2 class="rch-h2">Would an AI come to want to survive, and to gain power?</h2>
-<img src="/pinker-alexander/images/q2.jpg" alt="Question 2, Would an AI come to want to survive, and to gain power?, with a highlighted quote from each of them." loading="lazy" />
+<h2 class="rch-h2">Could an AI come to want to survive, and to gain power?</h2>
+<img src="/pinker-alexander/images/q2.jpg" alt="Question 2, Could an AI come to want to survive, and to gain power?, with a highlighted quote from each of them." loading="lazy" />
 <div class="pa-pair">
 <div><h3 class="rch-h3">Pinker</h3><p class="rch-body">No. Those drives come from evolution, and machines are built to stop when told.</p><blockquote class="pa-quote">“they are not inherent to intelligent systems that are engineered”</blockquote><p class="rch-label"><a href="https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/">Pinker, Quillette, 26 Sept</a></p></div>
 <div class="pa-alex"><h3 class="rch-h3">Alexander</h3><p class="rch-body">Almost any goal means staying alive to finish it, and the labs are already seeing AIs put their own survival first.</p><blockquote class="pa-quote">“The AI can’t design the website if it ceases to exist.”</blockquote><p class="rch-label"><a href="https://www.astralcodexten.com/p/an-open-letter-to-steven-pinker-on">Alexander, Astral Codex Ten, 6 Oct</a></p></div>
@@ -51,8 +51,8 @@ date: 2026-12-06
 </div>
 <div class="rch-section pa-q">
 <p class="rch-label">Question 3 of 5</p>
-<h2 class="rch-h2">Would we hand AI control, and lose it?</h2>
-<img src="/pinker-alexander/images/q3.jpg" alt="Question 3, Would we hand AI control, and lose it?, with a highlighted quote from each of them." loading="lazy" />
+<h2 class="rch-h2">Could AI gain power, with our help or without it?</h2>
+<img src="/pinker-alexander/images/q3.jpg" alt="Question 3, Could AI gain power, with our help or without it?, with a highlighted quote from each of them." loading="lazy" />
 <div class="pa-pair">
 <div><h3 class="rch-h3">Pinker</h3><p class="rch-body">No. Control is lent within limits we can take back, and faulty systems get grounded, like the Boeing 737 MAX.</p><blockquote class="pa-quote">“to ‘give an AI control’ of a factory is to delegate goals chosen by its owners within limits they can revoke”</blockquote><p class="rch-label"><a href="https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/">Pinker, Quillette, 23 Nov</a></p></div>
 <div class="pa-alex"><h3 class="rch-h3">Alexander</h3><p class="rch-body">The money is too good to turn down, and a misaligned AI would hide its aims.</p><blockquote class="pa-quote">“But of course humans will grant AI access to infrastructure and factories.”</blockquote><p class="rch-label"><a href="https://www.astralcodexten.com/p/an-open-letter-to-steven-pinker-on">Alexander, Astral Codex Ten, 6 Oct</a></p></div>

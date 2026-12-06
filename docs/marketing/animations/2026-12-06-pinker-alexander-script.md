@@ -1,7 +1,7 @@
 ---
 title: Where exactly do they differ? (Pinker and Alexander), voiceover script
 created: 2026-12-06
-status: version 1 live at reasoncommons.com/pinker-alexander, 6 Dec 2026; improvements for version 2 listed at the end
+status: version 2 (6 Dec 2026): Rufus's corrections to questions 2 and 3, calmer voice; going deeper on the crux still to decide
 ---
 
 # Where exactly do they differ? Voiceover script
@@ -18,9 +18,9 @@ So let's pull out the core questions, and how each of them answers.
 
 First, does being smarter mean being able to do almost anything? Pinker says no, intelligence is a mechanism, good at some problems, and limited by what you can learn from the world. Alexander says AI will outthink us, and no one can say for sure what it couldn't do.
 
-Second, would an AI come to want to survive, and to gain power? Pinker says those drives come from evolution, and machines are built to stop when told. Alexander says almost any goal means staying alive to finish it, and the labs are already seeing AIs put their own survival first.
+Second, could an AI come to want to survive, and to gain power? Pinker says those drives come from evolution, and machines are built to stop when told. Alexander says almost any goal means staying alive to finish it, and the labs are already seeing AIs put their own survival first.
 
-Third, would we hand AI control, and lose it? Pinker says control is lent within limits we can take back, and faulty systems get grounded, like the Boeing 737 MAX. Alexander says the money is too good to turn down, and a misaligned AI would hide its aims.
+Third, could AI gain power, either because we hand it over, or without our help? Pinker says control is lent within limits we can take back, and faulty systems get grounded, like the Boeing 737 MAX. Alexander says the money is too good to turn down, and a misaligned AI would hide its aims.
 
 Fourth, can anyone put a real number on this? Pinker calls these numbers moods with decimal points. Alexander says an honest estimate, like a geologist's on a volcano, still tells you what the experts believe.
 
@@ -61,7 +61,7 @@ Same order as the script, one picture per step. Under each of the five questions
 
 Rufus: "overall the script is good". Version 1 shipped as it is. For the next version:
 
-1. **Gentler voice.** The delivery is a little too emphatic, mostly at the start. Four ~30-second samples of the opening were sent to choose from: as now (`eleven_v4`, stability 0.5, speed 0.97); calmer (stability 0.75, speed 0.95); calmest (stability 0.9, speed 0.93); calm on `eleven_multilingual_v2` (stability 0.8, speed 0.95). Re-record the whole piece with his pick.
-2. **"Could", not "would".** Question 2 becomes "Could an AI come to want to survive, and to gain power?": Alexander does not need it to be certain, only possible.
-3. **Question 3 has two parts.** Not "would we hand AI control, and lose it?" but "Could AI gain power, with our help or without it?", with the two sub-questions under it: would we hand it control, and could it take control anyway.
+1. **Gentler voice.** Done: Rufus picked "calmest" (stability 0.9, speed 0.93); sample 4 had an echo. The delivery is a little too emphatic, mostly at the start. Four ~30-second samples of the opening were sent to choose from: as now (`eleven_v4`, stability 0.5, speed 0.97); calmer (stability 0.75, speed 0.95); calmest (stability 0.9, speed 0.93); calm on `eleven_multilingual_v2` (stability 0.8, speed 0.95). Re-record the whole piece with his pick.
+2. **Done. "Could", not "would".** Question 2 becomes "Could an AI come to want to survive, and to gain power?": Alexander does not need it to be certain, only possible.
+3. **Done. Question 3 has two parts.** Not "would we hand AI control, and lose it?" but "Could AI gain power, with our help or without it?", with the two sub-questions under it: would we hand it control, and could it take control anyway.
 4. **Go a level deeper on the crux.** They differ at every step, so it is no surprise they differ at the top; the useful thing is to show which steps matter most. Rufus's sense: questions 1, 2 and 3 together (smarter means more power; it could come to want power; it could get control) are the chain the 25-30% rests on. Options: open up one of them (for example question 2) in this video and let it run to three minutes or more, or keep this one short and make a deeper follow-up on the chain. Decide before scripting version 2.

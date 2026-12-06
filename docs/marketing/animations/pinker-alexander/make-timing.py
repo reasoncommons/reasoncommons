@@ -13,8 +13,8 @@ st = a['character_start_times_seconds']; en = a['character_end_times_seconds']
 assert ''.join(a['characters']) == t
 ANCHORS = {'exchange': 'had a long public', 'disagree': 'And they disagree', 'alexOdds': 'Alexander thinks there', 'pinkFar': 'Pinker thinks that', 'essays': 'They set out', 'words': 'over twenty thousand', 'both': 'Both know exactly', 'restOfUs': 'for the rest of us',
   'pull': "So let's pull", 'how': 'how each of them answers',
-  'q1': 'First, does being', 'q1p': 'Pinker says no, intelligence', 'q1a': 'Alexander says AI will', 'q2': 'Second, would an AI', 'q2p': 'Pinker says those drives', 'q2a': 'Alexander says almost',
-  'q3': 'Third, would we', 'q3p': 'Pinker says control', 'q3a': 'Alexander says the money', 'q4': 'Fourth, can anyone', 'q4p': 'Pinker calls these', 'q4a': 'Alexander says an honest',
+  'q1': 'First, does being', 'q1p': 'Pinker says no, intelligence', 'q1a': 'Alexander says AI will', 'q2': 'Second, could an AI', 'q2p': 'Pinker says those drives', 'q2a': 'Alexander says almost',
+  'q3': 'Third, could AI', 'q3p': 'Pinker says control', 'q3a': 'Alexander says the money', 'q4': 'Fourth, can anyone', 'q4p': 'Pinker calls these', 'q4a': 'Alexander says an honest',
   'q5': 'And fifth', 'q5p': 'Pinker thinks it breeds', 'q5a': "Alexander thinks it's", 'laid': 'Laid out like this', 'split': 'where their paths split', 'ask': 'ask yourself', 'tree': "That's what a tree",
   'ownTeam': 'in your own team', 'thatsRC': "That's Reason Commons", 'discussions': 'Have better discussions', 'plans': 'Make better plans'}
 A = {}
