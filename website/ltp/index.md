@@ -81,7 +81,7 @@ showSidebar: false
 <li><a href="/ltp/06-prerequisite-tree"><b>06</b><span class="t">Prerequisite Tree</span><span class="w">What has to be in place, and in what order, before the change can happen?</span></a></li>
 <li><a href="/ltp/07-transition-tree"><b>07</b><span class="t">Transition Tree</span><span class="w">What concrete actions, with observable effects, carry it out?</span></a></li>
 <li><a href="/ltp/08-next-action"><b>08</b><span class="t">The next step</span><span class="w">The one action to take first, and why it comes first.</span></a></li>
-<li><a href="/ltp/09-assumptions-and-questions"><b>09</b><span class="t">Assumptions and open questions</span><span class="w">What the model takes for granted, and what is still unsettled.</span></a></li>
+<li><a href="/ltp/09-assumptions-and-questions"><b>09</b><span class="t">Assumptions and open questions</span><span class="w">What the trees take for granted, and what is still open.</span></a></li>
 <li><a href="/ltp/00-coverage-and-evidence"><b>A</b><span class="t">Appendix: where the example came from</span><span class="w">What was read, and what each part rests on.</span></a></li>
 </ol>
 <p class="rch-links"><a href="/library">Three books worth starting with, in the reading list →</a></p>
