@@ -16,6 +16,7 @@ showSidebar: false
 <h1 class="rch-h1">The Logical Thinking Process</h1>
 <p class="rch-lede">A way of laying out a goal, the things blocking it and the change that gets past them, as connected trees instead of prose. It comes from the Theory of Constraints, developed by Eliyahu Goldratt and later set out for general problem-solving by H. William Dettmer.</p>
 <p class="rch-lede">You do not need any of this vocabulary to use Reason Commons. This guide is for people who want to know how it works underneath.</p>
+<p class="rch-lede">Want something lighter first? <a href="/question-trees">Question trees</a> break a question into the smaller questions it depends on, and take minutes to start.</p>
 <p class="rch-down"><a class="rch-go" href="/ltp/01-project-model">Start with chapter 1</a></p>
 </div>
 <aside class="rc2-toc">
@@ -37,6 +38,10 @@ showSidebar: false
 <li><a href="/ltp/08-next-action">08 Recommended next action</a></li>
 <li><a href="/ltp/09-assumptions-and-questions">09 Assumptions and open questions</a></li>
 <li><a href="/ltp/00-coverage-and-evidence">A Coverage and evidence</a></li>
+</ul>
+<p class="rch-label">Also in the Guide</p>
+<ul>
+<li><a href="/question-trees">Question trees</a></li>
 </ul>
 </aside>
 <div class="rc2-section" id="idea">
