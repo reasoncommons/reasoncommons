@@ -874,7 +874,7 @@ a.rc-card:hover {
 .rch-tree .i2 { padding-left: 6ch; }
 
 /* Home hero: text left, small click-through to the intro video right; stacks on phones */
-.rch-hero-split { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.rch-hero-split { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 40px; align-items: center; }
 .rch-hero-text { min-width: 0; }
 .rch-hero-video { display: grid; gap: 10px; text-decoration: none; color: inherit; }
 .rch-hero-video-pic { position: relative; display: block; }
@@ -887,3 +887,8 @@ a.rc-card:hover {
   .rch-hero-split { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .rch-hero-video { max-width: 360px; }
 }
+
+/* Question trees: Minto portrait beside the origins section */
+.rc2-portrait { max-width: 220px; margin: 4px 0 20px; }
+.rc2-portrait img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; filter: grayscale(1) contrast(1.03); margin: 0; }
+.rc2-portrait figcaption { margin-top: 8px; }

@@ -208,6 +208,7 @@ showSidebar: false
 <div class="rc2-section" id="origins">
 <p class="rch-label">Where it comes from</p>
 <h2 class="rch-h2">Barbara Minto and the pyramid</h2>
+<figure class="rc2-portrait"><img src="/images/home/minto.jpg" alt="Barbara Minto, smiling, seated in a grey check jacket." loading="lazy" /><figcaption class="rch-label">Barbara Minto</figcaption></figure>
 <p class="rch-body">The situation–complication–question opening and the answer-first tree come from Barbara Minto, who taught them at McKinsey from the 1960s and set them out in <i>The Pyramid Principle</i>. Issue trees, as consultants call question trees, grew up alongside her work in the same firms, to break down a client's problem and divide the work.</p>
 <p class="rch-body">The trees took practice and a trained team to build and keep up, so they stayed mostly in consulting firms and business schools. An AI that knows the method changes that.</p>
 <p class="rch-body">Three pages go deeper into her method, using our sales example:</p>
