@@ -185,66 +185,93 @@ created: 2026-12-06
 </div>
 </div>
 <div class="rch-story-chapter">
-<p class="rch-label">VI · The working books</p>
+<p class="rch-label">VI · The people who put trees to work</p>
 <h2 class="rch-h2">When trees went to work</h2>
 </div>
-<div class="rch-story-item rch-story-books-intro">
-<p class="rch-body">In the twentieth century, people working on hard problems in factories, firms and plans began drawing them as trees. A few books spread the habit.</p>
+<div class="rch-story-item rch-story-people-intro">
+<p class="rch-body">In the twentieth century, people working on hard problems in factories, firms and plans began drawing them as trees. Three of them spread the habit far and wide.</p>
 </div>
-<div class="rch-story-books">
+<div class="rch-story-people">
 <div>
-<img src="/images/story/cover-ishikawa.jpg" width="356" height="475" alt="Book cover: What Is Total Quality Control? The Japanese Way, by Kaoru Ishikawa, in red and black type on grey." loading="lazy" />
-<p class="rch-label">Kaoru Ishikawa</p>
-<h3 class="rch-h3"><i>What Is Total Quality Control?</i></h3>
-<p class="rch-body">How Japanese factories made quality everyone’s work, and traced problems to their causes.</p>
-</div>
-<div>
-<img src="/images/story/cover-minto.jpg" width="267" height="400" alt="Book cover: The Pyramid Principle by Barbara Minto, white type over a pale triangle on a blue sky." loading="lazy" />
-<p class="rch-label">Barbara Minto</p>
-<h3 class="rch-h3"><i>The Pyramid Principle</i></h3>
-<p class="rch-body">An argument set out as a pyramid, each point resting on the ones beneath it.</p>
+<img src="/images/home/ishikawa.jpg" width="1070" height="802" alt="Kaoru Ishikawa, in dark-rimmed glasses and a dark suit." loading="lazy" />
+<p class="rch-label">From the 1940s</p>
+<h3 class="rch-h3">Kaoru Ishikawa</h3>
+<p class="rch-body">A professor in Tokyo who taught factory teams to draw the causes of a problem as branches. His cause diagram is still used in quality work around the world.</p>
 </div>
 <div>
-<img src="/images/story/cover-goal.jpg" width="331" height="500" alt="Book cover: The Goal by Eliyahu M. Goldratt and Jeff Cox, with a photograph of Goldratt at a desk." loading="lazy" />
-<p class="rch-label">Eliyahu Goldratt and Jeff Cox</p>
-<h3 class="rch-h3"><i>The Goal</i></h3>
-<p class="rch-body">A novel about a factory manager working out what really stands in his way.</p>
+<img src="/images/home/minto.jpg" width="532" height="399" alt="Barbara Minto, smiling, seated in a grey check jacket." loading="lazy" />
+<p class="rch-label">From the 1960s</p>
+<h3 class="rch-h3">Barbara Minto</h3>
+<p class="rch-body">At McKinsey she taught consultants to set out an argument as a pyramid, each point resting on the ones beneath it. Her book <i>The Pyramid Principle</i> is still how many firms teach it.</p>
+</div>
+<div>
+<img src="/images/home/goldratt.jpg" width="1000" height="750" alt="Eli Goldratt, in a white shirt." loading="lazy" />
+<p class="rch-label">From the 1980s</p>
+<h3 class="rch-h3">Eli Goldratt</h3>
+<p class="rch-body">A physicist who wrote <i>The Goal</i>, a novel about a factory manager, and built a method of trees for finding what really stands in the way.</p>
 </div>
 </div>
-<p class="rch-links rch-story-books-link"><a href="/#how">More on these three, on the home page →</a></p>
+<p class="rch-links rch-story-people-link"><a href="/#how">More on these three, on the home page →</a></p>
 <div class="rch-story-chapter">
 <p class="rch-label">VII · More than a tree</p>
-<h2 class="rch-h2">A tree is where to start, not the whole story</h2>
+<h2 class="rch-h2">From a tree to an ecosystem of thought</h2>
 </div>
-<div class="rch-story-item">
+<div class="rch-story-item rch-story-split rch-story-step">
+<div class="rch-story-pic">
 <div class="rch-story-diagram">
-<figure>
-<svg viewBox="0 0 300 210" role="img" aria-label="A tree: one node at the top, two below it, and five at the bottom, each joined to just one node above.">
-<g class="ln"><line x1="150" y1="30" x2="85" y2="100"/><line x1="150" y1="30" x2="215" y2="100"/><line x1="85" y1="100" x2="35" y2="175"/><line x1="85" y1="100" x2="85" y2="175"/><line x1="85" y1="100" x2="135" y2="175"/><line x1="215" y1="100" x2="190" y2="175"/><line x1="215" y1="100" x2="255" y2="175"/></g>
-<circle class="nd" cx="150" cy="30" r="7"/><circle class="nd" cx="85" cy="100" r="7"/><circle class="nd" cx="215" cy="100" r="7"/><circle class="lf" cx="35" cy="175" r="9"/><circle class="lf" cx="85" cy="175" r="9"/><circle class="lf" cx="135" cy="175" r="9"/><circle class="lf" cx="190" cy="175" r="9"/><circle class="lf" cx="255" cy="175" r="9"/>
+<svg viewBox="0 0 300 210" role="img" aria-label="A tree: one point at the top, two below it, and four at the bottom, each joined to just one point above.">
+<g class="ln"><line x1="150" y1="30" x2="85" y2="100"/><line x1="150" y1="30" x2="215" y2="100"/><line x1="85" y1="100" x2="45" y2="175"/><line x1="85" y1="100" x2="125" y2="175"/><line x1="215" y1="100" x2="175" y2="175"/><line x1="215" y1="100" x2="255" y2="175"/></g>
+<circle class="nd" cx="150" cy="30" r="8"/><circle class="nd" cx="85" cy="100" r="8"/><circle class="nd" cx="215" cy="100" r="8"/><circle class="nd" cx="45" cy="175" r="8"/><circle class="nd" cx="125" cy="175" r="8"/><circle class="nd" cx="175" cy="175" r="8"/><circle class="nd" cx="255" cy="175" r="8"/>
 </svg>
-<figcaption class="rch-label">A tree: each part sits inside one larger part</figcaption>
-</figure>
-<figure>
-<svg viewBox="0 0 300 210" role="img" aria-label="The same nodes, with a third node in the middle row. Two of the bottom nodes are now joined to two nodes above, so the groups overlap.">
-<g class="ln"><line x1="150" y1="30" x2="85" y2="100"/><line x1="150" y1="30" x2="215" y2="100"/><line x1="150" y1="30" x2="150" y2="100"/><line x1="85" y1="100" x2="35" y2="175"/><line x1="85" y1="100" x2="85" y2="175"/><line x1="85" y1="100" x2="135" y2="175"/><line x1="215" y1="100" x2="190" y2="175"/><line x1="215" y1="100" x2="255" y2="175"/><line x1="150" y1="100" x2="135" y2="175"/><line x1="150" y1="100" x2="190" y2="175"/></g>
-<circle class="nd" cx="150" cy="30" r="7"/><circle class="nd" cx="85" cy="100" r="7"/><circle class="nd" cx="215" cy="100" r="7"/><circle class="nd" cx="150" cy="100" r="7"/><circle class="lf" cx="35" cy="175" r="9"/><circle class="lf" cx="85" cy="175" r="9"/><circle class="sh" cx="135" cy="175" r="9"/><circle class="sh" cx="190" cy="175" r="9"/><circle class="lf" cx="255" cy="175" r="9"/>
-</svg>
-<figcaption class="rch-label">Overlapping: some parts sit in two at once</figcaption>
-</figure>
+</div>
 </div>
 <div class="rch-story-text">
-<p class="rch-label">1965 · Christopher Alexander</p>
-<h3 class="rch-h3">A city is not a tree: where branches touch</h3>
-<p class="rch-body">In a famous essay, the architect Christopher Alexander showed that planned towns are often laid out as trees, where each part belongs to just one larger part. Living cities are richer: their parts overlap, like a street corner where people wait for the lights and glance at the newspapers on the rack.</p>
-<p class="rch-body">Thinking is like that too. A tree is the clearest place to start, as long as it can also show where two branches touch. (Drawn after his diagrams.)</p>
+<p class="rch-label">1 · A tree</p>
+<h3 class="rch-h3">Every branch has one parent</h3>
+<p class="rch-body">Each idea hangs from exactly one idea above it. That makes a tree easy to read: you can see a question whole, and where each part fits.</p>
+<p class="rch-body">Mathematicians call this shape a <a href="https://en.wikipedia.org/wiki/Tree_(graph_theory)">tree</a>. It is the shape the trees on this site start from.</p>
+</div>
+</div>
+<div class="rch-story-item rch-story-split rch-story-flip rch-story-step">
+<div class="rch-story-pic">
+<div class="rch-story-diagram">
+<svg viewBox="0 0 300 210" role="img" aria-label="The same tree, with two new lines: two of the bottom points are now joined to both points above, so they are shared between the branches.">
+<g class="ln"><line x1="150" y1="30" x2="85" y2="100"/><line x1="150" y1="30" x2="215" y2="100"/><line x1="85" y1="100" x2="45" y2="175"/><line x1="85" y1="100" x2="125" y2="175"/><line x1="215" y1="100" x2="175" y2="175"/><line x1="215" y1="100" x2="255" y2="175"/></g>
+<g class="ln ln-new"><line x1="85" y1="100" x2="175" y2="175"/><line x1="215" y1="100" x2="125" y2="175"/></g>
+<circle class="nd" cx="150" cy="30" r="8"/><circle class="nd" cx="85" cy="100" r="8"/><circle class="nd" cx="215" cy="100" r="8"/><circle class="nd" cx="45" cy="175" r="8"/><circle class="lf" cx="125" cy="175" r="9"/><circle class="lf" cx="175" cy="175" r="9"/><circle class="nd" cx="255" cy="175" r="8"/>
+</svg>
+</div>
+</div>
+<div class="rch-story-text">
+<p class="rch-label">2 · 1965 · Christopher Alexander</p>
+<h3 class="rch-h3">Branches that meet</h3>
+<p class="rch-body">Often one idea rests on two others, so a part is shared between branches. In his essay “A City is Not a Tree”, the architect Christopher Alexander showed that living cities work like this: their parts overlap, like a street corner where people wait for the lights and glance at the newspapers on the rack.</p>
+<p class="rch-body">Mathematicians call this a <a href="https://en.wikipedia.org/wiki/Directed_acyclic_graph">directed acyclic graph</a>: arrows that join and share, but never loop back.</p>
+</div>
+</div>
+<div class="rch-story-item rch-story-split rch-story-step">
+<div class="rch-story-pic">
+<div class="rch-story-diagram">
+<svg viewBox="0 0 300 210" role="img" aria-label="The same points again, now with two curved arrows coming back round: one from a bottom point up to the top, and one from a bottom point back to the point above it, so the drawing has loops.">
+<defs><marker id="rcs-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<g class="ln"><line x1="150" y1="30" x2="85" y2="100"/><line x1="150" y1="30" x2="215" y2="100"/><line x1="85" y1="100" x2="45" y2="175"/><line x1="85" y1="100" x2="125" y2="175"/><line x1="215" y1="100" x2="175" y2="175"/><line x1="215" y1="100" x2="255" y2="175"/><line x1="85" y1="100" x2="175" y2="175"/><line x1="215" y1="100" x2="125" y2="175"/></g>
+<g class="lp"><path d="M262,168 C298,130 292,44 162,27" marker-end="url(#rcs-arrow)"/><path d="M38,168 C4,140 18,96 72,98" marker-end="url(#rcs-arrow)"/></g>
+<circle class="nd" cx="150" cy="30" r="8"/><circle class="nd" cx="85" cy="100" r="8"/><circle class="nd" cx="215" cy="100" r="8"/><circle class="sh" cx="45" cy="175" r="9"/><circle class="lf" cx="125" cy="175" r="9"/><circle class="lf" cx="175" cy="175" r="9"/><circle class="sh" cx="255" cy="175" r="9"/>
+</svg>
+</div>
+</div>
+<div class="rch-story-text">
+<p class="rch-label">3 · An ecosystem of thought</p>
+<h3 class="rch-h3">Thought is more than a tree, just as a city is</h3>
+<p class="rch-body">Real thinking loops back. A conclusion changes what we look for, and that changes what we find.</p>
+<p class="rch-body">Like a city, thought loops back upon itself. It reflects, and it evolves.</p>
 </div>
 </div>
 <div class="rch-story-item rch-story-now">
 <div class="rch-story-text">
 <p class="rch-label">Today · you and an AI</p>
-<h3 class="rch-h3">Now anyone can grow one</h3>
-<p class="rch-body">Trees like these took a great artist, a scholar or a lot of time. Now an AI can draft a first tree of your question in seconds, and keep it up to date as you go. You do the thinking and decide how the tree grows; the AI does the bookkeeping.</p>
+<h3 class="rch-h3">Start with a tree</h3>
+<p class="rch-body">Trees like these took a great artist, a scholar or a lot of time. Now an AI can draft a first tree of your question in seconds, and keep it up to date as you go. You do the thinking and decide how it grows; the AI does the bookkeeping.</p>
 </div>
 <div class="rch-tree">
 <div class="q">How do we make more sales next quarter?</div>
@@ -254,6 +281,7 @@ created: 2026-12-06
 <div>└─ What's in the way? <b class="o">○</b></div>
 </div>
 <p class="rch-label"><b class="d">◆</b> views differ · ○ still open</p>
+<p class="rch-story-last">We start with trees because they are the easiest way to see a question whole. The thinking itself is an ecosystem.</p>
 </div>
 <p class="rch-cta rch-story-cta"><a class="rch-go" href="/">See how it works</a> <span><a href="/skills">or get the skills</a></span></p>
 <div class="rch-story-credits">
@@ -269,8 +297,8 @@ created: 2026-12-06
 <li>Hilma af Klint, <i>Tree of Knowledge, No. 1</i>, 1913–15. Hilma af Klint Foundation; photographed at Glenstone. Via Wikimedia Commons.</li>
 <li>Paul Klee, <i>Hauptweg und Nebenwege</i>, 1929. Museum Ludwig, Cologne. Detail; photo Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons.</li>
 <li>Charles Gaines, <i>Working Drawings for Numbers and Trees #5</i>, 1989–90. Whitney Museum of American Art, gift of Laurie Tisch. © Charles Gaines; reproduced for discussion.</li>
-<li>Book covers: Kaoru Ishikawa, <i>What Is Total Quality Control? The Japanese Way</i> (Prentice-Hall); Barbara Minto, <i>The Pyramid Principle</i> (FT Prentice Hall); Eliyahu M. Goldratt and Jeff Cox, <i>The Goal</i> (North River Press). Via Open Library; reproduced for discussion.</li>
-<li>Diagrams drawn for this page after Christopher Alexander, “A City is Not a Tree”, <i>Architectural Forum</i>, 1965.</li>
+<li>Portraits of Kaoru Ishikawa (via toolshero), Barbara Minto (via toolshero) and Eli Goldratt (© Goldratt Research Labs), as on the home page; reproduced for discussion.</li>
+<li>Diagrams drawn for this page; the middle one after Christopher Alexander, “A City is Not a Tree”, <i>Architectural Forum</i>, 1965.</li>
 </ol>
 </div>
 </div>
