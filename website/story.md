@@ -63,7 +63,7 @@ created: 2026-12-06
 <h3 class="rch-h3">“I think”</h3>
 <p class="rch-body">In 1837, the year after he came home from the voyage of the Beagle, Darwin kept a small private notebook on how one kind of living thing might change into another. It was written for no one but himself.</p>
 <p class="rch-body">On page 36 he wrote two words, “I think”, and then, instead of finishing the sentence, he drew. A line rises from a point marked 1 and splits, and splits again, into a tree of living things that all share one start.</p>
-<p class="rch-body">He was not illustrating an idea he already had. He was using the tree to find it.</p>
+<p class="rch-body">It is not a finished chart for others to read. It is a thought being worked out on the page.</p>
 </div>
 </div>
 <div class="rch-story-item rch-story-split rch-story-zoom">
@@ -89,7 +89,7 @@ created: 2026-12-06
 </div>
 </div>
 <div class="rch-story-item rch-story-split rch-story-flip rch-story-zoom">
-<div class="rch-story-pic"><img src="/images/story/humboldt-slope.jpg" width="1200" height="857" alt="Close up of the mountain’s right slope, covered in the hand-engraved Latin names of plants, some running at an angle to mark the bands where groups of plants grow." loading="lazy" /></div>
+<div class="rch-story-pic"><img src="/images/story/humboldt-slope.jpg" width="1200" height="873" alt="Close up of the mountain’s right slope, covered in the hand-engraved Latin names of plants, some running at an angle to mark the bands where groups of plants grow." loading="lazy" /></div>
 <div class="rch-story-text">
 <p class="rch-label">Close up · the slope</p>
 <h3 class="rch-h3">The mountain is written on</h3>
