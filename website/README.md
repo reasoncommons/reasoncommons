@@ -19,6 +19,7 @@ created: 2026-06-06
 <p class="rch-label">Trees of thought</p>
 <h2 class="rch-h2">A tree is one of the oldest pictures of thought: one trunk, many branches, everything connected.</h2>
 <img src="/images/home/cohoon-tree-of-life.jpg" width="1138" height="698" alt="A painted tree with green leaves and round red and green fruit: Hannah Cohoon's Tree of Life, 1854." />
+<p class="rch-links"><a href="/story">The story of trees of thought, in pictures →</a></p>
 </div>
 <div class="rch-section" id="how">
 <p class="rch-label">Where it comes from</p>
@@ -219,7 +220,7 @@ I want to think through: (your question, however rough).
 <div>
 <p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="/ltp">Read the Guide</a>.</p>
 <p>Made by Rufus Pollock and David Joseph. <a href="/about">About</a>.</p>
-<p class="rch-footnav"><a href="/motivation">The long version</a> <a href="/glossary">Glossary</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Explainers</a> <a href="/tree-render">Tree render</a></p>
+<p class="rch-footnav"><a href="/motivation">The long version</a> <a href="/glossary">Glossary</a> <a href="/story">Trees of thought, in pictures</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Explainers</a> <a href="/tree-render">Tree render</a></p>
 </div>
 <div>
 <p>Occasional updates, monthly at most.</p>
