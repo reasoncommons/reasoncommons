@@ -851,3 +851,24 @@ a.rc-card:hover {
   .rch-story-pic-narrow img { max-width: 100%; }
   .rch-story-split-wide.rch-story-flip { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Home: example switcher (CSS only; radios at the top of .rch-ex) */
+.rch-ex > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.rch-tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0 4px; }
+.rch-tabs .rch-label { margin: 0 6px 0 0; }
+.rch-tabs label { cursor: pointer; font-family: var(--rch-mono); font-size: 13px; padding: 6px 12px; border: 1px solid var(--rch-rule); background: var(--rch-paper-2); color: var(--rch-muted); }
+.rch-tabs label:hover { color: inherit; }
+/* No `checked` attribute: React would lock it. Sales shows until another tab is picked. */
+.rch-tabs label[for="ex-sales"],
+#ex-energy:checked ~ .rch-section label[for="ex-energy"],
+#ex-ai:checked ~ .rch-section label[for="ex-ai"] { color: inherit; border-color: currentColor; }
+#ex-energy:checked ~ .rch-section label[for="ex-sales"],
+#ex-ai:checked ~ .rch-section label[for="ex-sales"] { color: var(--rch-muted); border-color: var(--rch-rule); }
+#ex-sales:focus-visible ~ .rch-section label[for="ex-sales"],
+#ex-energy:focus-visible ~ .rch-section label[for="ex-energy"],
+#ex-ai:focus-visible ~ .rch-section label[for="ex-ai"] { outline: 2px solid var(--rch-differ); outline-offset: 2px; }
+.rch-ex .ex-energy, .rch-ex .ex-ai { display: none; }
+#ex-energy:checked ~ .rch-section .ex-sales, #ex-ai:checked ~ .rch-section .ex-sales { display: none; }
+#ex-energy:checked ~ .rch-section .ex-energy, #ex-ai:checked ~ .rch-section .ex-ai { display: block; }
+.rch-ex-v > .rch-label { margin: 0 0 8px; }
+.rch-tree .i2 { padding-left: 6ch; }

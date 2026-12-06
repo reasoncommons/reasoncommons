@@ -18,13 +18,13 @@ showSidebar: false
 <p class="rch-down"><a class="rch-go" href="#try">Try it now</a> <a href="#install">Install</a></p>
 <div class="rc2-section" id="get">
 <h2 class="rch-h2">Say it, however rough. Get a tree back.</h2>
-<div class="rch-say"><p>“I keep going round on this. Could we really do the same work in four days?”</p></div>
+<div class="rch-say"><p>“Sales are flat. Marketing says nobody’s heard of us; product says people try it and leave.”</p></div>
 <div class="rch-tree">
-<div class="q">Should we move to a four-day week?</div>
-<div>├─ Would the work still get done? <span class="d">◆ we differ</span></div>
-<div>├─ What would it cost us?</div>
-<div>├─ What would people do with the day?</div>
-<div>└─ How would we know it worked? <span class="o">○ open</span></div>
+<div class="q">How do we get more sales next quarter?</div>
+<div>├─ More marketing: do enough people hear of us? <span class="d">◆ we differ</span></div>
+<div>├─ Fix the product: do the people who try it stay? <span class="d">◆ we differ</span></div>
+<div>├─ Sell more to customers we have?</div>
+<div>└─ What can we afford to do first? <span class="o">○ open</span></div>
 </div>
 <p class="rch-body">Your AI lays out what the question depends on, and asks you one thing at a time. You see where people agree, where they differ and what is still open.</p>
 </div>

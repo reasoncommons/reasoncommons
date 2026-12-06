@@ -252,6 +252,8 @@ Reserve. Charming, but too slight next to business and social change.
 
 ## 4. Change list for the site and the explainer
 
+Done 6 Dec 2026 in this session (the site session had finished): the home page has a three-tab, CSS-only switcher ("A team goal" sales, "A cause you care about" clean energy, "A big question" with "What should we do about AI?"); the radios carry no `checked` attribute, because the site's React layer locks it, so sales shows by CSS until another tab is picked. The "Who it's for" tiles became the smartphone, quitting your job and the factory. The skills page uses the sales story. The explainer stays as it is (Rufus). The list below is kept as the record of what was planned.
+
 For the site session and the explainers track (a bead filed for each). Not done here: this track does not edit `website/`.
 
 ### Home page (`website/README.md`)
