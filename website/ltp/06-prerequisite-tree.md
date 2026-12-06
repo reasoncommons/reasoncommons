@@ -16,7 +16,8 @@ Knowing what you want to change is not the same as knowing where to start. The P
 Read this one from the bottom up, starting at step 1. Each step makes the one above it possible. Under each is the obstacle it gets past.
 
 ```text
-   Grow through depth (the way out)
+   Invite people broadly into small,
+   protected groups (the way out)
    ▲
 7  A library of practices others can adapt
    past: practices stay in people's heads,
@@ -54,7 +55,7 @@ The steps are what the method calls *intermediate objectives*; the obstacles are
 
 ## Constraint and first step are different things
 
-Notice that the likely root cause from the [Current Reality Tree](/ltp/03-current-reality-tree), nothing leading people from first contact to practice, is not the first step here. That is not a contradiction. The main constraint is what limits the group most. The first step is what has to happen before you can work on it well. Here, building a path in before checking the plan would mean acting on a guess.
+Notice that the likely root cause from the [Current Reality Tree](/ltp/03-current-reality-tree), no clear path in, is not the first step here. That is not a contradiction. The main constraint is what limits the group most. The first step is what has to happen before you can work on it well. Here, building a path in before checking the plan would mean acting on a guess.
 
 ## What to check
 

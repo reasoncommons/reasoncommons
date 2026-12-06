@@ -16,28 +16,29 @@ Most groups can list their problems. The harder part is seeing how the problems 
 ```text
 Busy, but little lasting change
 ├─ because others admire the work
-│  but do not repeat it
-│  └─ because small practice groups
-│     stay fragile
-│     └─ because few people keep practising
-│        ├─ (and so organisers carry
-│        │   too much and burn out)
-│        └─ because newcomers don't know
-│           the next step
-│           └─ because nothing leads from
-│              first contact to practice
+│  but don't repeat it
+│  └─ because small groups stay fragile
+│     └─ because few keep practising
+│        └─ because newcomers don't
+│           know the next step
+│           └─ because there is no
+│              clear path in
 │              ← the likely root cause
-└─ because nobody has agreed what
-   counts as progress
-   └─ because there is no agreed way
-      to check and revise the plan
+├─ because nobody has agreed what
+│  counts as progress
+│  └─ because there is no agreed way
+│     to check and revise the plan
+└─ because there is no regular rhythm
+   of trying, looking and learning
 ```
+
+One more effect hangs off the middle: because few people keep practising, the organisers carry too much and risk burning out.
 
 ## How to read it
 
-Read from the top down as "this happens because of that", or from the bottom up as "if this, then that". If nothing leads people from first contact to practice, then newcomers don't know the next step. If they don't know the next step, fewer keep practising. If few keep practising, small groups are hard to form and stay fragile. If the groups stay fragile, there is little for anyone else to copy.
+Read from the top down as "this happens because of that", or from the bottom up as "if this, then that". If there is no clear path in, nothing leading people from first contact to practice, then newcomers don't know the next step. If they don't know the next step, fewer keep practising. If few keep practising, small groups are hard to form and stay fragile. If the groups stay fragile, there is little for anyone else to copy.
 
-The lines at the top are the problems people can see; the method calls them *undesirable effects*. The lines at the bottom, with nothing beneath them, are candidate *root causes*. The one marked is the documents' best guess at the group's main constraint: the one thing that, for now, limits everything else.
+The problems people can see run down the tree; the method calls them *undesirable effects*. The lines with nothing beneath them are candidate *root causes*. The one marked is the documents' best guess at the group's main constraint: the one thing that, for now, limits everything else.
 
 Each arrow rests on an assumption. For example, "newcomers don't know the next step, so fewer keep practising" assumes that a missing next step is a real reason people drift away, and not, say, that they were never that interested.
 

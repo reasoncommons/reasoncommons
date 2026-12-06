@@ -40,7 +40,7 @@ The documents are careful to say these changes *help*; they do not claim the cha
 
 ## Side effects, and how to trim them
 
-The most useful part of this tree is often the branches that go wrong. The method calls them *negative branches*. Here are the main ones, each with its trim:
+The most useful part of this tree is often the branches that go wrong. The method calls them *negative branches*. Here are the main ones, each with a *trim*, an addition that heads the problem off:
 
 ```text
 Counting progress

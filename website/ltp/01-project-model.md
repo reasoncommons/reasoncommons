@@ -3,7 +3,7 @@ title: The example, start to finish
 description: One real group's thinking, laid out with the method from goal to first step. The rest of the guide walks through it one tree at a time.
 ---
 
-The chapters that follow use one example all the way through, so you can see how each tree builds on the one before. It is a real one: the [Second Renaissance](/explainers/second-renaissance-plain/), a small movement whose members want to help bring about a wiser, healthier civilisation. Members had already written five documents setting out its goal, its problems and its proposed changes using the method. We brought them together into one picture and filled the one gap they left: the step from strategy to action.
+The chapters that follow use one example all the way through, so you can see how each tree builds on the one before. It is a real one: the [Second Renaissance](/explainers/second-renaissance-plain/), a small movement whose members want to help bring about a wiser, healthier civilisation. Members had already written five documents setting out its goal, its problems and its proposed changes using the method. We brought them together into one set of trees and filled the one gap they left: the step from strategy to action.
 
 ## The question the whole thing answers
 
@@ -20,11 +20,12 @@ Outside are things that matter but that the group does not control: the state of
 ```text
 Goal      Help bring about a wiser, healthier civilisation
 Problem   Interest rarely turns into lasting practice
-Likely    Nothing leads people from first contact,
-root      through practice, to running groups themselves
+Likely    No clear path in: nothing leads people
+root      from first contact to practice and on
+          to running groups
 Conflict  Be seen widely, or go deep? It seems we must choose
 Way out   A broad invitation into small, protected groups
-First     Check the picture together before building on it
+First     Check the plan together before building on it
 step
 ```
 
@@ -32,7 +33,7 @@ Each line is one chapter. The goal comes from the [Goal Tree](/ltp/02-goal-tree)
 
 ## How sure is any of this?
 
-Not very, yet, and the trees say so. The five documents are careful thinking by members of the group, not records of what has actually happened. Nobody has yet checked, with the wider group, that the problems are real, that the causes are right, or that people accept the goal as written. So everything here is a draft to be tested. That is why the first step the method recommends is not to build anything but to check the picture together. [Chapter 9](/ltp/09-assumptions-and-questions) lists what it takes for granted, and the [appendix](/ltp/00-coverage-and-evidence) says where each part came from.
+Not very, yet, and the trees say so. The five documents are careful thinking by members of the group, not records of what has actually happened. Nobody has yet checked, with the wider group, that the problems are real, that the causes are right, or that people accept the goal as written. So everything here is a draft to be tested. That is why the first step the method recommends is not to build anything but to check the plan together. [Chapter 9](/ltp/09-assumptions-and-questions) lists what it takes for granted, and the [appendix](/ltp/00-coverage-and-evidence) says where each part came from.
 
 This is how the method is meant to work. A tree is not a verdict. It is a way of putting your reasoning where other people can see it, question it and improve it.
 

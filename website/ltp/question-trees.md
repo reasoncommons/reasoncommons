@@ -19,7 +19,7 @@ These three sentences take longer to agree than you might expect, and that is th
 
 ## Then break the question down
 
-Put the question at the top and split it into the smaller questions you would need to answer to answer it. Then split those.
+Put the question at the top and split it into the smaller questions you would need to answer to answer it. Then split those. Here is one for a different question, a shop asking why its profits fell:
 
 ```text
 Why did we make less money this year?

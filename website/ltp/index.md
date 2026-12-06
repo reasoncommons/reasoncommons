@@ -58,11 +58,11 @@ showSidebar: false
 <div>│  ├─ A clear path from first contact to practice</div>
 <div>│  └─ People can go deeper in the practices</div>
 <div>├─ The group learns and changes course from evidence</div>
-<div>│  ├─ We can tell progress from mere activity</div>
-<div>│  └─ The shared maps stay open to challenge</div>
+<div>│  ├─ We can tell real progress from mere activity</div>
+<div>│  └─ The shared plan stays open to challenge</div>
 <div>└─ What works takes root in small groups and spreads</div>
 <div>   ├─ Contributors can grow into stewards</div>
-<div>   └─ Practice groups are supported and look outward</div>
+<div>   └─ Small practice groups are supported and look outward</div>
 </div>
 <p class="rch-links"><a href="/ltp/02-goal-tree">Read the Goal Tree chapter →</a></p>
 </div>

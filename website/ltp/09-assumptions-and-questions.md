@@ -12,7 +12,7 @@ Every arrow in a tree rests on an assumption. Writing the assumptions down is wh
 | The documents describe how the group means to work | Otherwise the goal is only an illustration |
 | The problems listed are happening now | Otherwise the Current Reality Tree is a list of risks, not a description |
 | Getting noticed is not the main problem | If it is, the first trials should be about reach |
-| People drift away mainly because there is no clear path in | This is what makes it the likely root cause |
+| People drift away mainly because there is no clear path in | This is what makes the missing path the likely root cause |
 | The plan needs the group's trust before progress can be measured | This is why checking the plan comes first |
 | Reach and depth can't happen together | If false, the conflict goes away |
 | Measuring with numbers and stories helps without becoming the goal | Guards against chasing the number |

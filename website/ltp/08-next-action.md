@@ -9,9 +9,9 @@ description: All the trees come down to one action to take first. This chapter s
 
 ## Why this comes first
 
-The documents say themselves that their problems and causes are a draft to be checked against what people have actually seen. Their own order of steps puts "decide how the trees get updated" and "check them well enough to use for now" before anything else.
+The documents say themselves that their problems and causes are a draft to be checked against what people have actually seen. Their own order of steps puts deciding how the trees get updated, and checking them well enough to use for now, before measuring progress or building the path in.
 
-Building a full path in for newcomers now would treat the likely root cause as certain. The review is the smallest safe step that can tell whether the picture is right, or whether something else is really holding the group back.
+Building a full path in now would treat the likely root cause as certain. The review is the smallest safe step that can tell whether the picture is right, or whether something else is really holding the group back.
 
 ## What it gets past
 

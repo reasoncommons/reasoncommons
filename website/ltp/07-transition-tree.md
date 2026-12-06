@@ -47,7 +47,7 @@ The first four milestones from the [Prerequisite Tree](/ltp/06-prerequisite-tree
 
 ## How to read it
 
-Each block reads: we need this; so we do this; then we expect to see this; which gives us that milestone. The *do* is the action. The *see* is the immediate effect, something you could check without arguing about it. The *gives* links back to the plan.
+Each block reads: do this; expect to see this; which gives us, or tests, that milestone. The *do* is the action. The *see* is the immediate effect, something you could check without arguing about it. The *gives* links back to the plan.
 
 The actions come in order. The second depends on the first: there is no point agreeing a measure for a plan nobody has checked. If the first review disputes the goal or the main cause, the later actions should change.
 

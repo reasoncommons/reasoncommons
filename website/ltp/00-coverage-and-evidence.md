@@ -5,7 +5,7 @@ description: What was read to build the example, what each part rests on, and wh
 
 ## What was read
 
-The example rests on five documents written by members of the Second Renaissance, each setting out one or more of the trees: a Goal Tree, a Current Reality Tree, conflict diagrams, a Future Reality Tree and a Prerequisite Tree, about 2,500 lines in all. We read them in full and brought them together into one model, in which each statement and each link appears once and can be traced back to where it came from. The documents stopped short of a Transition Tree, so we drafted one from the rest.
+The example rests on five documents written by members of the Second Renaissance, each setting out one or more of the trees: a Goal Tree, a Current Reality Tree, conflict diagrams, a Future Reality Tree and a Prerequisite Tree, about 2,500 lines in all. We read them in full and brought them together into one model (the set of trees the guide walks through), in which each statement and each link appears once and can be traced back to where it came from. The documents stopped short of a Transition Tree, so we drafted one from the rest.
 
 We did not read the papers the documents mention but did not include, and we did not use any other material as evidence about the group.
 
@@ -13,7 +13,7 @@ We did not read the papers the documents mention but did not include, and we did
 
 | Part of the example | Where it comes from |
 |---|---|
-| The goal and its success factors | The group's Goal Tree, which names the goal and eight success factors |
+| The goal and its success factors | The group's Goal Tree, which names the goal and eight success factors; we grouped them into three for the example |
 | What the group can change | The Current Reality Tree's opening section |
 | The problems | The Current Reality Tree, which lists fifteen; the example uses six |
 | The causes | The Current Reality Tree, which lists six candidate root causes |

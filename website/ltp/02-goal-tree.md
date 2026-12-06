@@ -33,6 +33,8 @@ Read each line as "in order to have the line above, we need this". In order to h
 
 The three branches just under the goal are the things that must all hold. The method calls them *critical success factors*; the lines under them are *necessary conditions*. Each is needed, but none is enough on its own.
 
+*Stewards*, here and later, are people who look after part of the work and answer to the group for it.
+
 A quick way to check the three branches is to imagine one missing. If people changed how they live but the group never learned, it would repeat its mistakes. If the group learned but nobody practised, it would produce analysis, not change. If both happened but nothing spread, the change would stay in one place.
 
 ## What to check
