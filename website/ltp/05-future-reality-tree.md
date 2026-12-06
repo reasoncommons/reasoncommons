@@ -1,107 +1,71 @@
-# Future Reality Tree
+---
+title: The Future Reality Tree
+description: If we make this change, does it lead where we want, and what new problems might it cause? This tree tests an idea before you commit to it.
+---
 
-## Purpose
+## What it is for
 
-Test whether the proposed operating-system injections could turn resonance into durable adoption and identify consequences that must be trimmed.
+An idea that dissolves a conflict still has to be tested. The Future Reality Tree takes the proposed changes and follows them forward: if we do this, then what happens? Does the chain really reach the goal? It also looks for side effects, the new problems a change might cause, and adds what is needed to head them off. Better to find a flaw on paper than after months of work.
 
-## Entities
+## The question it answers
 
-**Injections**
+*If we make this change, will it get us where we want to go, and what could go wrong?*
 
-- INJ-0 — Govern the trees with stewardship and revision.
-- INJ-1 — Build reach around protected practice pockets.
-- INJ-2 — Define mixed-method durable-adoption throughput.
-- INJ-3 — Build a transparent, consent-based staged conversion architecture.
-- INJ-4 — Install a practice-action-learning and constraint-review cadence.
-- INJ-5 — Create graduated stewardship.
-- INJ-6 — Build dense, outward-facing pocket/sangha containers.
-- INJ-7 — Create a maturity-rated, adaptable replication library.
-
-**Desirable effects**
-
-- DE-1 — Transformation is distinguished from visible activity.
-- DE-2 — More people sustain embodied practice.
-- DE-3 — Leadership capacity grows.
-- DE-4 — Stable outward-facing pockets form.
-- DE-5 — Mature practices become independently reproducible.
-- DE-6 — Verified durable adoption increases.
-
-## Logical connections
+## The example
 
 ```text
-INJ-0 + INJ-2 + INJ-4 → DE-1
-INJ-3                  → DE-2
-INJ-5                  → DE-3
-INJ-6                  → DE-4
-INJ-7                  → DE-5
-
-DE-1 → DE-2 → DE-3 → DE-4 → DE-5 → DE-6 → G-1
+If we…                          then…
+agree a way to keep the plan   ┐
+  open to change               │
+agree what counts as progress  ├─ real progress is told
+meet regularly to try, look    │  apart from busyness
+  and learn                    ┘
+offer a clear, no-pressure     ── more people keep
+  next step                       practising
+let contributors grow into     ── more people can lead
+  stewards
+support small groups that      ── steady groups form
+  look outward
+write up what works, saying    ── others can repeat it
+  how proven it is
+            all together ── lasting change grows
+                         ── towards the goal
 ```
 
-The chain is contributory, not claimed sufficient. Each arrow depends on explicit assumptions in `ltp-model.yaml`.
+## How to read it
 
-## Evidence
+Read each line as "if we do this, then that follows". The changes on the left are what the method calls *injections*: things that are not true now and that the group would make true. The results on the right are the *desirable effects*, the opposites of the problems in the [Current Reality Tree](/ltp/03-current-reality-tree). The results build on each other: when progress can be told from busyness, it is easier to see what helps people keep practising; more practitioners mean more people who can lead; and so on up to the goal.
 
-EVD-7–EVD-11 provide the injections, intended effects, and negative branches.
+The documents are careful to say these changes *help*; they do not claim the changes are enough on their own.
 
-## Assumptions
+## Side effects, and how to trim them
 
-ASM-20–ASM-26. The decisive uncertainties are whether pathway design changes practice entry, whether apprenticeship distributes quality leadership, and whether pockets generate portable learning.
-
-## Negative-branch analysis
-
-### NBR-1 — Metrics become reductive
+The most useful part of this tree is often the branches that go wrong. The method calls them *negative branches*. Here are the main ones, each with a *trim*, an addition that heads the problem off:
 
 ```text
-INJ-2 → counted adoption events dominate attention
-→ subtle inner and relational change is neglected
+Counting progress
+└─ people chase what can be counted
+   └─ quiet, inner change gets missed
+   trim: stories and peer judgement
+         alongside the numbers
+A clear path in
+└─ people feel recruited, like a sales funnel
+   └─ trust falls
+   trim: free choice at each step,
+         easy to pause or leave
 ```
 
-Trim: mixed quantitative and qualitative evidence, peer discernment, stories, and periodic wisdom review. Treat the metric as a decision aid, not the goal.
+Others the documents name: roles can turn into status (trim: roles are about responsibility, not worth); close groups can turn inward (trim: service beyond the group); copying can spread shallow versions (trim: say how proven each practice is, and how to adapt it).
 
-### NBR-2 — Conversion becomes manipulative
+## What to check
 
-```text
-INJ-3 → people feel recruited or funneled
-→ trust falls
-```
+- Which of these changes are really needed, and which could wait?
+- Could keeping the plan open to change slow action without improving it?
+- What must never be traded away for progress: safety, consent, people's own choice?
+- Which effects could you see within a few months?
 
-Trim: informed choice at each stage, no-pressure invitations, explicit commitments and rights, easy pause/exit, and observation of declines as valid evidence.
+## With the skill
 
-### Additional preserved branches
+You propose a change. The AI follows it forward with you, step by step, and asks: what might go wrong here? Who might not like this? You decide which risks are real and how to trim them.
 
-- Layered participation can create status hierarchy. Trim with responsibility-not-worth norms and accountable criteria.
-- Dense pockets can become insular. Trim with outward service and sangha relationships.
-- Replication can scale shallow copies. Trim with maturity ratings and adaptation principles.
-
-## Confidence
-
-Medium. The logic is coherent and risk-aware, but no injection has implementation evidence in the supplied scope.
-
-## Open reservations
-
-- Which injection set is minimally sufficient?
-- Could model governance slow action without improving decisions?
-- What protected floors constrain throughput optimization?
-- Which effects are observable within one learning cycle?
-
-## Diagram
-
-```mermaid
-flowchart TB
-  I0["INJ-0 Governed model"] --> DE1["DE-1 Meaningful progress visible"]
-  I2["INJ-2 Mixed-method throughput"] --> DE1
-  I4["INJ-4 Learning cadence"] --> DE1
-  I3["INJ-3 Consent-based pathway"] --> DE2["DE-2 Sustained practitioners"]
-  I5["INJ-5 Stewardship"] --> DE3["DE-3 Leadership capacity"]
-  I6["INJ-6 Dense outward pockets"] --> DE4["DE-4 Stable pockets"]
-  I7["INJ-7 Maturity-rated library"] --> DE5["DE-5 Reproducible patterns"]
-  DE1 --> DE2 --> DE3 --> DE4 --> DE5 --> DE6["DE-6 Durable adoption increases"] --> G1["G-1"]
-  I2 -. may cause .-> N1["NBR-1 Reductive metrics"]
-  I3 -. may cause .-> N2["NBR-2 Manipulative funnel"]
-```
-
-## Cross-tree references
-
-INJ-0–INJ-7 address RC-0–RC-3 and the UDE chain. IO-1–IO-7 provide their prerequisites. ACT-1–ACT-4 begin testing the first four.
-
+**Next:** [The Prerequisite Tree: what has to happen first? →](/ltp/06-prerequisite-tree)

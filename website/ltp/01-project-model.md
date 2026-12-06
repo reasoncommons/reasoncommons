@@ -1,84 +1,44 @@
-# Second Renaissance project model
+---
+title: The example, start to finish
+description: One real group's thinking, laid out with the method from goal to first step. The rest of the guide walks through it one tree at a time.
+---
 
-## Purpose
+The chapters that follow use one example all the way through, so you can see how each tree builds on the one before. It is a real one: the [Second Renaissance](/explainers/second-renaissance-plain/), a small movement whose members want to help bring about a wiser, healthier civilisation. Members had already written five documents setting out its goal, its problems and its proposed changes using the method. We brought them together into one set of trees and filled the one gap they left: the step from strategy to action.
 
-Reconstruct the five supplied LTP documents as one evidence-backed causal model and complete the missing bridge from strategy to action.
+## The question the whole thing answers
 
-## System boundary
+A group like this is busy. People come to events, read, talk and say the ideas resonate. But does that turn into anything lasting: people who change how they live, small groups that keep going, practices that others can pick up and repeat? If not, why not, and what should the group do first?
 
-The modeled system is a Second Renaissance group, community, or initiative that can influence:
+## What is inside the picture, and what is outside
 
-- its strategic maps and decision rules;
-- public entry pathways;
-- recurring practices and participant roles;
-- facilitator development;
-- pocket and sangha containers;
-- documentation, replication, and review cadence.
+It helps to be clear about what the group can actually change. In this example that is its own plans and how it makes decisions; how newcomers find their way in; its regular practices and the roles people take; how it grows facilitators; its small practice groups; and how it writes up and reviews what it learns.
 
-Civilizational conditions, participant life circumstances, institutional incentives, and external shocks are relevant but not controlled by the group.
+Outside are things that matter but that the group does not control: the state of the wider world, people's own circumstances, how institutions behave and sudden shocks. The trees mention these where they bite, but do not pretend to steer them.
 
-## Candidate goals
-
-1. **G-1 — Co-initiate a conscious transformation toward a wiser, weller, regenerative civilization.** Strongest textual support; selected provisionally.
-2. **Increase verified durable adoption of Second Renaissance-aligned practices and social forms.** More measurable, but better treated as throughput serving G-1 rather than the goal itself.
-3. **Build a functioning Second Renaissance operating system.** Actionable within the group, but an intermediate system objective rather than the final outcome.
-
-## Provisional goal
-
-**G-1:** Co-initiate a conscious transformation toward a wiser, weller, regenerative civilization.
-
-Confidence is high that this is the documents’ intended goal, but it remains provisional as the group’s operating goal.
-
-## Behavioral model
-
-Candidate flow:
+## The picture in one view
 
 ```text
-public contact
-→ first practice
-→ recurring practice
-→ contribution
-→ facilitation/stewardship
-→ pocket and sangha
-→ documented mature pattern
-→ independent replication
-→ institutional adoption
+Goal      Help bring about a wiser, healthier civilisation
+Problem   Interest rarely turns into lasting practice
+Likely    No clear path in: nothing leads people
+root      from first contact to practice and on
+          to running groups
+Conflict  Be seen widely, or go deep? It seems we must choose
+Way out   A broad invitation into small, protected groups
+First     Check the plan together before building on it
+step
 ```
 
-At each transition, participants can accept, pause, decline, or exit. The FRT’s own negative-branch analysis makes consent, qualitative discernment, outward service, and maturity controls necessary parts of the flow.
+Each line is one chapter. The goal comes from the [Goal Tree](/ltp/02-goal-tree). The problem and its likely root come from the [Current Reality Tree](/ltp/03-current-reality-tree). The conflict and the way out come from the [Evaporating Cloud](/ltp/04-evaporating-clouds), which the [Future Reality Tree](/ltp/05-future-reality-tree) then tests. The [Prerequisite Tree](/ltp/06-prerequisite-tree) puts what has to happen in order, and the [Transition Tree](/ltp/07-transition-tree) turns the first of it into actions, ending in [one next step](/ltp/08-next-action).
 
-## Current constraint
+## How sure is any of this?
 
-**RC-1:** The group lacks a reliable architecture that converts interest into practice, contribution, pocket formation, and replication.
+Not very, yet, and the trees say so. The five documents are careful thinking by members of the group, not records of what has actually happened. Nobody has yet checked, with the wider group, that the problems are real, that the causes are right, or that people accept the goal as written. So everything here is a draft to be tested. That is why the first step the method recommends is not to build anything but to check the plan together. [Chapter 9](/ltp/09-assumptions-and-questions) lists what it takes for granted, and the [appendix](/ltp/00-coverage-and-evidence) says where each part came from.
 
-This is the strongest supplied hypothesis, not a confirmed bottleneck. Governance, trust, facilitator capacity, funding, or another cause could prove tighter after lived validation.
+This is how the method is meant to work. A tree is not a verdict. It is a way of putting your reasoning where other people can see it, question it and improve it.
 
-## Core problem
+## How to read the chapters
 
-The documents propose an extensive operating system but do not provide lived evidence that the named UDEs exist, the arrows hold, or the group accepts the goal and throughput definition. Consequently, acting on the model at full scale risks optimizing an elegant but unvalidated theory.
+Each chapter takes one tree and covers: what it is for, the question it answers, the example tree in short words, how to read it, and what to check. The trees here are shortened so they fit on a page; the [glossary](/glossary) explains any term you meet.
 
-## Core conflict
-
-The group appears to need both:
-
-- movement-like visibility and accessibility; and
-- laboratory-like depth, practice, and rigor.
-
-The hidden assumption is that these modes must compete rather than form stages of one system.
-
-## Direction of solution
-
-Use a broad invitation around protected, practice-based pockets; govern the model as a living commons; test each downstream transition in short learning cycles; and scale only mature patterns.
-
-## Reconciliation findings
-
-- The CRT already states a candidate throughput definition while naming absence of an accepted definition as a root cause. The distinction should be “authored candidate” versus “group-accepted operating definition.”
-- The CRT foregrounds conversion architecture as the constraint, while the PRT dependency chain places map governance and validation first. These are compatible if constraint and earliest prerequisite are kept distinct.
-- The FRT contains eight injections and strong negative-branch work, but no implementation evidence.
-- The PRT explicitly says a Transition Tree is next; none was supplied. This run adds one provisionally.
-- Repository planning says the dashboard was only verified on a toy fixture. This model provides a non-toy visualization but not substantive group validation.
-
-## Model authority
-
-`ltp/ltp-model.yaml` is authoritative for identifiers, evidence, causal links, view membership, current constraint, and recommended next action.
-
+**Next:** [The Goal Tree: what must hold for us to succeed? →](/ltp/02-goal-tree)

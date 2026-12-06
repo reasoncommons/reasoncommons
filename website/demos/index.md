@@ -5,7 +5,7 @@ description: Rough, unfinished, and illustrative pieces — the vision demo, pro
 
 # Demos & experiments
 
-Unpolished by design. These are here to show the idea in motion and to try things out, not as finished product. For the finished, readable work, see [the series](/explainers).
+Unpolished by design. These are here to show the idea in motion and to try things out, not as finished product. For the finished, readable introduction, see [the Guide](/ltp).
 
 ## Commons you can read
 

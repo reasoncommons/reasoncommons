@@ -11,7 +11,7 @@ We are building AI tooling to make this cheap enough to actually use. AI drafts 
 
 Underneath, the structure comes from the [Logical Thinking Process](/ltp), a forty-year-old method from the Theory of Constraints. It is how the work gets done, not something you need to learn first: we keep its rigour without requiring its vocabulary.
 
-There is no app to sign up for. There is [a skill](/skills) you can install in Claude Code or Codex today, [an explainer series](/explainers), and a live application to one movement's strategy. Enough to judge whether it is worth adopting, joining, or funding.
+There is no app to sign up for. There is [a skill](/skills) you can install in Claude Code or Codex today, [a guide to the method](/ltp), [a two-minute explainer](/in-two-minutes), and a live application to one movement's strategy. Enough to judge whether it is worth adopting, joining, or funding.
 
 ## Three strands
 
