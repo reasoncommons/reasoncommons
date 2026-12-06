@@ -872,3 +872,18 @@ a.rc-card:hover {
 #ex-energy:checked ~ .rch-section .ex-energy, #ex-ai:checked ~ .rch-section .ex-ai { display: block; }
 .rch-ex-v > .rch-label { margin: 0 0 8px; }
 .rch-tree .i2 { padding-left: 6ch; }
+
+/* Home hero: text left, small click-through to the intro video right; stacks on phones */
+.rch-hero-split { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.rch-hero-text { min-width: 0; }
+.rch-hero-video { display: grid; gap: 10px; text-decoration: none; color: inherit; }
+.rch-hero-video-pic { position: relative; display: block; }
+.rch-hero-video img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--rch-rule); }
+.rch-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 56px; border-radius: 50%; background: rgba(28, 28, 26, 0.82); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 20px; padding-left: 4px; }
+.rch-hero-video:hover .rch-play, .rch-hero-video:focus-visible .rch-play { background: var(--rch-differ); }
+.rch-hero-video:focus-visible { outline: 2px solid var(--rch-differ); outline-offset: 4px; }
+.rch-hero-video .rch-label { margin: 0; }
+@media (max-width: 760px) {
+  .rch-hero-split { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .rch-hero-video { max-width: 360px; }
+}
