@@ -31,6 +31,12 @@ showSidebar: false
 <li><a href="#skill">With your AI</a></li>
 <li><a href="#origins">Where it comes from</a></li>
 </ul>
+<p class="rch-label">Going deeper</p>
+<ul>
+<li><a href="/question-trees/opening">Writing the opening</a></li>
+<li><a href="/question-trees/answer-tree">Building the answer tree</a></li>
+<li><a href="/question-trees/defining-the-problem">Defining the problem</a></li>
+</ul>
 <p class="rch-label">Also in the Guide</p>
 <ul>
 <li><a href="/ltp">The Logical Thinking Process</a></li>
@@ -204,6 +210,12 @@ showSidebar: false
 <h2 class="rch-h2">Barbara Minto and the pyramid</h2>
 <p class="rch-body">The situation–complication–question opening and the answer-first tree come from Barbara Minto, who taught them at McKinsey from the 1960s and set them out in <i>The Pyramid Principle</i>. Issue trees, as consultants call question trees, grew up alongside her work in the same firms, to break down a client's problem and divide the work.</p>
 <p class="rch-body">The trees took practice and a trained team to build and keep up, so they stayed mostly in consulting firms and business schools. An AI that knows the method changes that.</p>
+<p class="rch-body">Three pages go deeper into her method, using our sales example:</p>
+<ul class="rc2-more">
+<li><a href="/question-trees/opening">Writing the opening</a>: what each of the three sentences must do, common shapes, and changing the order for tone.</li>
+<li><a href="/question-trees/answer-tree">Building the answer tree</a>: the three rules, groups and chains, order, and saying the point rather than the topic.</li>
+<li><a href="/question-trees/defining-the-problem">Defining the problem</a>: the problem as a gap, picturing it before gathering data, and questions you can settle.</li>
+</ul>
 <p class="rch-links"><a href="http://www.barbaraminto.com/">Barbara Minto's site →</a></p>
 </div>
 </div>
