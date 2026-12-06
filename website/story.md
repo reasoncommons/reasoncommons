@@ -26,15 +26,15 @@ created: 2026-12-06
 <p class="rch-body">The brackets are the branches. Follow any one of them and it splits again, down to single arts, sciences and crafts. You can see the whole at once, and find your own place in it.</p>
 </div>
 </div>
-<div class="rch-story-item">
-<img src="/images/story/encyclopedie-root.jpg" width="2046" height="184" alt="Close up of the top of the chart: the word Entendement, with one long bracket beneath it dividing into Mémoire, Raison and Imagination." loading="lazy" />
+<div class="rch-story-item rch-story-split rch-story-split-wide rch-story-flip">
+<div class="rch-story-pic"><img src="/images/story/encyclopedie-root.jpg" width="1600" height="341" alt="Close up of the top of the chart: the title Système figuré des connoissances humaines, the word Entendement, and one long bracket beneath it dividing into Mémoire, Raison and Imagination." loading="lazy" /></div>
 <div class="rch-story-text">
 <p class="rch-label">Close up · the root</p>
 <h3 class="rch-h3">One mind, three ways of knowing</h3>
 <p class="rch-body">At the top is <i>Entendement</i>, understanding. A single bracket splits it three ways: memory, which gives us history; reason, which gives us philosophy and science; and imagination, which gives us poetry and the arts. The idea came from Francis Bacon.</p>
 </div>
 </div>
-<div class="rch-story-item rch-story-split rch-story-flip rch-story-zoom">
+<div class="rch-story-item rch-story-split rch-story-zoom">
 <div class="rch-story-pic"><img src="/images/story/encyclopedie-logic.jpg" width="696" height="454" alt="Close up of the chart: the arts of thinking, remembering and communicating, each splitting into smaller branches such as judgement, reasoning, method, memory, writing and grammar." loading="lazy" /></div>
 <div class="rch-story-text">
 <p class="rch-label">Close up · under reason</p>
@@ -43,7 +43,7 @@ created: 2026-12-06
 <p class="rch-body">Even writing and printing have a place here, as aids to memory.</p>
 </div>
 </div>
-<div class="rch-story-item rch-story-split rch-story-zoom">
+<div class="rch-story-item rch-story-split rch-story-flip rch-story-zoom">
 <div class="rch-story-pic"><img src="/images/story/encyclopedie-imagination.jpg" width="552" height="423" alt="Close up of the chart: Imagination and Poésie, branching into narrative, dramatic and parable, then epic, madrigal, novel, tragedy, comedy and opera, with music, painting, sculpture, architecture and engraving beside them." loading="lazy" /></div>
 <div class="rch-story-text">
 <p class="rch-label">Close up · under imagination</p>
@@ -102,33 +102,23 @@ created: 2026-12-06
 <div class="rch-story-text">
 <p class="rch-label">Close up · the columns</p>
 <h3 class="rch-h3">Mont Blanc, Etna and the potato line</h3>
-<p class="rch-body">The columns either side line up with the heights on the mountain. One lists other peaks for comparison, from Chimborazo itself down past Mont Blanc and Etna.</p>
-<p class="rch-body">Others note thunder, hail and the crops people can grow: potatoes but no wheat above 3,300 metres, and higher still only grass, where llamas, sheep, cattle and goats graze.</p>
-</div>
-</div>
-<div class="rch-story-item rch-story-split rch-story-flip rch-story-zoom">
-<div class="rch-story-pic"><img src="/images/story/humboldt-volcano.jpg" width="1200" height="1100" alt="Close up of the second peak behind Chimborazo, a white cone with a red glow at its tip and a dark plume of smoke rising into a blue sky." loading="lazy" /></div>
-<div class="rch-story-text">
-<p class="rch-label">Close up · behind the summit</p>
-<h3 class="rch-h3">A volcano, still smoking</h3>
-<p class="rch-body">Behind Chimborazo stands Cotopaxi, a smaller cone with a red glow at its mouth and a plume of smoke drifting across the sky.</p>
-<p class="rch-body">It is a small, living touch in a picture made of measurements.</p>
+<p class="rch-body">The columns either side line up with the heights on the mountain. One lists other peaks for comparison, down past Mont Blanc and Etna. Others note thunder, hail and what will grow: potatoes but no wheat above 3,300 metres, and higher still only grass, where llamas, sheep, cattle and goats graze.</p>
 </div>
 </div>
 <div class="rch-story-chapter">
 <p class="rch-label">IV · Voices and paths</p>
-<h2 class="rch-h2">Keeping track of who said what, and of the way ahead</h2>
-</div>
-<div class="rch-story-item rch-story-split">
-<div class="rch-story-pic"><img src="/images/story/talmud-page.jpg" width="863" height="1400" alt="A printed page in Hebrew. A block of large type sits in the centre under an ornate framed word; columns of smaller type wrap around it on every side." loading="lazy" /></div>
-<div class="rch-story-text">
-<p class="rch-label">The Talmud · Vilna edition</p>
-<h3 class="rch-h3">Many voices around one text, across the centuries</h3>
-<p class="rch-body">On the Talmud’s first page, a short passage sits in the middle. Around it, in different type, come the comments of later readers, and comments on those comments.</p>
-<p class="rch-body">The page holds a conversation that went on for hundreds of years, and shows who said what. A tree of thought can keep its voices too.</p>
-</div>
+<h2 class="rch-h2">Pages that hold many voices, and maps of the way</h2>
 </div>
 <div class="rch-story-item rch-story-split rch-story-flip">
+<div class="rch-story-pic"><img src="/images/story/talmud-page.jpg" width="863" height="1400" alt="A printed page in Hebrew. A block of large type sits in the centre under an ornate framed word; columns of smaller type wrap around it on every side." loading="lazy" /></div>
+<div class="rch-story-text">
+<p class="rch-label">1880–86 · The Talmud, Vilna edition</p>
+<h3 class="rch-h3">Many voices around one text, across the centuries</h3>
+<p class="rch-body">On the Talmud’s first page, a short passage sits in the middle. Around it, in different type, come the comments of later readers, and comments on those comments.</p>
+<p class="rch-body">The page holds a conversation that went on for hundreds of years, and shows who said what.</p>
+</div>
+</div>
+<div class="rch-story-item rch-story-split">
 <div class="rch-story-pic"><img src="/images/story/stick-chart.jpg" width="1300" height="1206" alt="Thin pale sticks lashed together in a criss-cross lattice on a dark blue ground, with small white shells tied at some of the joins." loading="lazy" /></div>
 <div class="rch-story-text">
 <p class="rch-label">19th–20th century · the Marshall Islands</p>
@@ -173,24 +163,24 @@ created: 2026-12-06
 <p class="rch-label">1913–15 · Hilma af Klint</p>
 <h3 class="rch-h3">Roots as full as the crown</h3>
 <p class="rch-body">The Swedish painter made eight watercolours called the Tree of Knowledge. This is the first, with birds and a heart where crown and roots meet.</p>
-<p class="rch-body">In her picture, knowledge is something that grows.</p>
+<p class="rch-body">She painted knowledge as a living thing, rooted as deeply as it branches.</p>
 </div>
 </div>
-<div class="rch-story-item">
-<img src="/images/story/klee-detail.jpg" width="1100" height="700" alt="Detail of a painting made of thin horizontal bands of orange, blue, green, pink and yellow. A wider road of colour runs up the middle, with smaller paths branching off at the sides." loading="lazy" />
+<div class="rch-story-item rch-story-split rch-story-split-wide">
+<div class="rch-story-pic"><img src="/images/story/klee-detail.jpg" width="1100" height="700" alt="Detail of a painting made of thin horizontal bands of orange, blue, green, pink and yellow. A wider road of colour runs up the middle, with smaller paths branching off at the sides." loading="lazy" /></div>
 <div class="rch-story-text">
 <p class="rch-label">1929 · Paul Klee</p>
 <h3 class="rch-h3">One main path, and the byways off it</h3>
 <p class="rch-body">Klee called this <i>Hauptweg und Nebenwege</i>, Highways and Byways. A broad road runs up the middle through bands of colour, and smaller paths branch away on either side.</p>
-<p class="rch-body">Thinking often goes this way: one main line, and side questions worth a look.</p>
+<p class="rch-body">One main line, and side paths worth a look.</p>
 </div>
 </div>
-<div class="rch-story-item rch-story-split">
+<div class="rch-story-item rch-story-split rch-story-flip">
 <div class="rch-story-pic rch-story-pic-narrow"><img src="/images/story/gaines-numbers-trees.jpg" width="1328" height="1600" alt="A tall tree drawn on pale blue graph paper, built up entirely from tiny handwritten numbers in pencil and blue and black ink." loading="lazy" /></div>
 <div class="rch-story-text">
 <p class="rch-label">1989–90 · Charles Gaines</p>
 <h3 class="rch-h3">A tree drawn in numbers</h3>
-<p class="rch-body">Gaines built this tree on graph paper from tiny handwritten numbers instead of lines. A living thing and a calm system of rules share the same sheet.</p>
+<p class="rch-body">Gaines built this tree on graph paper from tiny handwritten numbers instead of lines. He drew a living thing by following a strict rule of his own.</p>
 <p class="rch-body">It is a working drawing for his long series <i>Numbers and Trees</i>.</p>
 </div>
 </div>
@@ -199,7 +189,7 @@ created: 2026-12-06
 <h2 class="rch-h2">When trees went to work</h2>
 </div>
 <div class="rch-story-item rch-story-books-intro">
-<p class="rch-body">In the twentieth century, people whose job was hard problems began drawing them as trees: in factories, in consulting firms, in plans. A few books carried the habit far and wide.</p>
+<p class="rch-body">In the twentieth century, people working on hard problems in factories, firms and plans began drawing them as trees. A few books spread the habit.</p>
 </div>
 <div class="rch-story-books">
 <div>

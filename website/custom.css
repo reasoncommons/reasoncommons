@@ -795,7 +795,7 @@ a.rc-card:hover {
 .rch-story-diagram .sh { fill: var(--rch-differ); }
 .rch-story-diagram figcaption { text-align: center; margin-top: 12px; }
 /* Today: the home page's tree, larger, centred. */
-.rch-story-now { max-width: 720px; margin: 0 auto; padding-top: 88px; }
+.rch-story-now { max-width: 720px; padding-top: 88px; }
 .rch-story-now .rch-story-text { margin-top: 0; }
 .rch-story-now .rch-tree { margin-top: 32px; font-size: 18px; line-height: 1.75; padding: 30px 34px; overflow-x: auto; }
 .rch-story-now .rch-tree > div { white-space: pre; }
