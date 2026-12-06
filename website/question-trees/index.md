@@ -15,7 +15,7 @@ showSidebar: false
 <p class="rch-label">Guide · the lighter way in</p>
 <h1 class="rch-h1">Question trees</h1>
 <p class="rch-lede">Agree what you are asking before you argue about the answer. Say the question in one sentence, break it into the smaller questions it depends on, then answer it as a tree with the answer at the top.</p>
-<p class="rch-lede">It takes an afternoon to learn and a lifetime to do well. This page shows how, with one small example and one real one.</p>
+<p class="rch-lede">This page shows how in four steps, with one small example and one real one.</p>
 <p class="rch-down"><a class="rch-go" href="#story">Start with the story</a></p>
 </div>
 <aside class="rc2-toc">
@@ -23,8 +23,8 @@ showSidebar: false
 <ul>
 <li><a href="#story">1 Start with the story</a></li>
 <li><a href="#break">2 Break the question down</a></li>
-<li><a href="#answer">3 Answer it as a tree</a></li>
-<li><a href="#differ">4 See where views differ</a></li>
+<li><a href="#differ">3 See where views differ</a></li>
+<li><a href="#answer">4 Answer it as a tree</a></li>
 <li><a href="#real">A real example</a></li>
 <li><a href="#make">Make one yourself</a></li>
 <li><a href="#method">Question trees and the full method</a></li>
@@ -46,58 +46,64 @@ showSidebar: false
 <p class="rch-body"><b>Question:</b> what we need to work out. It follows from the complication, and it is specific enough that you would know an answer when you saw one.</p>
 <p class="rch-body">A small team selling software online writes theirs:</p>
 <div class="rch-say">
-<p><b>Situation.</b> Our sales have been flat for a year, and we have budget for one big push this quarter.</p>
-<p><b>Complication.</b> The team is split: half want to fix the product, half want to spend it on marketing.</p>
-<p><b>Question.</b> How do we get more sales next quarter?</p>
+<p><b>Situation.</b> We sell software online, and sales grew every year until last year.</p>
+<p><b>Complication.</b> For a year they have been flat. We can afford one big push this quarter, and the team is split: fix the product, or spend on marketing.</p>
+<p><b>Question.</b> Where should this quarter's push go to grow sales most?</p>
 </div>
-<p class="rch-body">Often you can't tell at first what is situation and what is complication. Write it all down and sort it afterwards. Getting a group to agree on these three sentences is often half the work, and worth it: people who agree on the question argue far less about the answers.</p>
-<p class="rch-body">Consultants call this an SCQ, or SCQA when a fourth sentence gives the <b>answer</b>. You may not have an answer yet; step 3 is where it comes.</p>
+<p class="rch-body">Often you can't tell at first what is situation and what is complication. Write it all down and sort it afterwards. If you are working with others, agree these three sentences before anything else: people who agree on the question argue far less about the answers.</p>
+<p class="rch-body">Consultants call this an SCQ, or SCQA when a fourth sentence gives the <b>answer</b>. You may not have an answer yet; step 4 is where it comes.</p>
 </div>
 <div class="rc2-section" id="break">
 <p class="rch-label">Step 2</p>
 <h2 class="rch-h2">Break the question into the questions it depends on</h2>
 <p class="rch-body">Put the question at the top. Under it, put the smaller questions that, once answered, answer it. Then do the same for each of those.</p>
 <div class="rch-tree">
-<div class="q">How do we get more sales next quarter?</div>
-<div>├─ Can more people hear of us?</div>
-<div>├─ Can more of those who hear buy?</div>
+<div class="q">Where should this quarter's push go?</div>
+<div>├─ Are too few people hearing of us?</div>
+<div>├─ Are too few of them buying?</div>
 <div>│  ├─ Is the product putting them off?</div>
-<div>│  └─ Is the price or sign-up?</div>
-<div>└─ Can each customer buy more?</div>
+<div>│  ├─ Is it the price?</div>
+<div>│  └─ Is it the sign-up?</div>
+<div>└─ Are customers buying less each year?</div>
 </div>
 <p class="rch-body">The split under the top is not a list of ideas. Sales are the people who hear of us, times the share of them who buy, times how much each buys, so the three branches cover everything and don't overlap.</p>
 <p class="rch-body">That is the test for every split: <b>no gaps and no overlaps</b>. No gaps, so the answer can't hide in a place nobody looked. No overlaps, so two people aren't working on the same thing under different names. Consultants call this MECE, for mutually exclusive, collectively exhaustive.</p>
 <p class="rch-body">Stop splitting when a question can be answered by looking something up, asking someone or running a small test.</p>
 </div>
-<div class="rc2-section" id="answer">
+<div class="rc2-section" id="differ">
 <p class="rch-label">Step 3</p>
-<h2 class="rch-h2">Answer it as a tree, with the answer at the top</h2>
-<p class="rch-body">Now answer each question, from the bottom up. The answers make a second tree with the same shape: the answer to the big question at the top, and under it the answers that support it.</p>
+<h2 class="rch-h2">See where views differ</h2>
+<p class="rch-body">Now ask each person where they stand on each branch. Usually they agree on most and differ on one or two. That is where the conversation should go, instead of round the headline.</p>
 <div class="rch-tree">
-<div class="q">Fix sign-up first, then spend on marketing</div>
-<div>├─ Enough people hear of us: visits up 30%</div>
-<div>├─ Too few of them buy: 2 in 100</div>
-<div>│  ├─ Most give up at the sign-up form</div>
-<div>│  └─ Those who get through rarely leave</div>
-<div>└─ Customers already buy more each year</div>
+<div class="q">Where should this quarter's push go?</div>
+<div>├─ Too few hearing of us? <b class="d">◆</b></div>
+<div>│  marketing lead: yes · product lead: no</div>
+<div>├─ Too few of them buying?</div>
+<div>│  ├─ Is the product putting them off? <b class="d">◆</b></div>
+<div>│  │  product lead: yes · marketing lead: no</div>
+<div>│  ├─ Is it the price?</div>
+<div>│  └─ Is it the sign-up? <b class="o">○</b></div>
+<div>└─ Customers buying less?</div>
+</div>
+<p class="rch-label"><b class="d">◆</b> views differ · ○ nobody had asked · an illustration</p>
+<p class="rch-body">The split in the team is now two questions, each with a way to settle it: look at the visit numbers, and ask people who stopped using the product why. And the tree turned up a question nobody had asked: what happens at sign-up?</p>
+</div>
+<div class="rc2-section" id="answer">
+<p class="rch-label">Step 4</p>
+<h2 class="rch-h2">Answer it as a tree, with the answer at the top</h2>
+<p class="rch-body">Guess the answer, then check each branch beneath it. Guessing early is fine and usually faster. The answers make a second tree with the same shape: the answer to the big question at the top, and under it the answers that support it.</p>
+<div class="rch-tree">
+<div class="q">Fix sign-up; hold the marketing spend</div>
+<div>├─ No: visits are up 30%</div>
+<div>├─ Yes: 2 in 100 buy, down from 3</div>
+<div>│  ├─ Product: no, those who sign up stay</div>
+<div>│  ├─ Price: no, it matches rivals</div>
+<div>│  └─ Sign-up: yes, most give up there</div>
+<div>└─ No: customers buy more each year</div>
 </div>
 <p class="rch-label">Figures invented for the illustration</p>
-<p class="rch-body">This is called an answer tree, or a hypothesis tree when the answers are still guesses to test. Guessing early is fine and often faster: write the answer you suspect, then check each branch under it.</p>
+<p class="rch-body">Consultants call this a hypothesis tree while the answers are still guesses to test. Here it is simply the answer, laid out as a tree.</p>
 <p class="rch-body">Read from the top, it is also the outline of the memo or talk. Lead with the answer, then give the reasons, then the evidence for each. A reader who stops after one line still has the main point.</p>
-</div>
-<div class="rc2-section" id="differ">
-<p class="rch-label">Step 4</p>
-<h2 class="rch-h2">See where views differ</h2>
-<p class="rch-body">When two people disagree, put their answers on the same question tree. Usually they agree on most branches and differ on one or two. That is where the conversation should go, instead of round the headline.</p>
-<div class="rch-tree">
-<div class="q">Can more of those who hear buy?</div>
-<div>├─ Product lead: no, the product is the</div>
-<div>│  problem; fix it before we market it <b class="d">◆</b></div>
-<div>└─ Marketing lead: yes, the product is</div>
-<div>   fine; the sign-up form loses them <b class="d">◆</b></div>
-</div>
-<p class="rch-label"><b class="d">◆</b> views differ · an illustration</p>
-<p class="rch-body">Now the split in the team is one question with a way to settle it: watch ten people try to sign up.</p>
 </div>
 <div class="rc2-section" id="real">
 <p class="rch-label">A real example</p>
@@ -105,7 +111,7 @@ showSidebar: false
 <p class="rch-body">This is from a working paper by Rufus Pollock and collaborators, <a href="https://wisdomandai.org/paper/question-trees">Wisdom and AI</a>. Its opening, in short:</p>
 <div class="rch-say">
 <p><b>Situation.</b> AI labs are building more capable systems every year.</p>
-<p><b>Complication.</b> Many of the best-informed people think the risk of catastrophe is serious, and no one can yet check whether a system is safe.</p>
+<p><b>Complication.</b> Surveys show many leading AI researchers put the risk of catastrophe high, and no one can yet check whether a system is safe.</p>
 <p><b>Question.</b> How fast should we go?</p>
 </div>
 <p class="rch-body">The question tree, top level only:</p>
@@ -117,7 +123,8 @@ showSidebar: false
 <div>├─ What do wisdom traditions say?</div>
 <div>└─ So what should each of us do?</div>
 </div>
-<p class="rch-body">And the same tree answered, in shortened words:</p>
+<p class="rch-body">Real trees bend the no-overlap rule: the wisdom traditions branch is a lens on the others, and the tree is ordered as an argument. That is fine as long as you know you are doing it.</p>
+<p class="rch-body">The same tree answered, in shortened words:</p>
 <div class="rch-tree">
 <div class="q">Go at the speed of wisdom</div>
 <div>├─ The risks are real, and contested; the</div>
@@ -126,17 +133,23 @@ showSidebar: false
 <div>├─ Slow and steer: partly possible, and</div>
 <div>│  far more people should decide</div>
 <div>├─ Wisdom traditions: slow down</div>
-<div>└─ So pace the frontier now</div>
+<div>└─ So slow the most advanced work now</div>
 </div>
-<p class="rch-body">That is one author's view. Someone who disagrees would most likely differ on the third branch, and the tree shows exactly where:</p>
+<p class="rch-body">That is the paper's view. A sceptic would differ on two branches, and the tree shows exactly which:</p>
 <div class="rch-tree">
-<div class="q">Should we change pace, and can we?</div>
-<div>├─ Yes: restraint has worked before;</div>
-<div>│  start narrow and verifiable <b class="d">◆</b></div>
-<div>└─ No: slowing cedes ground to rivals</div>
-<div>   and delays real benefits <b class="d">◆</b></div>
+<div class="q">How fast should we go with AI?</div>
+<div>├─ What are the risks? <b class="d">◆</b></div>
+<div>│  ├─ Paper: real enough to call for caution</div>
+<div>│  └─ Sceptic: overstated; no sign yet</div>
+<div>├─ Why is the world racing anyway?</div>
+<div>├─ Should we change pace, and can we? <b class="d">◆</b></div>
+<div>│  ├─ Paper: slow and steer; partly possible</div>
+<div>│  └─ Sceptic: slowing cedes ground to</div>
+<div>│     rivals and delays real benefits</div>
+<div>├─ What do wisdom traditions say?</div>
+<div>└─ So what should each of us do?</div>
 </div>
-<p class="rch-label"><b class="d">◆</b> views differ · the second view is an illustration</p>
+<p class="rch-label"><b class="d">◆</b> views differ · the sceptic is an illustration</p>
 <p class="rch-links"><a href="https://wisdomandai.org/paper/question-trees">See the paper's four full trees →</a></p>
 </div>
 <div class="rc2-section" id="make">
@@ -145,26 +158,27 @@ showSidebar: false
 <div class="rc2-steps">
 <div>
 <p class="rch-step"><b>1</b> Write the situation, complication and question</p>
-<p class="rch-body">One sentence each. If you are working with others, agree these before anything else.</p>
+<p class="rch-body">One sentence each.</p>
 </div>
 <div>
 <p class="rch-step"><b>2</b> Split the question in two to four</p>
-<p class="rch-body">Look for a split with no gaps and no overlaps: parts of a sum, steps in a process, inside and outside our control.</p>
+<p class="rch-body">Look for a split with no gaps and no overlaps: parts of a sum or a product, steps in a process, inside and outside our control.</p>
 </div>
 <div>
 <p class="rch-step"><b>3</b> Split again until each question can be answered</p>
 <p class="rch-body">Two or three levels are usually enough.</p>
 </div>
 <div>
-<p class="rch-step"><b>4</b> Guess the answers, then check them</p>
-<p class="rch-body">Start with the branches you know least about, or where the answer would change most.</p>
+<p class="rch-step"><b>4</b> Mark where views differ</p>
+<p class="rch-body">Ask everyone where they stand on each branch, and go to the ones where they differ.</p>
 </div>
 <div>
-<p class="rch-step"><b>5</b> Write the answer at the top</p>
-<p class="rch-body">Turn the question tree into an answer tree, and lead with the answer when you share it.</p>
+<p class="rch-step"><b>5</b> Guess the answer, then check it</p>
+<p class="rch-body">Write the answer you suspect at the top, check each branch under it, starting where you know least, and lead with the answer when you share it.</p>
 </div>
 </div>
 <p class="rch-body">Common slips: a situation that is really an opinion; a question too vague to answer ("what about marketing?"); branches that overlap, so the same thing turns up twice; and a list of ideas where a split was needed.</p>
+<p class="rch-body">When not to use one: if you already know the goal and something is in the way, the full method below fits better.</p>
 </div>
 <div class="rc2-section" id="method">
 <p class="rch-label">How it fits</p>
@@ -177,19 +191,19 @@ showSidebar: false
 <div class="rc2-section" id="skill">
 <p class="rch-label">With your AI</p>
 <h2 class="rch-h2">Let your AI draft the tree</h2>
-<p class="rch-body">Our skill teaches your AI the method. Give it your question, however rough, and ask for a question tree. It drafts the situation, complication and question and a first tree, asks you where something is unclear, and changes nothing until you say so. You do the reasoning.</p>
+<p class="rch-body">Our skill teaches your AI the method. Give it your question, however rough, and ask for a question tree. It drafts the situation, complication and question and a first tree, asks you what you mean where something is unclear, and won't change your tree without asking. You do the reasoning.</p>
 <div class="rch-prompt">
 <p>Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.</p>
 <p>I want to think through: (your question, however rough). Start with the situation, complication and question, then draw a question tree.</p>
 </div>
-<p class="rch-body">The skill's own home is the full method, so it may offer to take a stuck goal further. A question tree is a fine place to stop.</p>
+<p class="rch-body">The skill was built for the full method, so it may offer to take a stuck goal further. A question tree is a fine place to stop.</p>
 <p class="rch-links"><a href="/skills">Get the skills →</a></p>
 </div>
 <div class="rc2-section" id="origins">
 <p class="rch-label">Where it comes from</p>
 <h2 class="rch-h2">Barbara Minto and the pyramid</h2>
-<p class="rch-body">The situation–complication–question opening and the answer-first tree come from Barbara Minto, who taught them at McKinsey from the 1960s and set them out in <i>The Pyramid Principle</i>. Consultants have used issue trees, as they call question trees, ever since to break down a client's problem and divide the work.</p>
-<p class="rch-body">The trees took practice and a trained team to build and keep up, so they stayed mostly inside big firms. An AI that knows the method changes that.</p>
+<p class="rch-body">The situation–complication–question opening and the answer-first tree come from Barbara Minto, who taught them at McKinsey from the 1960s and set them out in <i>The Pyramid Principle</i>. Issue trees, as consultants call question trees, grew up alongside her work in the same firms, to break down a client's problem and divide the work.</p>
+<p class="rch-body">The trees took practice and a trained team to build and keep up, so they stayed mostly in consulting firms and business schools. An AI that knows the method changes that.</p>
 <p class="rch-links"><a href="http://www.barbaraminto.com/">Barbara Minto's site →</a></p>
 </div>
 </div>
