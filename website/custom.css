@@ -912,3 +912,5 @@ a.rc-card:hover {
 .rc2-diagram figcaption { margin-top: 10px; }
 .rc2-cover img { mix-blend-mode: multiply; }
 [data-theme="dark"] .rc2-cover img { mix-blend-mode: normal; filter: invert(0.88); }
+/* Flowershow's 404 page paints its own grey; use the site's paper colour */
+.not-found { background: var(--color-background, #f6f6f3); }
