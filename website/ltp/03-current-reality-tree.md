@@ -1,87 +1,57 @@
-# Current Reality Tree
+---
+title: The Current Reality Tree
+description: Why are we not there yet? This tree traces the problems you can see back to the few causes that produce most of them.
+---
 
-## Purpose
+## What it is for
 
-Explain why resonance may not be becoming durable adoption, while preserving the source document’s explicit uncertainty.
+Most groups can list their problems. The harder part is seeing how the problems connect. The Current Reality Tree starts from the things that are going wrong now and asks, again and again, "why?", until it reaches a few causes that sit underneath many of them. Change one of those and several problems ease at once. Treat the symptoms one by one and they tend to come back.
 
-## Entities
+## The question it answers
 
-**Candidate root causes**
+*Why are we not reaching our goal now? What chain of cause and effect produces the problems we see?*
 
-- RC-0 — No agreed process for validating and revising strategic maps.
-- RC-1 — No reliable conversion architecture from interest through replication.
-- RC-2 — Throughput is not operationally defined and accepted.
-- RC-3 — No disciplined practice-action-learning and constraint-review cadence.
-
-**Candidate UDEs**
-
-- UDE-1 — Many people resonate but few enter sustained practice.
-- UDE-2 — The group is busy while durable-adoption throughput remains low.
-- UDE-3 — Core organizers carry too much work and risk burnout.
-- UDE-4 — New participants do not know the next step.
-- UDE-5 — Pockets are difficult to form and remain fragile or isolated.
-- UDE-6 — Others admire the work without reproducing it.
-
-All UDEs are provisional because no lived observations were supplied.
-
-## Logical connections
+## The example
 
 ```text
-RC-0 → RC-2 → UDE-2
-RC-3 ─────────→ UDE-2
-
-RC-1 → UDE-4 → UDE-1 → UDE-3
-                        └────→ UDE-5 → UDE-6 → UDE-2
+Busy, but little lasting change
+├─ because others admire the work
+│  but do not repeat it
+│  └─ because small practice groups
+│     stay fragile
+│     └─ because few people keep practising
+│        ├─ (and so organisers carry
+│        │   too much and burn out)
+│        └─ because newcomers don't know
+│           the next step
+│           └─ because nothing leads from
+│              first contact to practice
+│              ← the likely root cause
+└─ because nobody has agreed what
+   counts as progress
+   └─ because there is no agreed way
+      to check and revise the plan
 ```
 
-Important readings:
+## How to read it
 
-- L-013: If no staged conversion architecture exists, then new participants lack a next step, because public contact is not connected to an actionable practice stage.
-- L-014: If participants lack a next step, fewer enter sustained practice, assuming a next-step gap is a material source of drop-off.
-- L-016: If too few people sustain practice, dense containers are harder to form, assuming practitioners and facilitators are necessary inputs.
-- L-017: If pockets remain fragile, independent replication is weak, because too few mature patterns and carriers exist.
+Read from the top down as "this happens because of that", or from the bottom up as "if this, then that". If nothing leads people from first contact to practice, then newcomers don't know the next step. If they don't know the next step, fewer keep practising. If few keep practising, small groups are hard to form and stay fragile. If the groups stay fragile, there is little for anyone else to copy.
 
-## Evidence
+The lines at the top are the problems people can see; the method calls them *undesirable effects*. The lines at the bottom, with nothing beneath them, are candidate *root causes*. The one marked is the documents' best guess at the group's main constraint: the one thing that, for now, limits everything else.
 
-EVD-3 lists the UDEs. EVD-4 lists the root-cause candidates. EVD-5 labels RC-1 the likely constraint. EVD-6 requires lived validation before these are treated as current reality.
+Each arrow rests on an assumption. For example, "newcomers don't know the next step, so fewer keep practising" assumes that a missing next step is a real reason people drift away, and not, say, that they were never that interested.
 
-## Assumptions
+## What to check
 
-ASM-2–ASM-16, especially:
+The method has eight standard checks for any cause-and-effect claim (the [glossary](/glossary#categories-of-legitimate-reservation) lists them). The ones that matter most here:
 
-- awareness is not the tighter constraint;
-- drop-off is caused materially by pathway design;
-- organizer overload follows from insufficient participant development;
-- stable pockets are needed for replication.
+- **Is it really happening?** None of these problems has yet been checked against what people in the group have seen.
+- **Is something else causing it?** Money, time, trust or safety might matter more than the path in.
+- **Is the cause enough?** A clear next step alone may not make anyone practise.
+- **Could it run the other way?** Strong small groups might draw people into practice, rather than only result from it.
 
-## Confidence
+## With the skill
 
-Medium for fidelity to the supplied CRT; low-to-medium for entity existence and causal sufficiency in the actual group.
+You describe what is going wrong. The AI drafts the chains of cause and effect and asks about each link: do you see this happening? Is there another reason? It marks the links you are unsure of so you can come back to them.
 
-## Open reservations
-
-- Entity existence: are UDE-1–UDE-6 observed now?
-- Additional cause: funding, safeguarding, legitimacy, time, trust, or external context may dominate.
-- Cause insufficiency: an entry pathway alone may not create practice.
-- Cause-effect reversal: weak pockets may cause weak practice conversion as well as result from it.
-- Boundary: some UDEs may belong to a broader movement, not one group.
-
-## Diagram
-
-```mermaid
-flowchart TB
-  RC0["RC-0 No map governance"] --> RC2["RC-2 Throughput not accepted"]
-  RC2 --> UDE2["UDE-2 Busy, low throughput"]
-  RC3["RC-3 No learning cadence"] --> UDE2
-  RC1["RC-1 No conversion architecture"] --> UDE4["UDE-4 No next step"]
-  UDE4 --> UDE1["UDE-1 Few sustained practitioners"]
-  UDE1 --> UDE3["UDE-3 Organizer overload"]
-  UDE1 --> UDE5["UDE-5 Fragile pockets"]
-  UDE5 --> UDE6["UDE-6 Weak replication"]
-  UDE6 --> UDE2
-```
-
-## Cross-tree references
-
-RC-1 is addressed by INJ-3. RC-2 is addressed by INJ-2. RC-3 is addressed by INJ-4. RC-0 is addressed by INJ-0 and ACT-1.
-
+**Next:** [The Evaporating Cloud: what conflict keeps us stuck? →](/ltp/04-evaporating-clouds)

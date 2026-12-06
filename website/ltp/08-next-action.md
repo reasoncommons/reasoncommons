@@ -1,76 +1,60 @@
-# Recommended next action
+---
+title: The next step
+description: All the trees come down to one action to take first. This chapter says what it is, why it comes first and what would change our minds.
+---
 
-## Action
+## The action
 
-**ACT-1 — Facilitate one bounded stewarded review of the goal, priority UDEs, and conversion-constraint hypothesis.**
+**Hold one time-limited review, with the people affected, of the goal, the main problems and the likely root cause.** Record what is confirmed, what is disputed and what is still open, name someone to look after the plan, and set a date to look again.
 
-## Why it is next
+## Why this comes first
 
-The supplied CRT explicitly calls itself provisional and says its UDEs and causal arrows must be tested against lived evidence. The supplied PRT places “decide how the trees get updated” and “validate and revise the trees enough for provisional use” before throughput definition and the conversion pathway.
+The documents say themselves that their problems and causes are a draft to be checked against what people have actually seen. Their own order of steps puts "decide how the trees get updated" and "check them well enough to use for now" before anything else.
 
-Building the conversion architecture immediately would act on RC-1 as if it were confirmed. ACT-1 is the smallest safe action that can distinguish between the current model and plausible rivals.
+Building a full path in for newcomers now would treat the likely root cause as certain. The review is the smallest safe step that can tell whether the picture is right, or whether something else is really holding the group back.
 
-## Constraint addressed
+## What it gets past
 
-It does not yet elevate RC-1 directly. It protects the work on RC-1 by testing whether it is the actual constraint and addresses RC-0, the lack of trusted model governance.
+The obstacle at the very start of the [Prerequisite Tree](/ltp/06-prerequisite-tree): nobody has yet tested the plan with the wider group.
 
-## Obstacle removed
+## What you should see afterwards
 
-OBS-1 — The goal, UDEs, and arrows lack lived group validation.
+A dated record that shows:
 
-## Expected immediate effect
+```text
+which parts are confirmed, disputed
+  or still open
+what evidence supports each, or is missing
+which objections were settled, and which
+  are still open
+who looks after the plan, and how it
+  changes
+when the group will look again
+whether the likely root cause still
+  looks right
+```
 
-TR-1 — A dated model records:
+## What it makes possible
 
-- confirmed, disputed, and still-provisional entities;
-- supporting or missing evidence;
-- disposed and unresolved objections;
-- a named steward and decision rule;
-- the next review date;
-- whether RC-1 remains the constraint hypothesis.
+If the likely root cause holds up, the group can agree how to tell progress and try one way in, the next actions in the [Transition Tree](/ltp/07-transition-tree). If it doesn't, the group has avoided building the wrong thing.
 
-## Downstream effects
+## What could go wrong, and what to do
 
-TR-1 achieves IO-1, which enables an accepted mixed-method throughput definition, then a consent-based entry experiment, recurring practice, stewardship development, pocket formation, and mature replication.
+- **Talk that never ends:** limit the time and the scope.
+- **Agreement that isn't real:** keep objections and disputes on the record.
+- **The authors' view winning by default:** agree the criteria openly and have a facilitator who answers to the group.
+- **Treating "for now" as final:** keep the plan marked as a draft until real trials have run.
 
-## Preconditions
+## Not yet
 
-- Affected participants and decision authority are identified.
-- The current model is circulated before the session.
-- “Good enough for provisional use” is defined.
-- Minority reports and disputed status are preserved.
+1. **Don't build a full path in for newcomers yet.** The cause and how people respond are untested.
+2. **Don't tie rewards to the progress measure yet.** The [Future Reality Tree](/ltp/05-future-reality-tree) predicts people will chase the number.
+3. **Don't share a library of practices yet.** None has been shown to work well enough.
 
-## Completion evidence
+## What would change this
 
-- Each reviewed item has an explicit disposition.
-- At least the goal, top three UDEs, RC-1, and the key causal chain are reviewed.
-- A steward, revision process, and next review date are recorded.
-- Evidence gaps and rival constraint hypotheses are assigned or intentionally deferred.
+- The group has recently agreed the goal, the problems, the cause and how the plan changes.
+- Real data shows something else holds the group back most, such as too few facilitators, too little money, safety or simple lack of interest.
+- There is no group, or no one with the standing, to review the plan.
 
-## Risks and containment
-
-- **Endless deliberation:** time-box the session and scope.
-- **False consensus:** preserve objections and disputed statuses.
-- **Author dominance:** use transparent criteria and an accountable facilitator.
-- **Premature commitment:** retain “provisional use” until lived tests exist.
-
-## What becomes possible afterward
-
-If RC-1 survives review, ACT-2 and ACT-3 can operationalize throughput and test one entry path. If it does not, the group avoids investing in the wrong operating architecture.
-
-## Confidence
-
-High that this is the earliest dependency in the supplied model; medium that the group has the authority and participants needed to run it now.
-
-## Do not start yet
-
-1. **Do not build a full multi-stage conversion system yet.** The constraint and participant response are unvalidated.
-2. **Do not attach incentives to adoption-event metrics yet.** The FRT predicts reductive optimization.
-3. **Do not distribute a replication library yet.** No pattern has demonstrated maturity in the supplied evidence.
-
-## Evidence that would overturn this recommendation
-
-- A recent, representative group decision already confirms the goal, UDEs, constraint, and governance protocol.
-- Operational data shows a different constraint such as facilitator capacity, funding, safeguarding, or demand.
-- No relevant group or decision authority exists to validate the model.
-
+**Next:** [What the trees take for granted, and what is still open →](/ltp/09-assumptions-and-questions)

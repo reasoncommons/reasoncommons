@@ -1,10 +1,18 @@
 ---
-title: Thinking in Systems and the Logical Thinking Process
-description: Why it is hard to identify true source of problems, agree on that and align on what to do about it
+title: Explainers
+description: The short animated explainer, and an archive of earlier long-form pieces on thinking in systems and the Logical Thinking Process.
 date: 2026-08-15
 ---
 
-### *Or* why fixes don't stick, why reasoning needs to be visible, and the method that connects them. A series in three parts.
+## Start here
+
+**[Reason Commons in two minutes](/in-two-minutes)** is the short animated explainer: why discussions go round in circles, the proven way of laying reasoning out as a tree, and what AI changes. For the method itself, read [the Guide](/ltp), which walks through it one tree at a time.
+
+## Archive: the earlier series
+
+The pieces below were written in August and September 2026, before the current site. They are kept here so their links keep working, and they are still good reading if you want the long version, but they use some words we no longer use and they are not the way in. Originally published as *Thinking in Systems and the Logical Thinking Process*.
+
+### Why fixes don't stick, why reasoning needs to be visible, and the method that connects them. A series in three parts.
 
 Almost every enterprise is busy whether it’s a corporation, a non-profit or a movement. Rather fewer are getting anywhere. This is about the difference — and about a way of thinking, invented for factories, that turns out to apply to almost anything you are responsible for.
 

@@ -1,66 +1,59 @@
-# Evaporating Cloud
+---
+title: The Evaporating Cloud
+description: What conflict keeps us stuck, and which assumption under it might be false? This small diagram turns a tug-of-war into a question you can test.
+---
 
-## Purpose
+## What it is for
 
-Expose the assumptions making visibility and embodied integrity appear incompatible.
+Problems that stay unsolved often have a conflict underneath: two things the group needs seem to call for opposite actions, so it swings between them or settles for a weak compromise. The Evaporating Cloud lays the conflict out in five boxes and then asks what each arrow assumes. If one of those assumptions turns out to be false, the conflict "evaporates": you can have both.
 
-## Entities
+## The question it answers
 
-- CO-1 / A — Increase durable cultural transformation.
-- NEED-1 / B — Become visible enough to attract people, resources, energy, and legitimacy.
-- NEED-2 / C — Become embodied enough to represent the new paradigm with integrity.
-- OPT-1 / D — Act like a movement now: scale, speed, message, accessibility.
-- OPT-2 / D′ — Act like a monastery or laboratory now: depth, slowness, practice, rigor.
+*What conflict keeps us stuck, and what are we assuming that makes it a conflict?*
 
-## Logical connections
+## The example
 
-- L-019: NEED-1 is necessary for CO-1.
-- L-020: NEED-2 is necessary for CO-1.
-- L-021: OPT-1 is believed necessary for NEED-1.
-- L-022: OPT-2 is believed necessary for NEED-2.
-- L-023: OPT-1 conflicts with OPT-2 as currently understood.
-
-## Evidence
-
-EVD-7 supplies the cloud and its core injection.
-
-## Assumptions
-
-- ASM-17: visibility requires movement-like prioritization now.
-- ASM-18: integrity requires laboratory-like prioritization now.
-- ASM-19: both modes consume the same scarce capacity and cannot be staged or integrated.
-
-## Conflict-breaking direction
-
-**INJ-1:** Organize a broad public invitation around deep, protected, practice-based pockets.
-
-The injection changes the system architecture: public reach feeds practice; deep practice produces future facilitators, examples, and transmission. Different elements scale at different maturity levels.
-
-## Confidence
-
-High that this matches the source; medium that it is the group’s most important persistent conflict.
-
-## Open reservations
-
-- Are visibility and embodiment both genuinely necessary now, or can one lead?
-- Is organizer capacity the actual shared scarce resource?
-- Does “monastery/laboratory” language create accessibility or cultural risks?
-- Can protected pockets remain outward-facing?
-
-## Diagram
-
-```mermaid
-flowchart LR
-  D["OPT-1 Act like a movement now"] --> B["NEED-1 Visibility and resources"]
-  DP["OPT-2 Act like a laboratory now"] --> C["NEED-2 Embodied integrity"]
-  B --> A["CO-1 Durable cultural transformation"]
-  C --> A
-  D <-. conflict .-> DP
+```text
+Shared aim: lasting change in how people live
+├─ We need to be seen: people, money, energy
+│  └─ so it seems we must act like a movement:
+│     reach, speed, a simple message
+└─ We need to live it: depth and integrity
+   └─ so it seems we must act like a retreat:
+      depth, slowness, practice
+   (these two ways of acting pull against
+    each other)
 ```
 
-Text: both needs serve the same objective; each is believed to require an incompatible operating mode. INJ-1 reframes reach and depth as connected stages.
+## How to read it
 
-## Cross-tree references
+Start on the left and read each arrow as "in order to … we must …". In order to bring about lasting change, we need to be seen. In order to be seen, it seems we must act like a movement. In order to bring about lasting change, we also need to live what we say. In order to do that, it seems we must act like a retreat. And we cannot do both at once.
 
-INJ-1 appears in the Future Reality and Prerequisite views. NBR-2 and the outward-service control test whether the reframing creates manipulation or insularity.
+Both needs are fair. The trouble is not between them but between the two ways of acting, so that is where to look.
 
+## The hidden assumptions
+
+Under each arrow is an assumption. In this example three stand out:
+
+- Being seen means acting like a movement *now*.
+- Living it means acting like a retreat *now*.
+- Both draw on the same small group of organisers, so they cannot happen side by side or one after the other.
+
+The third looks weakest. If reach and depth can be stages of one system rather than rivals, the conflict goes away.
+
+## The way out
+
+The documents propose: **invite people broadly, into small, protected groups where the practice happens.** Public reach then feeds practice, and deep practice produces the people and examples that make reach worth something. Different parts grow at different speeds. The [next tree](/ltp/05-future-reality-tree) tests whether this would work.
+
+## What to check
+
+- Are both needs truly needed now, or can one come first?
+- Is organisers' time really the thing both sides compete for?
+- Does calling it a "retreat" (the documents say "monastery or laboratory") put people off?
+- Can protected groups stay open to the world, or will they turn inward?
+
+## With the skill
+
+When you keep going round on a choice, say so. The AI sets out the two sides as a cloud and asks what each arrow assumes. You judge which assumption is weakest.
+
+**Next:** [The Future Reality Tree: would the change work? →](/ltp/05-future-reality-tree)
