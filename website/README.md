@@ -320,23 +320,6 @@ I want to think through: (your question, however rough).
 </div>
 <p class="rch-cta"><a class="rch-go" href="/skills">Get the skills</a></p>
 <div class="rch-foot">
-<div>
 <p>Underneath is the Logical Thinking Process, from Eli Goldratt's Theory of Constraints. <a href="/ltp">Read the Guide</a>.</p>
-<p>Made by Rufus Pollock and David Joseph. <a href="/about">About</a>.</p>
-<p class="rch-footnav"><a href="/motivation">The long version</a> <a href="/glossary">Glossary</a> <a href="/story">Trees of thought, in pictures</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Earlier explainers</a> <a href="/tree-render">Tree render</a></p>
-</div>
-<div>
-<p>Occasional updates, monthly at most.</p>
-<form className="rc-signup" method="post" action="https://mailer.lifeitself.org/interest/v1">
-<label htmlFor="reasoncommons-email">Email address</label>
-<div className="rc-signup-row"><input id="reasoncommons-email" type="email" name="email" autoComplete="email" required /> <button className="btn-secondary" type="submit">Get updates</button></div>
-<input type="hidden" name="target" value="reason-commons" />
-<input type="hidden" name="project" value="Reason Commons" />
-<input type="hidden" name="consent_copy" value="Get future updates from Reason Commons." />
-<input type="hidden" name="consent_copy_version" value="2026-09-09" />
-<input type="hidden" name="source" value="https://reasoncommons.com/" />
-<p className="rc-signup-note">Get future updates from Reason Commons.</p>
-</form>
-</div>
 </div>
 </div>

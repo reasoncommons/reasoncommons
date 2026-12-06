@@ -59,5 +59,97 @@
     }
   ],
   "showEditLink": true,
-  "showSidebar": false
+  "showSidebar": false,
+  "footer": {
+    "navigation": [
+      {
+        "title": "Reason Commons",
+        "links": [
+          {
+            "name": "The long version",
+            "href": "/motivation"
+          },
+          {
+            "name": "Trees of thought, in pictures",
+            "href": "/story"
+          },
+          {
+            "name": "Talking past each other",
+            "href": "/cases"
+          },
+          {
+            "name": "Changelog",
+            "href": "/changelog"
+          },
+          {
+            "name": "Get updates",
+            "href": "/updates"
+          }
+        ]
+      },
+      {
+        "title": "Learn",
+        "links": [
+          {
+            "name": "Guide",
+            "href": "/ltp"
+          },
+          {
+            "name": "Question trees",
+            "href": "/question-trees"
+          },
+          {
+            "name": "Glossary",
+            "href": "/glossary"
+          },
+          {
+            "name": "Reading list",
+            "href": "/library"
+          },
+          {
+            "name": "Earlier explainers",
+            "href": "/explainers"
+          }
+        ]
+      },
+      {
+        "title": "Try",
+        "links": [
+          {
+            "name": "Skills",
+            "href": "/skills"
+          },
+          {
+            "name": "Demos",
+            "href": "/demos"
+          },
+          {
+            "name": "Tree render",
+            "href": "/tree-render"
+          },
+          {
+            "name": "Source on GitHub",
+            "href": "https://github.com/reasoncommons/reasoncommons"
+          }
+        ]
+      },
+      {
+        "title": "Made by",
+        "links": [
+          {
+            "name": "Rufus Pollock",
+            "href": "/people/rufus-pollock"
+          },
+          {
+            "name": "David Joseph",
+            "href": "/people/david-joseph"
+          },
+          {
+            "name": "About",
+            "href": "/about"
+          }
+        ]
+      }
+    ]
+  }
 }

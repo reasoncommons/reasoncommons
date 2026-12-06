@@ -89,7 +89,5 @@ showSidebar: false
 </div>
 <div class="rc2-foot rc2-foot-rule">
 <p>Want to use it, not read about it? <a href="/skills">Get the skills</a>.</p>
-<p>Made by Rufus Pollock and David Joseph. <a href="/about">About</a>.</p>
-<p class="rch-footnav"><a href="/motivation">The long version</a> <a href="/glossary">Glossary</a> <a href="/changelog">Changelog</a> <a href="/demos">Demos</a> <a href="/explainers">Earlier explainers</a> <a href="/tree-render">Tree render</a></p>
 </div>
 </div>
