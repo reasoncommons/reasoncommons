@@ -931,3 +931,9 @@ a.rc-card:hover {
 [data-theme="dark"] .rc-shot img { filter: brightness(0.9); }
 .rc-diagram-fig { margin: 36px 0; }
 .rc-diagram-fig svg { margin: 0 0 10px; }
+
+/* Booking calendar on /book. Cal.com puts details, month and times side by side only when its frame is wider than 768px, so on wide screens it breaks out of the text column. */
+iframe.rc-book { display: block; width: 100%; height: 1000px; }
+@media (min-width: 1000px) {
+  iframe.rc-book { width: min(1068px, calc(100vw - 212px)); max-width: none; height: 600px; }
+}

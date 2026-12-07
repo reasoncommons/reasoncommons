@@ -1,33 +1,22 @@
 ---
 title: Book a session
-description: Book a free 15 to 30 minute live session with Rufus Pollock or David Joseph. Bring a real problem and work it through with the skill, live. Nothing to buy.
+description: Bring a real issue and work it through live with Rufus Pollock or David Joseph. Free, 15 minutes, on a video call.
+showToc: false
 ---
 
-# Book a session
+<iframe class="rc-book" src="https://cal.com/david-joseph-9an7h1/15min" title="Pick a time for a 15 minute session with David Joseph" style="border:0;"></iframe>
 
-Book a free 15 to 30 minute live session with one of us, Rufus Pollock or David Joseph. Bring a real problem you care about: a decision, a team goal, a disagreement, a cause. We will work it through with you, live, using the [skill](/skills).
-
-## What you get
-
-A short video call and the tree for your problem, drawn as we talk. You leave with it.
-
-## What this is not
-
-We are not pitching a product. There is nothing to buy. Reason Commons is free and open source, and we do not have a business model yet. We are doing this to help people use the method and to learn what works.
+These are David's times. Want longer? [Book 30 minutes](https://cal.com/david-joseph-9an7h1/30min). Calendar not showing? [Open it on Cal.com](https://cal.com/david-joseph-9an7h1/15min).
 
 ## What to expect
 
-- It is short: 15 to 30 minutes, on a video call.
-- Share as much or as little as you like. Pick a problem you are comfortable talking about.
-- We work on your problem, not a demo one.
+- Pick an issue or topic you want to work through: a decision, a team goal, a disagreement, a cause.
+- We work on it with you, live, using the [skill](/skills), and draw the tree as we talk.
+- Share as much or as little as you like.
 - You leave with the tree.
 
-## Pick a time
+## We just want to help - we aren't pitching 😉
 
-This is David's calendar. Choose 15 or 30 minutes, then a time.
+We are not pitching a product. There is nothing to buy. Reason Commons is free and open source. We are doing this because we are passionate about people using the method to improve their businesses, organizations and societies.
 
-<iframe src="https://cal.com/david-joseph-9an7h1" title="Book a session with David Joseph" width="100%" height="700" style="border:0;" loading="lazy"></iframe>
-
-Calendar not showing? [Open it on Cal.com](https://cal.com/david-joseph-9an7h1).
-
-Not ready to book? [Try the skill yourself first](/skills), or read [how the method works](/ltp).
+Want to start on your own? [Try the skill](/skills), or read [how the method works](/ltp).
