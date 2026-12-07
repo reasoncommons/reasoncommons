@@ -36,7 +36,7 @@ Every sentence is also a caption, so the stage is for pictures. Pinker's words i
 
 | Moment | Picture |
 |---|---|
-| The exchange | Two pen portraits facing each other; between them, "about 25-30%" under Alexander and "far-fetched" under Pinker. |
+| The exchange | Two pen portraits facing each other; between them, "a 25-30% chance" under Alexander and "sceptical" under Pinker (their own words; "far-fetched" is our paraphrase, so never in quote marks). |
 | Three long essays | Three pages of their real text scroll past, dated 26 Sept, 6 Oct and 23 Nov, with a running word count. |
 | Pull out the questions | A highlighter moves over the pages; highlighted phrases lift off and fly into place; the top question settles at the left: "How likely is it that AI wipes out humanity?" |
 | Each of the five questions | The question writes in as a branch, left to right, and is underlined. Then one highlighted line from each man's essay flies in beneath it, with his name: for example, under question four, Pinker's "moods with decimal points" and Alexander's volcano line. |

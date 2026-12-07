@@ -1,6 +1,6 @@
 ---
-title: Where exactly do they differ? Pinker and Alexander on AI
-description: Steven Pinker and Scott Alexander disagree strongly about AI risk. Five core questions, and how each of them answers, in their own words.
+title: Steven Pinker and Scott Alexander on AI
+description: Where they agree and differ on AI risk, in five questions, with each man's answer in his own words. A two-minute video and a page to read.
 image: /pinker-alexander/images/share.png
 layout: plain
 showToc: false
@@ -11,17 +11,17 @@ date: 2026-12-06
 <div class="rch pa">
 <div class="rch-hero">
 <p class="rch-label">An explainer · 6 Dec 2026 · a video and a page to read</p>
-<h1 class="rch-h1">Where exactly do they differ?</h1>
-<p class="rch-lede">Steven Pinker and Scott Alexander disagree strongly about AI. Here are the five core questions underneath, and how each of them answers, in their own words.</p>
+<h1 class="rch-h1">Steven Pinker and Scott Alexander on AI</h1>
+<p class="rch-lede">Where they agree and differ, in five questions, with each man's answer in his own words.</p>
 <div class="rch-video" style="margin-top:28px">
-<iframe src="/pinker-alexander/video/index.html" title="Where exactly do they differ? An animated explainer with voiceover and captions" allow="autoplay; fullscreen"></iframe>
+<iframe src="/pinker-alexander/video/index.html" title="Steven Pinker and Scott Alexander on AI: an animated explainer with voiceover and captions" allow="autoplay; fullscreen"></iframe>
 </div>
-<p class="rch-label rch-video-note">Two minutes, with sound and captions. On a phone, <a href="/pinker-alexander/video/index.html">open it full screen</a>. Or read it below. To share it, <a href="/pinker-alexander/pinker-alexander-where-exactly-do-they-differ.mp4" download>download the video (MP4, 11 MB)</a>.</p>
+<p class="rch-label rch-video-note">Two minutes, with sound and captions. On a phone, <a href="/pinker-alexander/video/index.html">open it full screen</a>. Or read it below. To share it, <a href="/pinker-alexander/pinker-alexander-where-exactly-do-they-differ.mp4" download>download the video (MP4, 12 MB)</a>.</p>
 </div>
 <div class="rch-section">
 <p class="rch-label">The exchange</p>
 <h2 class="rch-h2">Two careful thinkers, two very different conclusions</h2>
-<img src="/pinker-alexander/images/01-the-exchange.jpg" alt="Steven Pinker and Scott Alexander, with their conclusions: far-fetched, and about 25 to 30 percent." loading="lazy" />
+<img src="/pinker-alexander/images/01-the-exchange.jpg" alt="Steven Pinker and Scott Alexander, with their conclusions: sceptical, and a 25-30% chance." loading="lazy" />
 <p class="rch-body">This autumn Steven Pinker and Scott Alexander had a long public exchange about AI, and they disagree strongly. Alexander thinks there is “about a 25-30% chance that AI drives humanity extinct”. Pinker is “sceptical of the prophecy that AI will murder every last human”.</p>
 </div>
 <div class="rch-section">
@@ -45,7 +45,7 @@ date: 2026-12-06
 <h2 class="rch-h2">Could an AI come to want to survive, and to gain power?</h2>
 <img src="/pinker-alexander/images/q2.jpg" alt="Question 2, Could an AI come to want to survive, and to gain power?, with a highlighted quote from each of them." loading="lazy" />
 <div class="pa-pair">
-<div><h3 class="rch-h3">Pinker</h3><p class="rch-body">No. Those drives come from evolution, and machines are built to stop when told.</p><blockquote class="pa-quote">“they are not inherent to intelligent systems that are engineered”</blockquote><p class="rch-label"><a href="https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/">Pinker, Quillette, 26 Sept</a></p></div>
+<div><h3 class="rch-h3">Pinker</h3><p class="rch-body">Not by nature. Those drives come from evolution, and machines are built to stop when told.</p><blockquote class="pa-quote">“they are not inherent to intelligent systems that are engineered”</blockquote><p class="rch-label"><a href="https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/">Pinker, Quillette, 26 Sept</a></p></div>
 <div class="pa-alex"><h3 class="rch-h3">Alexander</h3><p class="rch-body">Almost any goal means staying alive to finish it, and the labs are already seeing AIs put their own survival first.</p><blockquote class="pa-quote">“The AI can’t design the website if it ceases to exist.”</blockquote><p class="rch-label"><a href="https://www.astralcodexten.com/p/an-open-letter-to-steven-pinker-on">Alexander, Astral Codex Ten, 6 Oct</a></p></div>
 </div>
 </div>
@@ -79,10 +79,11 @@ date: 2026-12-06
 <div class="rch-section">
 <p class="rch-label">The whole tree</p>
 <h2 class="rch-h2">Where their paths split</h2>
-<img src="/pinker-alexander/images/04-the-tree.jpg" alt="The question tree: the top question, five core questions, and each man's answer to each." loading="lazy" />
+<img src="/pinker-alexander/images/04-the-tree.jpg" alt="The question tree: the top question, five core questions, Pinker's and Alexander's answers side by side, and what both agree on." loading="lazy" />
 <p class="rch-body">Laid out like this, you can see exactly where their paths split, and ask yourself how you would answer each one.</p>
 <p class="rch-body">They also agree on more than the heat suggests. Both say AI keeps getting smarter: “GPT-6 is more intelligent than GPT-3” (Alexander); “Nor do I doubt that GPT-6 is smarter than GPT-3” (Pinker). Both take near-term dangers such as AI cyberattacks seriously, and both think a staged debate is a poor way to find the truth.</p>
 <p class="rch-body">The exchange is still going. As of 6 December 2026 Alexander has not replied to Pinker's November essay, so some of Pinker's newer points, such as his chain of improbable steps, have no answer yet. Every quote here is copied from the essays and checked word for word.</p>
+<p class="rch-label">Photo of Steven Pinker: Rebecca Goldstein, CC BY-SA 3.0, cropped and in greyscale. Photo of Scott Alexander: a still from the Dwarkesh Podcast.</p>
 </div>
 <div class="rch-section">
 <p class="rch-label">Reason Commons</p>

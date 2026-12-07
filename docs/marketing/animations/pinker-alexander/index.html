@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Where Exactly Do They Differ?</title>
+<title>Steven Pinker and Scott Alexander on AI</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
 <style>
-/* "Where exactly do they differ?": Steven Pinker and Scott Alexander on AI risk, five questions and both answers, 6 Dec 2026.
+/* "Steven Pinker and Scott Alexander on AI" (first titled "Where exactly do they differ?"): five questions and both answers, 6 Dec 2026.
    One 1600 x 900 SVG stage, scaled to fit. Everything on it is a function of time (see the timeline in the script),
    so it can be paused, sought and stepped. The voiceover (voiceover.mp3, one continuous take) is the clock; the timeline is timed to it,
    and every sentence of the script is also an on-screen caption (voiceover.json), so it works with the sound off.
@@ -35,10 +35,15 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
 .startbtn small{display:block;font-family:var(--mono);font-size:.5em;color:var(--muted);margin-top:.35em;text-align:center}
 .startbtn:hover{background:var(--paper-2)}
 .startbtn:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.slides{font-family:var(--mono);font-size:clamp(12px,1.25cqw,16px);color:var(--muted)}
 /*COVER-CSS-START*/
 .cover{position:absolute;inset:0;z-index:6;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.1cqw;padding:3cqw 8cqw}
 .cover img{width:21cqw;height:auto;mix-blend-mode:multiply;filter:brightness(1.1);-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 72%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 72%);margin-bottom:.4cqw}
-.cover .ck{font-family:var(--mono);font-size:1.25cqw;letter-spacing:.05em;color:var(--muted);margin:0}
+.cover .pics{display:flex;align-items:center;justify-content:center;gap:2.5cqw}
+.cover .pics img.hd{width:auto;height:13.5cqw;mix-blend-mode:normal;filter:none;-webkit-mask-image:none;mask-image:none;margin:0}
+.cover .foot{font-family:var(--serif);font-size:1.75cqw;margin:1cqw 0 0;color:var(--muted)}
+.cover .foot b{font-weight:500;color:var(--ink)}
+.cover .ck{font-family:var(--mono);font-size:1.35cqw;letter-spacing:.05em;color:var(--muted);margin:0}
 .cover h1{font-family:var(--serif);font-weight:500;font-size:4.7cqw;line-height:1.08;margin:0;text-wrap:balance;color:var(--ink)}
 .cover p.sub{font-family:var(--serif);font-style:italic;font-size:2.2cqw;line-height:1.3;margin:0;color:var(--ink);text-wrap:balance}
 .cover[hidden]{display:none}
@@ -46,7 +51,6 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
 .render .player{width:100vw}
 .render .ctl,.render .bar,.render .grain,.render .startbtn{display:none!important}
 /*COVER-CSS-END*/
-.slides{font-family:var(--mono);font-size:clamp(12px,1.25cqw,16px);color:var(--muted)}
 .bar{height:16px;display:flex;align-items:center;cursor:pointer;position:relative;touch-action:none}
 .bar::before{content:"";position:absolute;left:0;right:0;height:1px;background:var(--rule)}
 .bar .fill{position:relative;height:3px;background:var(--ink);width:0}
@@ -85,7 +89,7 @@ svg text{fill:var(--ink);white-space:pre}
       </defs>
       <rect width="1600" height="900" fill="#f6f6f3"/>
     </svg>
-    <!--COVER-START--><div class="cover" id="cover" hidden><img src="cohoon-page.jpg" alt=""><p class="ck">AN EXPLAINER · DECEMBER 2026</p><h1>Where exactly do they differ?</h1><p class="sub">Steven Pinker and Scott Alexander on AI, in five questions</p><button class="startbtn" id="start" type="button">▶ Play<small>with sound and captions</small></button></div><!--COVER-END-->
+    <!--COVER-START--><div class="cover" id="cover" hidden><div class="pics"><img class="hd" src="pinker-head.png" alt=""><img src="cohoon-page.jpg" alt=""><img class="hd" src="alexander-head.png" alt=""></div><p class="ck">AN EXPLAINER · DECEMBER 2026</p><h1>Steven Pinker and Scott Alexander on AI</h1><p class="sub">Where they agree and differ, in five questions</p><button class="startbtn" id="start" type="button">▶ Play<small>with sound and captions</small></button><p class="foot"><b>Reason Commons</b> · Have better discussions. Make better plans.</p></div><!--COVER-END-->
   </div>
   <div class="grain"></div>
   <p class="cap" id="cap" aria-live="polite"></p>
@@ -199,11 +203,13 @@ function nibPaths(parent){return[
 
 /* ---------- build the stage ---------- */
 var BLUE='#2b4a7a', HL='#d9c56a';
-var DATA={"top": "How likely is it that AI wipes out humanity?", "pages": [{"who": "Pinker", "date": "26 Sept", "words": "≈ 2,000 words", "hl": [3, 9, 14], "text": "I may be a veteran of debates, but this is the first time I’ve been challenged to a duel! Many people are eager to host this spectacle, but I choose to delope: to fire my pistol into the ground to pre-empt the conflict. Obviously I believe in defending ideas in the face of criticism. But we’re both rationalists, adamant that intellectual discourse be carried out in pursuit of objective truth, uncontaminated by cognitive biases. So I’m surprised by your demand that we face off in a formal debate with an audience vote. These debates are a spectator sport, not an epistemic tool. They reduce a complex issue to a dichotomy, select for zingers and gotchas, engage the psychology of dominance, and are tilted by audience selection."}, {"who": "Alexander", "date": "6 Oct", "words": "≈ 10,700 words", "hl": [1, 7, 12], "text": "I agree that in-person debates are confrontational and bad for truth-seeking. But I didn’t propose a debate in order to seek truth. I proposed it because, under California Penal Code § 415(1), it’s illegal for me to challenge you to a duel. I think your public writing on this topic has been dishonorable. Out of obligation, I will respond to the meaty arguments that you have set out for me. But what would be viscerally satisfying would be to make you get up on a stage where I read your own words to you in real time and ask “Really? Really?” after each sentence."}, {"who": "Pinker", "date": "23 Nov", "words": "≈ 13,000 words", "hl": [2, 6, 10], "text": "This forecast of an AI doomsday is not just a thought experiment. Alexander has ventured that the probability that humans will be extinguished by AI is between one in five and one in three (which is to say, more likely than Marco Rubio winning the 2028 Republican nomination). He has not given dates, but the year 2027—that’s about six weeks from now—is the authors’ “modal (most likely) year at the time of publication.” Mercifully, their medians were “somewhat longer.”"}], "qs": [{"short": "Does smarter mean able to do anything?", "long": "Does being smarter mean being able to do almost anything?", "p": "any intelligent system is a mechanism which is good at solving some problems but not others", "pSrc": "Pinker, Quillette, 26 Sept", "a": "At some point, this intelligence will exceed human intelligence.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, intelligence is a mechanism with limits", "aShort": "it will outthink us; its limits are unknown"}, {"short": "Could AI want survival and power?", "long": "Could an AI come to want to survive, and to gain power?", "p": "they are not inherent to intelligent systems that are engineered", "pSrc": "Pinker, Quillette, 26 Sept", "a": "The AI can’t design the website if it ceases to exist.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, those drives come from evolution", "aShort": "yes, from pursuing goals and flawed training"}, {"short": "Could AI gain power, with or without us?", "long": "Could AI gain power, with our help or without it?", "p": "to ‘give an AI control’ of a factory is to delegate goals chosen by its owners within limits they can revoke", "pSrc": "Pinker, Quillette, 23 Nov", "a": "But of course humans will grant AI access to infrastructure and factories.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, control can be taken back; faults get fixed", "aShort": "yes, money drives it; a bad AI would hide"}, {"short": "Can anyone put a real number on it?", "long": "Can anyone put a real number on this?", "p": "not forecasts but moods with decimal points", "pSrc": "Pinker, Quillette, 23 Nov", "a": "saying ‘I think there’s something like a 5% chance this will erupt in the next week’ gives you all the information you need to know", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, the numbers are moods", "aShort": "yes, honest odds say what experts think"}, {"short": "Does warning of doom help?", "long": "Does warning of doom help?", "p": "It licenses recklessness", "pSrc": "Pinker, Quillette, 23 Nov", "a": "isn’t this a fully general argument against anyone ever saying that any bad thing might happen?", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, it breeds recklessness", "aShort": "yes, it is denial that backfires"}]};
+var DATA={"top": "How likely is it that AI wipes out humanity?", "pages": [{"who": "Pinker", "date": "26 Sept", "words": "≈ 2,000 words", "hl": [3, 9, 14], "text": "I may be a veteran of debates, but this is the first time I’ve been challenged to a duel! Many people are eager to host this spectacle, but I choose to delope: to fire my pistol into the ground to pre-empt the conflict. Obviously I believe in defending ideas in the face of criticism. But we’re both rationalists, adamant that intellectual discourse be carried out in pursuit of objective truth, uncontaminated by cognitive biases. So I’m surprised by your demand that we face off in a formal debate with an audience vote. These debates are a spectator sport, not an epistemic tool. They reduce a complex issue to a dichotomy, select for zingers and gotchas, engage the psychology of dominance, and are tilted by audience selection."}, {"who": "Alexander", "date": "6 Oct", "words": "≈ 10,700 words", "hl": [1, 7, 12], "text": "I agree that in-person debates are confrontational and bad for truth-seeking. But I didn’t propose a debate in order to seek truth. I proposed it because, under California Penal Code § 415(1), it’s illegal for me to challenge you to a duel. I think your public writing on this topic has been dishonorable. Out of obligation, I will respond to the meaty arguments that you have set out for me. But what would be viscerally satisfying would be to make you get up on a stage where I read your own words to you in real time and ask “Really? Really?” after each sentence."}, {"who": "Pinker", "date": "23 Nov", "words": "≈ 13,000 words", "hl": [2, 6, 10], "text": "This forecast of an AI doomsday is not just a thought experiment. Alexander has ventured that the probability that humans will be extinguished by AI is between one in five and one in three (which is to say, more likely than Marco Rubio winning the 2028 Republican nomination). He has not given dates, but the year 2027—that’s about six weeks from now—is the authors’ “modal (most likely) year at the time of publication.” Mercifully, their medians were “somewhat longer.”"}], "qs": [{"short": "Does smarter mean able to do anything?", "long": "Does being smarter mean being able to do almost anything?", "p": "any intelligent system is a mechanism which is good at solving some problems but not others", "pSrc": "Pinker, Quillette, 26 Sept", "a": "At some point, this intelligence will exceed human intelligence.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, intelligence is a mechanism with limits", "aShort": "it will outthink us; its limits are unknown"}, {"short": "Could AI want survival and power?", "long": "Could an AI come to want to survive, and to gain power?", "p": "they are not inherent to intelligent systems that are engineered", "pSrc": "Pinker, Quillette, 26 Sept", "a": "The AI can’t design the website if it ceases to exist.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "not by nature; those drives come from evolution", "aShort": "yes, from pursuing goals and flawed training"}, {"short": "Could AI gain power, with or without us?", "long": "Could AI gain power, with our help or without it?", "p": "to ‘give an AI control’ of a factory is to delegate goals chosen by its owners within limits they can revoke", "pSrc": "Pinker, Quillette, 23 Nov", "a": "But of course humans will grant AI access to infrastructure and factories.", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, control can be taken back; faults get fixed", "aShort": "yes, money drives it; a bad AI would hide"}, {"short": "Can anyone put a real number on it?", "long": "Can anyone put a real number on this?", "p": "not forecasts but moods with decimal points", "pSrc": "Pinker, Quillette, 23 Nov", "a": "saying ‘I think there’s something like a 5% chance this will erupt in the next week’ gives you all the information you need to know", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, the numbers are moods", "aShort": "yes, honest odds say what experts think"}, {"short": "Does warning of doom help?", "long": "Does warning of doom help?", "p": "It licenses recklessness", "pSrc": "Pinker, Quillette, 23 Nov", "a": "isn’t this a fully general argument against anyone ever saying that any bad thing might happen?", "aSrc": "Alexander, Astral Codex Ten, 6 Oct", "pShort": "no, it breeds recklessness", "aShort": "yes, it is denial that backfires"}]};
 function build(){
-  function person(parent,x,y,sc,col){var g=mk('g',{transform:'translate('+x+','+y+') scale('+sc+')'},parent),w=f1(2.6/sc),st='stroke:'+(col||INK);
-    mk('path',{d:blob(rng(Math.round(x*7+y*3)),13),transform:'translate(0,-52)',class:'ink','stroke-width':w,style:st},g);
-    mk('path',{d:'M0,-38L0,2M-17,-18L0,-28L17,-18M0,2L-13,36M0,2L13,36',class:'ink','stroke-width':w,style:st},g);return g;}
+  /* cut-out heads (greyscale, facing each other): x is the centre, y the chin */
+  var HEADS=[['pinker-head.png',424/460],['alexander-head.png',355/400]];
+  function headPic(parent,i,x,y,ht){var w=ht*HEADS[i][1];return mk('image',{href:HEADS[i][0],x:f1(x-w/2),y:f1(y-ht),width:f1(w),height:ht},parent);}
+  function body(parent,x,y,sc,col){var g=mk('g',{transform:'translate('+x+','+y+') scale('+sc+')'},parent);
+    mk('path',{d:'M0,-44L0,2M-19,-16L0,-28L19,-16M0,2L-13,36M0,2L13,36',class:'ink','stroke-width':f1(3/sc),style:'stroke:'+col},g);return g;}
   /* text wrapped to a width, as tspans; returns {el, n} */
   function wrap(parent,str,x,y,maxW,lh,attrs){var el=mk('text',attrs||{},parent),words=str.split(' '),line=[],n=0,ts=null,all=[];
     function nl(){ts=mk('tspan',{x:x,y:y+n*lh},el,'');all.push(ts);n++;}
@@ -220,12 +226,12 @@ function build(){
   ['1 · the exchange','2 · five questions','3 · where they split'].forEach(function(c){chapEl[c]=init(mk('text',{x:60,y:52,class:'mono','font-size':22,style:'fill:#66665f'},head,c),{o:0});});
 
   /* 1. the two of them, and their conclusions */
-  var gWho=mk('g'),who=[[480,'Steven Pinker',INK,'far-fetched'],[1120,'Scott Alexander',BLUE,'about 25–30%']].map(function(p,i){
-    var g=init(mk('g',{},gWho),{o:0,y:12}),fig=person(g,p[0],300,2.4,p[2]);
+  var gWho=mk('g',{transform:'translate(0,50)'}),who=[[480,'Steven Pinker',INK,'sceptical'],[1120,'Scott Alexander',BLUE,'a 25-30% chance']].map(function(p,i){
+    var g=init(mk('g',{},gWho),{o:0,y:12}),fig=body(g,p[0],326,1.6,p[2]);headPic(g,i,p[0],270,180);
     mk('text',{x:p[0],y:440,'text-anchor':'middle',class:'serif','font-size':58,'font-weight':500,style:'fill:'+p[2]},g,p[1]);
     var v=init(mk('g',{},gWho),{o:0});
     mk('text',{x:p[0],y:520,'text-anchor':'middle',class:'serif','font-size':46,'font-style':'italic',style:'fill:'+p[2]},v,'“'+p[3]+'”');
-    mk('text',{x:p[0],y:566,'text-anchor':'middle',class:'mono','font-size':24,style:'fill:#66665f'},v,i?'chance AI wipes out humanity':'that AI wipes out humanity');
+    mk('text',{x:p[0],y:566,'text-anchor':'middle',class:'mono','font-size':24,style:'fill:#66665f'},v,i?'that AI wipes out humanity':'that AI will wipe out humanity');
     return{g:g,v:v};});
   var vsLine=stroke(gWho,hand([[700,500],[740,488],[780,512],[820,488],[860,512],[900,500]],false,1.2,9),2.4);
 
@@ -254,10 +260,11 @@ function build(){
   /* the focus panel for each question */
   var panels=DATA.qs.map(function(q,i){var g=init(mk('g'),{o:0});
     var qq=wrap(g,q.long,610,170,930,52,{class:'serif','font-size':44,'font-weight':500});
-    var uy=170+(qq.n-1)*52+16,ul=stroke(g,hand([[610,uy],[610+Math.min(930,q.long.length*19),uy+2]],false,1.3,60+i),3,{});
-    var top=uy+58;
+    var uy=170+(qq.n-1)*52+16,ul=stroke(g,hand([[610,uy],[610+Math.max(qq.w(0),qq.w(1)),uy+2]],false,1.3,60+i),3,{});
+    var top=uy+96;
     var cards=[['Pinker',INK,q.p,q.pSrc,610],['Alexander',BLUE,q.a,q.aSrc,1090]].map(function(c,j){var cg=init(mk('g',{},g),{o:0,y:10});
-      mk('text',{x:c[4],y:top,class:'mono','font-size':26,'font-weight':500,style:'fill:'+c[1]},cg,c[0]);
+      headPic(cg,j,c[4]+36,top+12,78);
+      mk('text',{x:c[4]+86,y:top-14,class:'mono','font-size':26,'font-weight':500,style:'fill:'+c[1]},cg,c[0]);
       var hg=mk('g',{},cg),tx=wrap(cg,'“'+c[2]+'”',c[4],top+52,440,40,{class:'serif','font-size':31,'font-style':'italic',style:'fill:'+c[1]});
       var hls=[];for(var k=0;k<tx.n;k++){hls.push(hlLine(hg,c[4]-4,top+52+k*40-10,tx.w(k)+10,80+i*9+j*4+k));}
       mk('text',{x:c[4],y:top+52+tx.n*40+12,class:'mono','font-size':19,style:'fill:#66665f'},cg,c[3]);
@@ -265,17 +272,24 @@ function build(){
     return{g:g,ul:ul,cards:cards};});
 
   /* 3. the whole tree, with both answers on each branch */
-  var gWhole=init(mk('g'),{o:0}),wRoot=init(mk('g',{},gWhole),{o:0});
-  wrap(wRoot,DATA.top,60,320,300,44,{class:'serif','font-size':36,'font-weight':500});
-  mk('text',{x:60,y:500,class:'mono','font-size':20,style:'fill:'+INK},wRoot,'Pinker: far-fetched');
-  mk('text',{x:60,y:530,class:'mono','font-size':20,style:'fill:'+BLUE},wRoot,'Alexander: about 25–30%');
-  var wNodes=DATA.qs.map(function(q,i){var y=130+i*120,g=init(mk('g',{},gWhole),{o:0});
-    var br=stroke(gWhole,'M372,400C430,400 400,'+(y-9)+' 470,'+(y-9),2.4);
-    mk('text',{x:486,y:y,class:'serif','font-size':29,'font-weight':500},g,q.short);
-    mk('text',{x:486,y:y+36,class:'serif','font-size':23,style:'fill:'+INK},g,'Pinker: '+q.pShort);
-    mk('text',{x:486,y:y+66,class:'serif','font-size':23,style:'fill:'+BLUE},g,'Alexander: '+q.aShort);
-    var fork=init(mk('path',{d:blob(rng(90+i),9),fill:RED},mk('g',{filter:'url(#paint)'},g)),{x:462,y:y-9,s:0});
+  var gWhole=init(mk('g',{transform:'translate(0,14)'}),{o:0}),wRoot=init(mk('g',{},gWhole),{o:0});
+  wrap(wRoot,DATA.top,60,400,290,44,{class:'serif','font-size':36,'font-weight':500});
+  [['Pinker',INK,'sceptical',860],['Alexander',BLUE,'about 25–30%',1220]].forEach(function(c,j){headPic(wRoot,j,c[3]+50,202,112);
+    mk('text',{x:c[3]+118,y:142,class:'serif','font-size':32,'font-weight':500,style:'fill:'+c[1]},wRoot,c[0]);
+    mk('text',{x:c[3]+118,y:178,class:'mono','font-size':21,style:'fill:'+c[1]},wRoot,c[2]);});
+  var wNodes=DATA.qs.map(function(q,i){var y=258+i*88,g=init(mk('g',{},gWhole),{o:0});
+    var br=stroke(gWhole,'M356,440C420,440 384,'+(y+6)+' 446,'+(y+6),2.4);
+    mk('line',{x1:470,y1:y-36,x2:1540,y2:y-36,stroke:'#d8d8d1','stroke-width':1.5},g);
+    wrap(g,q.short,470,y,350,31,{class:'serif','font-size':27,'font-weight':500});
+    wrap(g,q.pShort,860,y,320,31,{class:'serif','font-size':25,style:'fill:'+INK});
+    wrap(g,q.aShort,1220,y,325,31,{class:'serif','font-size':25,style:'fill:'+BLUE});
+    var fork=init(mk('path',{d:blob(rng(90+i),9),fill:RED},mk('g',{filter:'url(#paint)'},g)),{x:450,y:y+6,s:0});
     return{g:g,br:br,fork:fork};});
+  /* what they share, so the picture is not only the differences */
+  var wAgree=init(mk('g',{},gWhole),{o:0});
+  mk('line',{x1:470,y1:662,x2:1540,y2:662,stroke:'#d8d8d1','stroke-width':1.5},wAgree);
+  mk('text',{x:470,y:708,class:'serif','font-size':27,'font-weight':500,style:'fill:'+GREEN},wAgree,'Both agree');
+  mk('text',{x:860,y:708,class:'serif','font-size':25,style:'fill:'+GREEN},wAgree,'AI keeps getting smarter; AI cyberattacks are a danger');
 
   /* end card */
   var gEnd=mk('g');
@@ -338,6 +352,7 @@ function build(){
   set(gWhole,'o',t,1);tw(wRoot,'o',t+.3,.6,1);
   wNodes.forEach(function(n,i){tw(n.br,'d',t+.6+i*.3,.5,1,sine);tw(n.g,'o',t+.8+i*.3,.5,1);});
   wNodes.forEach(function(n,i){tw(n.fork,'s',A.split+i*.18,.6,1,out);});
+  tw(wAgree,'o',A.ask+.4,.7,1);
 
   /* 6. End card */
   s=scene('Reason Commons','',Math.round((A.end-T0+4.5)*100)/100);t=s.t0;
@@ -420,7 +435,8 @@ function start(){
   window.scenes=scenes;window.caps=caps;document.documentElement.dataset.ready='1';
 }
 var fonts=['500 46px Literata','italic 400 34px Literata','400 40px "IBM Plex Mono"','500 40px "IBM Plex Mono"'];
-var ready=document.fonts&&document.fonts.load?Promise.all(fonts.map(function(f){return document.fonts.load(f,'How likely “”');})):Promise.resolve();
+var pics=['pinker-head.png','alexander-head.png','cohoon-page.jpg'].map(function(u){var i=new Image();i.src=u;return i.decode().catch(function(){});});
+var ready=document.fonts&&document.fonts.load?Promise.all(pics.concat(fonts.map(function(f){return document.fonts.load(f,'How likely “”');}))):Promise.resolve();
 Promise.race([ready,new Promise(function(r){setTimeout(r,3000);})]).then(start,start);
 })();
 </script>
