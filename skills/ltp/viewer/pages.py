@@ -721,7 +721,7 @@ def shell(*, title, description, depth, body, nav=None, c=None, page="", head=""
 </main>
 <footer class="site-foot"><div class="wrap">
 <div><a class="brand foot-brand" href="{up}index.html">{LOGO}<span>Reason Commons</span></a><p>Thinking that accumulates.<br>A collaboration between Rufus Pollock and David Joseph.</p></div>
-<nav aria-label="Further reading"><a href="{site_link(c, "/explainers")}">Read the series</a><a href="{site_link(c, "/ltp")}">The method underneath</a><a href="{site_link(c, "/skills")}">Use the skill</a><a href="{site_link(c, "/about")}">About</a><a href="{site_link(c, "/demos")}">More demos</a></nav>
+<nav aria-label="Further reading"><a href="{site_link(c, "/explainers")}">Read the series</a><a href="{site_link(c, "/ltp")}">The method underneath</a><a href="{site_link(c, "/skills")}">Use the skill</a><a href="{site_link(c, "/about")}">About</a></nav>
 <p class="foot-note">{"A private view made on this computer by the ltp skill. Nothing here is published, and nothing you do here is sent anywhere." if private else "A static, read-only demonstration. Nothing here is live, and nothing you do here is sent anywhere."} <a href="{site_link(c, "/")}">{"Visit the Reason Commons site" if private else "Back to the main site"} ↗</a></p>
 </div></footer>
 </body>
