@@ -12,7 +12,8 @@
    One 1600 x 900 SVG stage, scaled to fit. Everything on it is a function of time (see the timeline in the script),
    so it can be paused, sought and stepped. The voiceover (voiceover.mp3, one continuous take) is the clock; the timeline is timed to it,
    and every sentence of the script is also an on-screen caption (voiceover.json), so it works with the sound off.
-   Add ?t=<seconds> to open paused at a moment, ?rm=1 to force the reduced-motion (step through) version. */
+   Add ?t=<seconds> to open paused at a moment, ?rm=1 for the step-through (slides) version.
+   Nothing moves until Play is pressed, so people whose device asks for reduced motion get the same cover, plus a link to the slides. */
 :root{
   --paper:#f6f6f3; --paper-2:#ecece7; --ink:#1c1c1a; --muted:#66665f; --rule:#d8d8d1;
   --green:#2c6a3b; --red:#bf4426;
@@ -45,6 +46,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
 .render .player{width:100vw}
 .render .ctl,.render .bar,.render .grain,.render .startbtn{display:none!important}
 /*COVER-CSS-END*/
+.slides{font-family:var(--mono);font-size:clamp(12px,1.25cqw,16px);color:var(--muted)}
 .bar{height:16px;display:flex;align-items:center;cursor:pointer;position:relative;touch-action:none}
 .bar::before{content:"";position:absolute;left:0;right:0;height:1px;background:var(--rule)}
 .bar .fill{position:relative;height:3px;background:var(--ink);width:0}
@@ -104,7 +106,7 @@ svg text{fill:var(--ink);white-space:pre}
 var NS='http://www.w3.org/2000/svg', svg=document.getElementById('s');
 var INK='#1c1c1a', MUTED='#66665f', GREEN='#2c6a3b', RED='#bf4426';
 var params=new URLSearchParams(location.search);
-var RM=params.has('rm') ? params.get('rm')!=='0' : matchMedia('(prefers-reduced-motion: reduce)').matches;
+var RM=params.has('rm')&&params.get('rm')!=='0';
 if(RM) document.documentElement.classList.add('rm');
 /*COVER-JS-START*/
 var RENDER=params.has('render');
@@ -557,7 +559,8 @@ function start(){
   else if(RM){show(0);}
   else if(RENDER){show(0);pause();if(params.has('cover'))document.getElementById('cover').hidden=false;}
   else{var sb=document.getElementById('start'),cv=document.getElementById('cover');show(DUR);playBtn.textContent='play';cv.hidden=false;
-    sb.onclick=function(e){e.stopPropagation();cv.hidden=true;show(0);play();};}
+    sb.onclick=function(e){e.stopPropagation();cv.hidden=true;show(0);play();};
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches){var sl=document.createElement('a');sl.className='slides';sl.href='?rm=1';sl.textContent='or step through it as slides';sl.onclick=function(e){e.stopPropagation();};cv.appendChild(sl);}}
   window.scenes=scenes;window.caps=caps;document.documentElement.dataset.ready='1';
 }
 var fonts=['500 46px Literata','italic 400 34px Literata','400 40px "IBM Plex Mono"','500 40px "IBM Plex Mono"'];
