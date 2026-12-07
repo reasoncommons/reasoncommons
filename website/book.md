@@ -1,6 +1,6 @@
 ---
 title: Book a session
-description: Bring a real issue and work it through live with Rufus Pollock or David Joseph. Free, 15 minutes, on a video call.
+description: Bring a real issue and work it through live with Rufus Pollock & David Joseph. Free, 15 minutes, on a video call.
 showToc: false
 ---
 
