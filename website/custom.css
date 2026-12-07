@@ -502,6 +502,7 @@ a.rc-card:hover {
 .rch .rch-down a { background: transparent; color: var(--color-foreground); }
 .rch .rch-down a:hover { background: var(--color-foreground); color: var(--color-background); }
 .rch p.rch-down { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+.rch p.rch-down-note { margin-top: 12px; font-size: 15px; color: var(--rch-muted); }
 .rch .rch-down a.rch-go { background: var(--color-foreground); color: var(--color-background); }
 .rch .rch-down a.rch-go:hover { background: transparent; color: var(--color-foreground); }
 .rch p.rch-links a, .rch p.rch-footnav a { color: var(--color-foreground); text-decoration: underline; text-decoration-color: var(--rch-rule); text-decoration-thickness: 1px; text-underline-offset: 3px; }

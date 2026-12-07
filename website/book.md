@@ -24,7 +24,10 @@ We are not pitching a product. There is nothing to buy. Reason Commons is free a
 
 ## Pick a time
 
-<!-- TODO: replace https://cal.com/REPLACE-ME with the real Cal.com booking link (only place it appears) -->
-<iframe src="https://cal.com/REPLACE-ME" title="Book a session with Rufus Pollock or David Joseph" width="100%" height="700" style="border:0;" loading="lazy"></iframe>
+This is David's calendar. Choose 15 or 30 minutes, then a time.
+
+<iframe src="https://cal.com/david-joseph-9an7h1" title="Book a session with David Joseph" width="100%" height="700" style="border:0;" loading="lazy"></iframe>
+
+Calendar not showing? [Open it on Cal.com](https://cal.com/david-joseph-9an7h1).
 
 Not ready to book? [Try the skill yourself first](/skills), or read [how the method works](/ltp).
