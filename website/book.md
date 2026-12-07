@@ -4,7 +4,7 @@ description: Bring a real issue and work it through live with Rufus Pollock & Da
 showToc: false
 ---
 
-We just want to help, we aren't pitching 😉 Reason Commons is free and open source, and we are passionate about people using the method to improve their businesses, organizations and societies.
+We just want to help and we aren't pitching. Reason Commons is free and open source, and we are passionate about people using the method to improve their businesses, organizations and societies.
 
 <iframe class="rc-book" src="https://cal.com/david-joseph-9an7h1/15min" title="Pick a time for a 15 minute session with David Joseph" style="border:0;"></iframe>
 
