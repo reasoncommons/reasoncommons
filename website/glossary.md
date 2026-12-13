@@ -40,6 +40,10 @@ LTP. A set of six linked diagrams — the [trees](#the-six-trees) — for gettin
 
 The one thing that most limits a system from getting more of its goal. In the LTP it is usually a policy, habit or belief rather than a physical bottleneck, and the [Current Reality Tree](#current-reality-tree) is how you find it.
 
+### Throughput
+
+What counts as progress: the rate at which a system turns out what it exists for, counted when it reaches the people it is for, not when work moves around inside. Patients treated a day, not appointments booked; for a business, money coming in from sales. A [constraint](#constraint) only means something relative to throughput: it is whatever most limits it. Where the goal isn't money, throughput is often hard to count, and a careful mix of numbers and judgement, or the [undesirable effects](#undesirable-effect) going away, stands in for it. More on the [throughput page](/throughput).
+
 ### Sufficiency logic
 
 "If A, then B." Reading a link as *A is enough to cause B*. Used in the [Current Reality Tree](#current-reality-tree), [Future Reality Tree](#future-reality-tree) and [Transition Tree](#transition-tree). When one cause isn't enough on its own, several are joined with an **AND** (often drawn as an ellipse across the arrows).

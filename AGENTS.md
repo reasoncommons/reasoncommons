@@ -26,7 +26,7 @@ Reason Commons helps people and groups work out what they are trying to achieve 
 | Resume the Rufus–David collaboration, funding work | Private repo [reasoncommons/product](https://github.com/reasoncommons/product) (moved 2026-10-21): bead `rcp-a4l` (START HERE) and `collab/reason-commons.yaml` there; workflow in [docs/beads-reasoning.md](docs/beads-reasoning.md) |
 | Internal **gold-standard toy fixture** for testing skills (tree, doc, annotations) | `claim-tree-annotation.md` |
 | Static animated demo of the 4-step vision | `website/claim-tree-annotation-demo/` |
-| Reason Commons skill (ltp) — install + copy-paste prompts | `skills/` (see `skills/README.md`); `skills/ltp-v2/` is the faster, draft-first variant, invoked as `/ltp-v2` |
+| Reason Commons skill (ltp) — install + copy-paste prompts | `skills/` (see `skills/README.md`); `skills/ltp-v2/` is the draft-first variant we recommend installing (with `ltp`, whose schema and scripts it uses), invoked as `/ltp-v2` |
 | **Writing a scrolling visual explainer** — principles, patterns, worked teardown | [standalone scrollable-explainer skill](https://github.com/rufuspollock/scrollable-explainer/blob/main/SKILL.md) — **read before drafting scrolling explainers** |
 | The explainer series itself | `website/explainers/`; process material in `docs/marketing/explainers/` |
 | **Marketing and content pieces** (records, social copy, media for each explainer and post) | Private repo [reasoncommons/marketing](https://github.com/reasoncommons/marketing), `pieces/` |

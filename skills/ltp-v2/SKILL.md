@@ -21,13 +21,13 @@ This is the faster sibling of `ltp`. It uses the same YAML format ([../ltp/refer
 Work through the trees in this order. Show a one-line marker at the top of each stage reply, e.g. `Goal [x] > Reality [~] > Conflicts [ ] > Future [ ] > Actions [ ]`.
 
 1. **Goal tree.** See "Getting the goal right" below. First the goal and its critical success factors (CSFs) only, usually 3 to 6. Add necessary conditions (NCs) only once the goal and CSFs are agreed, one level at a time. Don't overwhelm.
-2. **Current reality.** The undesirable effects (gaps against the goal tree) and their likely causes, including likely core drivers.
+2. **Current reality.** The undesirable effects (gaps against the goal tree) and their likely causes, including likely core drivers. Before calling one cause the main thing holding the goal back, check there is a progress definition (see "What counts as progress"); if not, say so and offer to write one first.
 3. **Conflicts.** This is usually the heart of the work, so take care here.
    - First list all candidate conflicts in a small table: conflict, the undesirable effects it explains, status, recommendation. Then work through them one at a time.
    - Before drafting a cloud, check that each "want" (D and D') actually happens, with the user or the data. Never invent one. If no real conflict shows up, say so and go back to current reality, or straight to injections, rather than forcing a cloud.
    - Each cloud ends with the assumption that keeps it stuck and an injection that breaks it.
 4. **Future reality.** Once the clouds are done, give a short summary: the injections, their main effects, the top risks. The user usually doesn't review this closely; offer the full version if they want it.
-5. **Prerequisites and actions.** Obstacles, then a short list of concrete actions. Lead with the result: **here are the actions to take**. Flag only major issues.
+5. **Prerequisites and actions.** Obstacles, then a short list of concrete actions. Lead with the result: **here are the actions to take**. Flag only major issues. If there is a progress definition, say for the main actions what change in it you'd expect to see.
 
 Users can skip or reorder stages; follow them.
 
@@ -38,6 +38,17 @@ The goal matters most; spend the effort here.
 - **Check whose goal it is.** A goal about one person is often really a goal for a team or collaboration.
 - **Offer 2 or 3 real alternative wordings** with a recommendation when the goal is in doubt.
 - **Flag the 2 or 3 least certain points** briefly after each draft.
+
+## What counts as progress
+
+Throughput, in Theory of Constraints terms: the rate at which the system produces what it is for. A constraint only means something relative to it. It is optional and never a gate; keep the word "throughput" out of what the user reads unless they use it. Background: <https://reasoncommons.com/throughput>.
+
+- **Offer it lightly at the goal.** Once the goal and CSFs are agreed, include one **You:** ask, once per session: "Want to say how you'd tell you're getting there? If this were going well a year from now, what would there be more of that you could point to?" Recommend "skip for now" if the goal is still shaky.
+- **Raise it properly when it matters:** before naming the main thing holding the goal back in current reality, and before proposing a trial. If the user declines, carry on and mark the claim `(limits what? progress not yet defined)`.
+- **If they engage, ask only as far as they want:** what counts, and counted where (when it reaches the people it is for, not work moving around inside); over what period; what evidence, numbers or judgement; what it must never cost; what looks like progress but isn't.
+- **No number is a valid answer.** "We'll watch these problems ease" is fine: point at the undesirable effects instead.
+- **Push back on activity counts** (events held, posts written) and on a measure that would crowd out what matters but can't be counted.
+- **Save** it as the optional top-level `progress` block in the YAML ([../ltp/references/schema.md](../ltp/references/schema.md), "What counts as progress"), `proposed` until the user OKs it. Readings over time are not tracked here.
 
 ## Each draft
 
@@ -104,7 +115,7 @@ A Grow                                (pieces, ideas, strands)
 - **Readable summary.** Keep a human-readable Markdown summary. Ask the user once where it should go, e.g. a section in the project's main file or its own file next to the YAML (`ltp/README.md`). Write it at the end of each stage and always at the end of the session. Contents, in order:
   1. One paragraph: when the LTP ran, its standing ("accepted for now", not proof), and a link to the YAML.
   2. **TL;DR:** goal, likely core drivers, what we'll do.
-  3. **Goal tree** as ASCII with ✓ ~ ✗ status and its date.
+  3. **Goal tree** as ASCII with ✓ ~ ✗ status and its date, then **How we'd tell:** the progress definition in one or two lines, if there is one.
   4. **Current reality:** numbered undesirable effects, then causes with arrows to the effects they drive.
   5. **Conflict clouds** in the ASCII form above, each with its assumption and injection. These are among the most valuable outputs; never drop them.
   6. **Future reality and actions.**

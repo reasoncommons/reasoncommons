@@ -32,7 +32,7 @@ showSidebar: false
 <h2 class="rch-h2">Try it now, with nothing to install</h2>
 <p class="rch-body">Paste this into Claude, Codex or another AI agent, with your own question. It tells your AI to read our skill, then asks your question.</p>
 <div class="rch-prompt">
-<p>Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.</p>
+<p>Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp-v2/SKILL.md and use it.</p>
 <p>I want to think through: (your question, however rough).</p>
 </div>
 <p class="rch-body">You can begin with a goal, a problem, a conflict, a proposed change, an obstacle or a sequence of actions.</p>
@@ -43,18 +43,18 @@ showSidebar: false
 <div class="rc2-steps">
 <div>
 <p class="rch-step"><b>1</b> Add the skill to your agent</p>
-<p class="rch-body">Run one command in a terminal. It asks which agents to install the skill into.</p>
-<div class="rch-prompt"><p>npx skills add reasoncommons/reasoncommons -s ltp</p></div>
+<p class="rch-body">Run these two commands in a terminal. Each asks which agents to install into. The first adds <code>ltp-v2</code>, the one we recommend; the second adds <code>ltp</code>, which it uses to save and check your tree.</p>
+<div class="rch-prompt"><p>npx skills add reasoncommons/reasoncommons -s ltp-v2</p><p>npx skills add reasoncommons/reasoncommons -s ltp</p></div>
 </div>
 <div>
 <p class="rch-step"><b>2</b> Start a conversation</p>
-<p class="rch-body">Open your agent in a folder of your choice and say something like this. The agent notes what is said and keeps each person's name with their ideas.</p>
-<div class="rch-prompt"><p>Use the ltp skill to help me think through why customer quotes are late. My name is Alice. Keep the working state in reason-commons.yaml.</p></div>
+<p class="rch-body">Open your agent in a folder of your choice and call the skill by name, with a sentence on what you are trying to achieve. In Claude Code type <code>/ltp-v2</code>; in Codex, <code>&#36;ltp-v2</code>. It drafts a first version straight away for you to correct.</p>
+<div class="rch-prompt"><p>/ltp-v2 Help me think through why customer quotes are late. My name is Alice.</p></div>
 </div>
 <div>
 <p class="rch-step"><b>3</b> Come back to it</p>
 <p class="rch-body">Open the same folder later and pick up where you stopped. For a group, name people as they contribute; the skill does not guess who spoke.</p>
-<div class="rch-prompt"><p>Use the ltp skill and resume from reason-commons.yaml. Show me the most useful unfinished reasoning to work on next.</p></div>
+<div class="rch-prompt"><p>/ltp-v2 Pick up where we left off and show me what to work on next.</p></div>
 </div>
 </div>
 <p class="rch-links"><a href="/skills/install">The full manual: every command and option →</a></p>
@@ -64,14 +64,14 @@ showSidebar: false
 <p class="rch-body">Both help you work out what you are trying to achieve, what is in the way and what to do about it. Pick by how you like to work.</p>
 <div class="rc2-skills">
 <div class="rc2-skill">
-<h3 class="rch-h3"><code>ltp</code>Asks, then records your answer</h3>
-<p class="rch-body">Helps people work through a goal or problem in conversation and turn it into agreed next steps, keeping who said what, what is still unfinished, what was accepted and diagrams of it.</p>
-<p class="rch-body">Use it when you want to think something through with one person or a group. It is the one the steps above install.</p>
+<h3 class="rch-h3"><code>ltp-v2</code>Drafts, then lets you correct</h3>
+<p class="rch-body">The one we recommend. It drafts your goal straight away from a brief, notes or one sentence, works through the problem in a fixed order, checks its drafts before showing them, and ends on actions to take.</p>
+<p class="rch-body">Use it when you want to get to a usable picture and actions quickly. It is the one the steps above set you up with: call it by name, <code>/ltp-v2</code> in Claude Code, <code>&#36;ltp-v2</code> in Codex.</p>
 </div>
 <div class="rc2-skill">
-<h3 class="rch-h3"><code>ltp-v2</code>Drafts, then lets you correct</h3>
-<p class="rch-body">Faster, and still experimental. It drafts your goal straight away from a brief, notes or one sentence, works through the problem in a fixed order, checks its drafts before showing them, and ends on actions to take.</p>
-<p class="rch-body">Use it when you want a quick first draft to correct. Install it alongside <code>ltp</code> by running the same command with <code>-s ltp-v2</code>, then call it by name: <code>/ltp-v2</code> in Claude Code, <code>&#36;ltp-v2</code> in Codex.</p>
+<h3 class="rch-h3"><code>ltp</code>Asks, then records your answer</h3>
+<p class="rch-body">Builds the reasoning up one question at a time in conversation, keeping who said what, what is still unfinished, what was accepted and diagrams of it.</p>
+<p class="rch-body">Use it for slower, careful work with a group, or to share a commons on the site. The steps above install it too: say "Use the ltp skill to…".</p>
 </div>
 </div>
 <p class="rch-links"><a href="/blog/ltp-v2-side-by-side">See the two run on the same problem, side by side →</a></p>

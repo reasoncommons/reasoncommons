@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-label="How throughput fits with the rest. The goal is what you are for. Throughput says how you would know you are getting more of it. The constraint is what most limits throughput, and changes are aimed at the constraint. To one side, busy activity looks like progress but is not counted; floors set what throughput must never cost; and where progress cannot be counted, problems easing stand in for it.">
+<rect width="900" height="640" fill="#f6f6f3"/>
+<rect x="150.0" y="30" width="300" height="100" rx="10" fill="#ffffff" stroke="#1c1c1a" stroke-width="2"/>
+<text x="300.0" y="60" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c1c1a">Goal</text>
+<text x="300.0" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">what the group is for</text>
+<rect x="150.0" y="185" width="300" height="100" rx="10" fill="#e7f0e8" stroke="#2c6a3b" stroke-width="2"/>
+<text x="300.0" y="215" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#2c6a3b">Throughput</text>
+<text x="300.0" y="239" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">what counts as progress,</text>
+<text x="300.0" y="260" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">and how fast it comes</text>
+<rect x="150.0" y="340" width="300" height="100" rx="10" fill="#f7e6e0" stroke="#b94124" stroke-width="2"/>
+<text x="300.0" y="370" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#b94124">Constraint</text>
+<text x="300.0" y="394" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">what most limits throughput</text>
+<rect x="150.0" y="495" width="300" height="100" rx="10" fill="#ffffff" stroke="#1c1c1a" stroke-width="2"/>
+<text x="300.0" y="525" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c1c1a">Changes</text>
+<text x="300.0" y="549" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">aimed at the constraint,</text>
+<text x="300.0" y="570" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">judged by throughput</text>
+<line x1="300" y1="130" x2="300" y2="175" stroke="#1c1c1a" stroke-width="2.5"/><path d="M293,173 L300,185 L307,173 Z" fill="#1c1c1a"/><text x="314" y="162.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-style="italic" fill="#66665f">how would we know?</text>
+<line x1="300" y1="285" x2="300" y2="330" stroke="#1c1c1a" stroke-width="2.5"/><path d="M293,328 L300,340 L307,328 Z" fill="#1c1c1a"/><text x="314" y="317.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-style="italic" fill="#66665f">what holds it back?</text>
+<line x1="300" y1="440" x2="300" y2="485" stroke="#1c1c1a" stroke-width="2.5"/><path d="M293,483 L300,495 L307,483 Z" fill="#1c1c1a"/><text x="314" y="472.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-style="italic" fill="#66665f">what do we change?</text>
+<path d="M150.0,545 C40.0,545 40.0,235 144.0,235" fill="none" stroke="#2c6a3b" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M136.0,228 L150.0,235 L136.0,242 Z" fill="#2c6a3b"/>
+<text x="42.0" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-style="italic" fill="#2c6a3b" transform="rotate(-90 42.0 440.0)">did it go up?</text>
+<rect x="560" y="120" width="310" height="92" rx="10" fill="#ffffff" stroke="#1c1c1a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="715.0" y="150" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c1c1a">Activity</text>
+<text x="715.0" y="174" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">events held, posts written:</text>
+<text x="715.0" y="195" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">looks like progress, isn't counted</text>
+<rect x="560" y="250" width="310" height="92" rx="10" fill="#ffffff" stroke="#1c1c1a" stroke-width="2"/>
+<text x="715.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c1c1a">Floors</text>
+<text x="715.0" y="304" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">what it must never cost:</text>
+<text x="715.0" y="325" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">wellbeing, quality, the uncountable</text>
+<rect x="560" y="380" width="310" height="92" rx="10" fill="#ffffff" stroke="#1c1c1a" stroke-width="2"/>
+<text x="715.0" y="410" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c1c1a">Problems easing</text>
+<text x="715.0" y="434" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">when progress can't be counted,</text>
+<text x="715.0" y="455" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#66665f">watch what's going wrong fade</text>
+<line x1="560" y1="166" x2="458.0" y2="217" stroke="#66665f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="491.0" y="183.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#b94124">×</text>
+<line x1="560" y1="296" x2="458.0" y2="243" stroke="#66665f" stroke-width="2"/>
+<line x1="560" y1="426" x2="458.0" y2="265" stroke="#66665f" stroke-width="2"/>
+<text x="560" y="580" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#66665f">Throughput is a stand-in for the goal,</text>
+<text x="560" y="600" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#66665f">not the goal. Revisit it when it pulls wrong.</text>
+</svg>

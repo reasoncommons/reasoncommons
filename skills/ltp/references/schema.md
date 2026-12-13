@@ -95,6 +95,30 @@ Nodes may optionally contain lists of node IDs from any tree:
 
 Use only existing IDs and meaningful traces supported by the discussion. These fields express intended relationships, not proof that a solution works or that a causal claim has been accepted. Test substantive reasoning through proposed links, assumptions, and challenges. No cross-tree link is required merely to fill out the model.
 
+## What counts as progress (throughput)
+
+The optional top-level `progress` mapping records how the group would tell it is getting more of its goal: in Theory of Constraints terms, its throughput. It is a stand-in for the goal, not part of the goal tree, so it is not a node and never renders inside a tree. Older files remain valid without it. Background for agents: <https://reasoncommons.com/throughput>.
+
+```yaml
+progress:
+  text: People still practising a year after joining   # required: what counts, in plain words
+  goal: g1                     # optional: the goal node it measures
+  per: year                    # optional: the period for the rate
+  evidence:                    # optional: counts and/or what people report, and who judges
+    - short annual check-in conversation with each member
+  protect:                     # ask; may be empty: what it must never cost
+    - no pressure on anyone to stay
+  not_progress:                # optional: activity that looks like progress but doesn't count
+    - events held
+  indicators: [n3, n7]         # optional: undesirable effects whose easing stands in when it can't be counted
+  review: each quarter         # optional
+  status: proposed
+  contributions:
+    - {by: alice, attribution: explicit, mode: text}
+```
+
+`goal` and `indicators` must name nodes in the file. "No single number; we watch these problems ease" is a valid definition: give `text` and `indicators`. Write it as `proposed` until a person endorses it; `accepted` needs `accepted_by`, as for nodes. Readings over time are not stored here; record observed changes through feedback requests.
+
 ## Feedback commitments and outcome reports
 
 The optional top-level `feedback_requests` list is defined in [feedback.md](feedback.md) and validated by `scripts/feedback.py` through the standard validator. Older files remain valid without it. Each immutable request version captures the original intervention and expected outcome statements, required named `feedback_from` participants, optional observation timing and append-only attributed reports. It is independent of reasoning acceptance and project-change approval. A queue is derived from these records, not stored as a second source of truth. Feedback-only changes remain working state and do not create an accepted-reasoning snapshot.

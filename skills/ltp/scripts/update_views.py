@@ -214,6 +214,34 @@ def validate(state):
             for key in TRACES:
                 refs = node.get(key, [])
                 require(isinstance(refs, list) and all(ref in all_nodes for ref in refs), f"Unresolved {key}: {node['id']}")
+    validate_progress(state, people, all_nodes)
+
+
+def validate_progress(state, people, all_nodes):
+    """Optional top-level `progress`: what counts as progress towards the goal (throughput)."""
+    if "progress" not in state:
+        return
+    progress = state["progress"]
+    require(isinstance(progress, dict), "progress must be a mapping.")
+    require(isinstance(progress.get("text"), str) and progress["text"].strip(), "progress.text must say what counts as progress.")
+    require(progress.get("status", "proposed") in {"proposed", "accepted", "disputed"}, "Invalid progress.status.")
+    contributions = progress.get("contributions")
+    require(isinstance(contributions, list) and contributions, "progress needs contributions.")
+    for c in contributions:
+        require(isinstance(c, dict) and (c.get("by") in people or c.get("by") == "assistant"), "Unknown progress contributor.")
+    if progress.get("status") == "accepted":
+        endorsers = progress.get("accepted_by")
+        require(isinstance(endorsers, list) and endorsers and all(p in people for p in endorsers), "Accepted progress needs human accepted_by.")
+    if "goal" in progress:
+        require(progress["goal"] in all_nodes, "progress.goal must name a node.")
+    for key in ("evidence", "protect", "not_progress"):
+        value = progress.get(key, [])
+        require(isinstance(value, list) and all(isinstance(v, str) and v.strip() for v in value), f"progress.{key} must be a list of statements.")
+    indicators = progress.get("indicators", [])
+    require(isinstance(indicators, list) and all(ref in all_nodes for ref in indicators), "progress.indicators must name nodes.")
+    for key in ("per", "review"):
+        if key in progress:
+            require(isinstance(progress[key], str) and progress[key].strip(), f"progress.{key} must be text.")
 
 
 def accepted(state):

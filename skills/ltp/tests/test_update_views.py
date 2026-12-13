@@ -112,6 +112,41 @@ class ChangeAcceptanceTests(unittest.TestCase):
                     views.validate(self.state)
 
 
+class ProgressTests(unittest.TestCase):
+    def progress(self):
+        return {"text": "People still practising a year after joining", "goal": "n1", "per": "year",
+                "evidence": ["annual check-in conversation"], "protect": ["no pressure to stay"],
+                "not_progress": ["events held"], "indicators": ["n2"], "status": "proposed",
+                "contributions": [{"by": "alice", "attribution": "explicit", "mode": "text"}]}
+
+    def test_optional_and_valid(self):
+        views.validate(toy())
+        state = toy()
+        state["progress"] = self.progress()
+        views.validate(state)
+        state["progress"] = {"text": "Problems easing", "protect": [], "contributions": [{"by": "assistant"}]}
+        views.validate(state)
+
+    def test_invalid_progress_is_rejected(self):
+        cases = {"text": "", "goal": "missing", "indicators": ["missing"], "protect": "wellbeing",
+                 "status": "done", "contributions": []}
+        for key, value in cases.items():
+            with self.subTest(key=key):
+                state = toy()
+                state["progress"] = self.progress()
+                state["progress"][key] = value
+                with self.assertRaises(ValueError):
+                    views.validate(state)
+
+    def test_accepted_progress_needs_a_human_endorser(self):
+        state = toy()
+        state["progress"] = self.progress() | {"status": "accepted"}
+        with self.assertRaises(ValueError):
+            views.validate(state)
+        state["progress"]["accepted_by"] = ["alice"]
+        views.validate(state)
+
+
 class ViewTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()

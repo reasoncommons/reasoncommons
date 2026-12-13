@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A clinic drawn as a production line of five stations. Check-in can handle 60 patients a day, triage 45, the doctor 20, pharmacy 50, follow-up 40. Patients pile up before the doctor, and only 20 a day come out the end: that rate is the throughput.">
+<rect width="1200" height="630" fill="#f6f6f3"/>
+<text x="60" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#2c6a3b">THROUGHPUT</text>
+<text x="60" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#1c1c1a">What counts as progress: what comes out the end</text>
+<line x1="40" y1="340" x2="112" y2="340" stroke="#66665f" stroke-width="3"/>
+<path d="M112,332 L124,340 L112,348 Z" fill="#66665f"/>
+<text x="40" y="318" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#66665f">patients</text>
+<text x="40" y="374" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#66665f"></text>
+<rect x="120" y="250.0" width="152" height="180" fill="#e8e8e1" stroke="#1c1c1a" stroke-width="2"/>
+<text x="196.0" y="458" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1c1c1a">Check-in</text>
+<text x="196.0" y="484" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#66665f">could do 60 a day</text>
+<rect x="272" y="272.5" width="152" height="135" fill="#e8e8e1" stroke="#1c1c1a" stroke-width="2"/>
+<text x="348.0" y="458" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1c1c1a">Triage</text>
+<text x="348.0" y="484" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#66665f">could do 45 a day</text>
+<rect x="424" y="310.0" width="152" height="60" fill="#f3ddd6" stroke="#b94124" stroke-width="3"/>
+<text x="500.0" y="458" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#b94124">Doctor</text>
+<text x="500.0" y="484" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#66665f">could do 20 a day</text>
+<text x="500.0" y="510" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-style="italic" fill="#b94124">the constraint</text>
+<rect x="576" y="265.0" width="152" height="150" fill="#e8e8e1" stroke="#1c1c1a" stroke-width="2"/>
+<text x="652.0" y="458" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1c1c1a">Pharmacy</text>
+<text x="652.0" y="484" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#66665f">could do 50 a day</text>
+<rect x="728" y="280.0" width="152" height="120" fill="#e8e8e1" stroke="#1c1c1a" stroke-width="2"/>
+<text x="804.0" y="458" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1c1c1a">Follow-up</text>
+<text x="804.0" y="484" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#66665f">could do 40 a day</text>
+<circle cx="344.0" cy="292.4" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="358.8" cy="298.6" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="328.2" cy="328.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="407.4" cy="376.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="393.2" cy="306.6" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="371.9" cy="313.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="338.1" cy="292.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="341.9" cy="391.3" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="399.1" cy="376.8" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="396.4" cy="303.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="350.8" cy="355.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="390.1" cy="382.6" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="403.8" cy="290.4" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="378.3" cy="360.6" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="369.1" cy="301.3" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="366.0" cy="290.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="408.9" cy="383.9" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="372.9" cy="316.0" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="406.5" cy="348.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="404.1" cy="381.8" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="369.3" cy="329.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="377.7" cy="331.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="337.0" cy="316.6" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="397.6" cy="285.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="326.3" cy="355.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="348.1" cy="344.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="365.8" cy="321.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="414.7" cy="303.5" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="360.4" cy="304.3" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="380.8" cy="313.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="355.1" cy="369.6" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="351.8" cy="347.0" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="406.1" cy="292.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="327.7" cy="307.5" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="393.2" cy="353.9" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="344.1" cy="319.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="338.5" cy="335.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="326.0" cy="363.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="405.3" cy="394.6" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="390.3" cy="395.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="323.7" cy="314.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="411.8" cy="373.0" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="360.2" cy="393.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="379.7" cy="378.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="349.3" cy="303.0" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="363.3" cy="296.4" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="357.5" cy="395.4" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="352.8" cy="281.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="326.2" cy="300.3" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="394.9" cy="323.5" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="349.0" cy="291.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="413.3" cy="330.9" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="341.3" cy="287.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="327.1" cy="300.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="384.9" cy="298.0" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="325.8" cy="338.9" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="345.2" cy="399.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="333.4" cy="343.5" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="394.0" cy="329.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="413.9" cy="337.3" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="344.5" cy="329.3" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="325.4" cy="330.5" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="345.1" cy="386.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="399.3" cy="339.8" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="324.9" cy="310.5" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="344.5" cy="305.0" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="343.5" cy="384.4" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="335.2" cy="286.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="408.3" cy="347.8" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="414.1" cy="328.4" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="245.7" cy="363.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="232.1" cy="376.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="195.3" cy="278.9" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="160.2" cy="396.1" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="245.6" cy="403.7" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="175.7" cy="363.5" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="233.1" cy="361.4" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="235.0" cy="344.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="215.2" cy="367.9" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="167.3" cy="403.4" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="252.6" cy="276.2" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="254.4" cy="409.3" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="438.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="453.5" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="469.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="484.5" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="500.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="515.5" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="531.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="546.5" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="562.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="594.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="632.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="670.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="708.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="754.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="798.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<circle cx="842.0" cy="340" r="6" fill="#1c1c1a" opacity="0.8"/>
+<text x="370.0" y="256" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-style="italic" fill="#66665f">waiting</text>
+<line x1="880" y1="340" x2="972" y2="340" stroke="#2c6a3b" stroke-width="10"/>
+<path d="M968,320 L998,340 L968,360 Z" fill="#2c6a3b"/>
+<text x="1020" y="362" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="700" fill="#2c6a3b">20</text>
+<text x="1020" y="396" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#2c6a3b">patients seen</text>
+<text x="1020" y="420" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#2c6a3b">a day</text>
+<text x="60" y="588" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#66665f">However hard the others work, the clinic produces twenty a day: the narrowest step sets the number.</text>
+</svg>
