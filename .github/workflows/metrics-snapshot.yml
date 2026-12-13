@@ -26,12 +26,12 @@ jobs:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
         run: python3 apps/metrics/snapshot.py
       - name: Commit changes
-        if: always()
+        if: ${{ !cancelled() }}
         run: |
           git add docs/metrics
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Metrics snapshot $(date -u +%F)"
-          git pull --rebase
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main

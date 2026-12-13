@@ -7,11 +7,11 @@ How many people use the Reason Commons skills, collected automatically each week
 | File | What it is | Source | Read it as |
 |------|-----------|--------|-----------|
 | `skills-sh.csv` | All-time installs per skill, as of each snapshot date | [skills.sh](https://skills.sh) search API, fed by `npx skills add` | Weekly installs = difference between two snapshot dates |
-| `skill-fetches.csv` | Fetches of the no-install "try it" prompt URL, per day, file and agent family (claude, chatgpt, curl…) | Worker at `reasoncommons.com/raw/` (`apps/metrics/worker`) | Each fetch is roughly one person trying the skill without installing it |
+| `skill-fetches.csv` | Fetches of the no-install "try it" prompt URL, per day, file and agent family (claude, chatgpt, curl…) | Worker at `reasoncommons.com/raw/` (`apps/metrics/worker`) | A rough signal of people trying the skill without installing it. Bots and link previews count too, and anyone can inflate it, so watch the trend |
 | `github-traffic/clones.csv`, `views.csv` | Clones and repository page views per day, with unique counts | GitHub traffic API (keeps 14 days, so we keep the history) | Clones are noisy: CI, Flowershow syncs and our own machines count too. Watch the trend, not the number |
 | `github-traffic/referrers.csv`, `paths.csv` | Top referrers and pages over the 14 days before each snapshot | GitHub traffic API | Where repository visitors come from |
 
-Nothing here identifies a person. The Worker stores no IP address, cookie or full user agent, only a coarse agent family. The skills themselves send nothing: no telemetry, by decision.
+Nothing here identifies a person. The Worker stores no IP address, cookie or full user agent, only a coarse agent family; Cloudflare's own request logs are outside our control, as for any site behind it. The skills themselves send nothing: no telemetry, by decision.
 
 ## How it runs
 
@@ -27,4 +27,4 @@ Each source is independent: if one fails the others are still recorded and the r
 
 - GitHub traffic in Actions needs a `METRICS_TOKEN` repository secret: a fine-grained token for this repository with Administration read. The default Actions token cannot read traffic. Until it exists, traffic is collected only by local runs.
 - skills.sh lists a skill in its search only once it passes its own threshold. `reasoncommons/reasoncommons/ltp` and `ltp-v2` were not listed yet on 2026-12-13; the older `life-itself/reasoncommons/*` ids come from before the repository moved.
-- `skill-fetches.csv` starts once the Worker is deployed and the "try it" prompts point at `https://reasoncommons.com/raw/skills/ltp-v2/SKILL.md`. Deploy steps: `apps/metrics/README.md`. Counts can undercount slightly under concurrent hits (KV read-modify-write), and stop increasing above about 1,000 a day on the free plan, while serving carries on.
+- `skill-fetches.csv` starts once the Worker is deployed and the "try it" prompts point at `https://reasoncommons.com/raw/skills/ltp-v2/SKILL.md`. Deploy steps: `apps/metrics/README.md`. Counts can undercount slightly under concurrent hits (KV read-modify-write), and stop increasing above about 1,000 a day on the free plan, while serving carries on. Daily counts expire from KV after 90 days; the weekly snapshot keeps them here. `/raw/_stats.json` is cached for an hour.

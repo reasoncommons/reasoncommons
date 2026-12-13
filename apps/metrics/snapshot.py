@@ -31,7 +31,7 @@ WORKER_STATS_URL = "https://reasoncommons.com/raw/_stats.json"
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "docs" / "metrics"
-TODAY = dt.date.today().isoformat()
+TODAY = dt.datetime.now(dt.timezone.utc).date().isoformat()  # UTC, like GitHub and the Worker
 UA = "reasoncommons-metrics-snapshot"
 
 
