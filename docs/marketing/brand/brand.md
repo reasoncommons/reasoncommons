@@ -43,7 +43,7 @@ Primary: anyone who keeps discussing something that matters (a decision at work,
 
 | | |
 |---|---|
-| **Today** | A skill (`ltp`, and the draft-first `ltp-v2`) for Claude Code, Codex and other agents that support `SKILL.md` skills; or paste the skill file into any AI chat, which works with less. It drafts trees from what you say, pushes back, keeps who said what and records only what people accept. We use it on our own work, plus one outside session. |
+| **Today** | A skill (`ltp`, which drafts first) for Claude Code, Codex and other agents that support `SKILL.md` skills; or paste the skill file into any AI chat, which works with less. It drafts trees from what you say, pushes back, keeps who said what and records only what people accept. We use it on our own work, plus one outside session. |
 | **Demo** | The [annotation demo](../../../website/claim-tree-annotation-demo/index.html): a tree for "Can the world switch to clean energy in time?" with three reports read against it. |
 | **Next** | Pointing it at a pile of posts and getting back each position and where they fork; others answering in a shared tree. Say "next", not "you can". |
 | **Where status goes** | On feature pages and posts, at the feature. Not as a today/next block on the home page (Rufus, 2026-12-04). |
@@ -55,7 +55,7 @@ Plain, not clever. Gentle words for the key elements: thesis, question, discussi
 
 ### Simple first
 
-The full method can feel overwhelming. Rufus on the demos (2026-12-04): "I just feel overwhelmed … I want to run away." So we always start small and let depth come on request, the way the `ltp-v2` skill does: a short draft at once, a few branches, plain ASCII trees and simple two-axis sketches, one step at a time. On the site, a reader first sees one small tree they can take in at a glance (a question and three or four branches, the point of difference marked), never a full diagram set, a wall of nodes or every LTP stage at once. Depth sits one click away.
+The full method can feel overwhelming. Rufus on the demos (2026-12-04): "I just feel overwhelmed … I want to run away." So we always start small and let depth come on request, the way the `ltp` skill does: a short draft at once, a few branches, plain ASCII trees and simple two-axis sketches, one step at a time. On the site, a reader first sees one small tree they can take in at a glance (a question and three or four branches, the point of difference marked), never a full diagram set, a wall of nodes or every LTP stage at once. Depth sits one click away.
 
 ### What we are not
 

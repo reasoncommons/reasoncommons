@@ -17,14 +17,11 @@ A skill that helps people and groups work out what they are trying to achieve an
 
 ## Start here
 
-We recommend `ltp-v2`, the draft-first version. Install it together with `ltp`, which it uses for its file format and checker:
-
 ```sh
-npx skills add reasoncommons/reasoncommons -s ltp-v2
 npx skills add reasoncommons/reasoncommons -s ltp
 ```
 
-Each command asks which agents to install into. Then call it by name: in Claude Code type `/ltp-v2`; in Codex, `$ltp-v2`, followed by a brief or a sentence on what you are trying to achieve. The sections below on `ltp` still apply if you prefer the slower, question-by-question version.
+It asks which agents to install into. Then call it by name: in Claude Code type `/ltp`; in Codex, `$ltp`, followed by a brief or a sentence on what you are trying to achieve.
 
 To install it for one agent in every project:
 
@@ -46,49 +43,35 @@ https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SK
 
 An installed copy includes the skill's helper script and references, so installation is the best option.
 
-Previously installed `reason-commons`? Install `ltp` and remove the old skill from your agent to avoid duplicate discovery. Existing `reason-commons.yaml` working files and their history remain compatible.
+Previously installed `ltp-v2` or `reason-commons`? Both are now `ltp`. Install `ltp` again to get the current version, then remove the old skill, e.g. `npx skills remove ltp-v2`. Existing `reason-commons.yaml` working files and their history remain compatible.
 
-## What ltp-v2 does
+## What it does
 
-`ltp-v2` is the draft-first version we recommend. It drafts your goal straight away from a brief, notes or one sentence, works through the problem in a fixed order, critiques its drafts before showing them, asks when something is unclear, and ends on actions to take. Trees are plain text that fits a chat window, and it keeps a readable summary next to its saved state. See [how the two compare](/blog/ltp-v2-side-by-side).
+It drafts your goal straight away from a brief, notes or one sentence, works through the problem in a fixed order, critiques its drafts before showing them, asks when something is unclear, and ends on actions to take. Trees are plain text that fits a chat window. It keeps who said what and what has been accepted in a file, with a readable summary next to it. If you would rather build it up one question at a time, say so.
 
-Install it alongside `ltp`, which it borrows its file format and checker from:
-
-```sh
-npx skills add reasoncommons/reasoncommons -s ltp
-npx skills add reasoncommons/reasoncommons -s ltp-v2
-```
-
-It runs only when you ask for it by name. In Claude Code type `/ltp-v2`; in Codex, `$ltp-v2`. Then give it a brief or say in a sentence what you are trying to achieve. The skill itself: [skills/ltp-v2/SKILL.md](https://github.com/reasoncommons/reasoncommons/blob/main/skills/ltp-v2/SKILL.md).
-
-## The skills
-
-| Skill | What it does | Use it when |
-|-------|--------------|-------------|
-| [`ltp`](https://github.com/reasoncommons/reasoncommons/blob/main/skills/ltp/SKILL.md) | The question-by-question version. Helps people work through a goal or problem in conversation and turn it into agreed next steps, keeping who said what, what is still unfinished, what was accepted and diagrams of it | You want to think through a goal, problem, conflict, proposed change, obstacle or action with one person or a group |
-| [`ltp-v2`](https://github.com/reasoncommons/reasoncommons/blob/main/skills/ltp-v2/SKILL.md) (recommended) | The draft-first version: drafts the goal tree straight away from an SCQ or a short prompt, works through the trees in a fixed order, critiques drafts before showing them, shows trees as plain text and keeps a readable summary next to the state file. Runs only when called by name: `/ltp-v2` | You want a quick first draft to correct, rather than building it up one question at a time. Install with `-s ltp-v2` |
+The skill itself: [`ltp/SKILL.md`](https://github.com/reasoncommons/reasoncommons/blob/main/skills/ltp/SKILL.md).
 
 ## Start a reasoning conversation
 
 After installing, open your agent in the folder where you want the working state to live and paste a prompt like this:
 
 ```text
-Use the ltp skill to help me think through why customer quotes are late. My name is Alice. Keep the working state in reason-commons.yaml.
+Use the ltp skill to help me think through why customer quotes are late. My name is Alice.
 ```
 
-You can begin with a goal, a problem, a conflict, a proposed change, an obstacle or a sequence of actions. You do not need to know the method underneath or prepare a document. The agent will capture useful statements, keep contributors' names attached to their ideas, and ask one focused question at a time.
+You can begin with a goal, a problem, a conflict, a proposed change, an obstacle or a sequence of actions. You do not need to know the method underneath or prepare a document. The agent drafts a first version for you to correct, and keeps contributors' names attached to their ideas. Once you agree the goal, it saves the state in `ltp/reason-commons.yaml` unless you name another file.
 
 To resume later, open the same folder and say:
 
 ```text
-Use the ltp skill and resume from reason-commons.yaml. Show me the most useful unfinished reasoning to work on next.
+Use the ltp skill and resume where we left off. Show me the most useful unfinished reasoning to work on next.
 ```
 
 For a group, name people as they contribute. If speaker labels come from a transcript or voice system, give those labels to the agent; the skill does not guess who spoke.
 
 ### What the backlog is for
 
-The backlog is the reasoning that still needs attention: an observation that has not been connected or explained, a causal link that needs testing, an assumption to examine, or an objection to resolve. It is not a second task manager and it is not a list of every possible question. The agent keeps a small active subset, preserves the rest, and prefers working through existing reasoning before asking the group for more material.
+The backlog is the reasoning that still needs attention: an observation that has not been connected or explained, a causal link that needs testing, an assumption to examine, or an objection to resolve. It is not a second task manager and it is not a list of every possible question.
 
 Acceptance and backlog are separate. A person can accept a useful statement or connection while leaving a question about it in the backlog. Drawing an arrow does not by itself finish the reasoning.
 
@@ -101,7 +84,7 @@ After an accepted change, the helper validates the working YAML and saves one nu
 - The full view shows all currently accepted statements and accepted connections.
 - The latest-change view highlights what was added, changed or removed, with enough neighboring context to review the change.
 
-Proposals, disputes and backlog-only edits stay in the working YAML but do not create a new accepted snapshot. The YAML is the source of truth; the diagrams are derived views. The skill normally runs the helper and links both diagrams when accepted reasoning changes. Python with PyYAML is required; the current helper draws its SVG directly without Graphviz or a JavaScript renderer; see [`ltp/references/views.md`](https://github.com/reasoncommons/reasoncommons/blob/main/skills/ltp/references/views.md) for details.
+Proposals, disputes and backlog-only edits stay in the working YAML but do not create a new accepted snapshot. The YAML is the source of truth; the diagrams are derived views. The skill normally runs the helper when accepted reasoning changes; ask if you want to see the diagrams. Python with PyYAML is required; the current helper draws its SVG directly without Graphviz or a JavaScript renderer; see [`ltp/references/views.md`](https://github.com/reasoncommons/reasoncommons/blob/main/skills/ltp/references/views.md) for details.
 
 ### See your commons in the browser
 
@@ -134,7 +117,7 @@ Shared commons are published under [Creative Commons Attribution 4.0](https://cr
 ## Send this to a colleague
 
 ```text
-Try the LTP skill from Reason Commons to think through a goal, problem, conflict or plan together. Install it with `npx skills add reasoncommons/reasoncommons -s ltp-v2` and `npx skills add reasoncommons/reasoncommons -s ltp`, then type in your agent: "/ltp-v2 Help me think through [topic]. My name is [name]." It drafts a first version for you to correct and ends on actions to take. More: https://reasoncommons.com/skills
+Try the LTP skill from Reason Commons to think through a goal, problem, conflict or plan together. Install it with `npx skills add reasoncommons/reasoncommons -s ltp`, then type in your agent: "/ltp Help me think through [topic]. My name is [name]." It drafts a first version for you to correct and ends on actions to take. More: https://reasoncommons.com/skills
 ```
 
 ## For contributors
@@ -144,6 +127,7 @@ The explainer-writing skill has moved to its own repository: [Scrollable Explain
 ## For maintainers
 
 - Skills live at top level so they work outside one agent runtime. Link the skills you use into `.claude/skills/` for Claude Code or `.agents/skills/` for Codex. This repository tracks the Codex link for `ltp`.
+- `ltp-v2`, the draft-first version, became `ltp` on 2026-12-15 and replaced the earlier question-by-question instructions, which are [in Git history](https://github.com/reasoncommons/reasoncommons/blob/f8d5db1/skills/ltp/SKILL.md). The feedback, feedback-sync and onboarding references and scripts under `ltp/` are deprecated with them.
 - `ltp-project` and `ltp-visualize` were retired on 2026-10-21 with the Reason Commons app whose import format they served. `tree-gen`, `annotation-mapping`, `contribution-proposals`, `goal-alignment` and `project-ltp` were retired earlier. All remain in Git history.
 
 ## Canonical packages and public guide

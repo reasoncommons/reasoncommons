@@ -1,5 +1,7 @@
 # Expected outcomes and feedback
 
+> **Deprecated (2026-12-15).** Not part of the current skill, which no longer uses this. Kept because existing files, scripts and the Discord prototype still rely on it.
+
 For sharing between checkouts, follow [feedback-sync.md](feedback-sync.md). Refresh authorised shared records before deriving the queue, and sync after saving reports. Preserve immediate local capture when sharing fails; state whether sharing was verified. Routine sync does not endorse reasoning or authorise code changes.
 
 Use this when preparing a change trial, resuming a participant's session or recording their feedback. The shared reasoning YAML owns expectations and reports. Delivery journals may cache transport state but never determine whether a predicted outcome happened.

@@ -4,7 +4,7 @@ Reason Commons helps people and groups work out what they are trying to achieve 
 
 Read the public introduction at [reasoncommons.com](https://reasoncommons.com). This repository holds the shared reasoning, project work, installable skills and website. The earlier Reason Commons app (`Promise-Foundation/reason-commons`) is retired; what we offer is skills and integrations.
 
-**Try it:** `npx skills add reasoncommons/reasoncommons -s ltp-v2` and `npx skills add reasoncommons/reasoncommons -s ltp` (v2 uses ltp's file format), then type `/ltp-v2` in your agent with a real goal or problem. **Read one:** [our own commons](https://reasoncommons.com/demos/reason-commons-in-use/reason-commons/index.html), the accepted reasoning behind this project. **Licence:** MIT.
+**Try it:** `npx skills add reasoncommons/reasoncommons -s ltp`, then type `/ltp` in your agent with a real goal or problem. **Read one:** [our own commons](https://reasoncommons.com/demos/reason-commons-in-use/reason-commons/index.html), the accepted reasoning behind this project. **Licence:** MIT.
 
 ## Project map
 

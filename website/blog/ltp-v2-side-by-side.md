@@ -11,6 +11,8 @@ image: /blog/images/ltp-v2-side-by-side-hokusai-egrets.jpg
 
 ![Katsushika Hokusai, Egrets, from Album of Drawings at One Stroke, 1823](/blog/images/ltp-v2-side-by-side-hokusai-egrets.jpg)
 
+*Update, 15 December 2026: `ltp-v2` is now simply `ltp`, and replaces the original compared here. [Install it](/skills) with one command.*
+
 **The new `ltp-v2` skill drafts and lets you correct; the original `ltp` asks and then records your answer. On the same small problem, v2 reached a list of actions in four turns. The original was still checking the assumption those actions depend on.**
 
 ![The same brief, first reply: the original ltp opens with an introduction and a question; ltp-v2 opens with a draft goal tree and a short critique](/changelog/images/2026-11-16-ltp-v2-first-reply.png)
@@ -28,7 +30,7 @@ I looked back over a month of my own sessions with the original skill. Again and
 5. **It shows trees as plain text** narrow enough not to wrap in a chat window, and keeps a readable summary next to its saved state.
 6. **It has fewer approval steps.** No introduction screen, and "roughly right" counts as a yes.
 
-The original `ltp` is unchanged and still the default. ([Changelog entry](/changelog/2026-11-16-ltp-v2); [the skill](https://github.com/reasoncommons/reasoncommons/blob/main/skills/ltp-v2/SKILL.md); [how to install it](/skills#try-the-faster-version-ltp-v2).)
+The original `ltp` is unchanged and still the default. ([Changelog entry](/changelog/2026-11-16-ltp-v2); [the skill](https://github.com/reasoncommons/reasoncommons/blob/f8d5db1/skills/ltp-v2/SKILL.md); [how to install it](/skills).)
 
 ## How each runs
 

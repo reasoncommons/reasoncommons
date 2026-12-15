@@ -1,6 +1,6 @@
 # In-conversation diagrams
 
-The change-status diagram is written once as a Mermaid `flowchart`, then shown in whatever form the host can display. The topology rules in `SKILL.md` apply in every form: same nodes, same links, same joint conditions, no invented connections. Tree views are generated from the YAML by `scripts/render_view.py` (see the pan-and-zoom section below) rather than drawn by hand; they follow the same conventions.
+The change-status diagram is written once as a Mermaid `flowchart`, then shown in whatever form the host can display. The topology stays the same in every form: same nodes, same links, same joint conditions, no invented connections. Tree views are generated from the YAML by `scripts/render_view.py` (see the pan-and-zoom section below) rather than drawn by hand; they follow the same conventions.
 
 ## Choose the form
 
@@ -10,7 +10,7 @@ Choose from the actual conversation surface and its rendering guidance. Codex de
 2. **Inline widget** — when the host exposes an HTML rendering tool and native Mermaid is unavailable, or an interactive pan-and-zoom view is useful. In Claude apps this may be `show_widget`; follow the host's current rendering guidance rather than assuming the same tool exists in every desktop app. Render the Mermaid source with mermaid.js, as below. In the Claude desktop app's Code tab, use this form: the widget rendered Mermaid there on 20 October 2026, while native fenced rendering there is unverified.
 3. **ASCII or text outline** — on a surface without diagram rendering, or after its supported rendering forms fail. A terminal with Mermaid support can use the native form; use text when rendering is unavailable or disabled. If the surface's capabilities are unknown, say so and provide a readable fallback.
 
-In voice, follow the voice rules in `SKILL.md` and do not describe the diagram markup.
+In voice, do not describe the diagram markup.
 
 ## Mermaid conventions
 
@@ -44,7 +44,7 @@ flowchart LR
 
 ## Widget form
 
-Give the opening answer or recommendation in response text, call the widget tool with the diagram only, then place any necessary save result and alternatives before the final question or selection prompt. Do not repeat the diagram's content as a second report. A routine no-change turn needs no diagram; follow SKILL.md for when a diagram helps. Use a fresh render ID for each widget and replace `SOURCE` with the Mermaid source. Keep the initialisation exactly as shown; added flowchart options change how the host lays out labels and can cut text off:
+Give the opening answer or recommendation in response text, call the widget tool with the diagram only, then place any necessary save result and alternatives before the final question or selection prompt. Do not repeat the diagram's content as a second report. A routine no-change turn needs no diagram. Use a fresh render ID for each widget and replace `SOURCE` with the Mermaid source. Keep the initialisation exactly as shown; added flowchart options change how the host lays out labels and can cut text off:
 
 ```html
 <h2 class="sr-only">Change-status diagram: LAST CHANGE PROPOSED</h2>

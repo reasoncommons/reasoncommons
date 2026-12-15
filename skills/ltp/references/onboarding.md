@@ -1,5 +1,7 @@
 # First-session introduction
 
+> **Deprecated (2026-12-15).** Not part of the current skill, which no longer uses this. Kept because existing files, scripts and the Discord prototype still rely on it.
+
 A participant opening Reason Commons for the first time needs to know what the skill is for and what each type of message asks of them, especially before their first **Feedback request**. Show this introduction once per participant per repository, before the feedback queue and the ordinary agenda.
 
 ## When to show it

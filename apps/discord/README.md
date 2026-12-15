@@ -1,5 +1,7 @@
 # Reason Commons Discord prototype
 
+> **Deprecated (2026-12-15).** We do not run this bot. It was written for the earlier question-by-question `ltp` skill, and has not been tested with the draft-first version that replaced it. The earlier instructions are [in Git history](https://github.com/reasoncommons/reasoncommons/blob/f8d5db1/skills/ltp/SKILL.md).
+
 A single-host Python adapter gives the canonical [ltp skill](../../skills/ltp/SKILL.md) an explicit-invocation Discord surface. It uses Claude Agent SDK with API authentication, discord.py, SQLite and a local Mermaid renderer. The full skill package remains the source of reasoning instructions; it is not copied into this application.
 
 This is a locally verified prototype. No live Discord connection, funded model invocation or deployment has been verified. See the [implementation scope and evidence](../../docs/product/plans/2026-10-16-discord-bot.md). The older [MCP access plan](../../docs/product/plans/2026-07-06-discord-mcp-agent-access.md) describes a different direction of integration.

@@ -1,5 +1,7 @@
 # Sharing feedback with Git
 
+> **Deprecated (2026-12-15).** Not part of the current skill, which no longer uses this. Kept because existing files, scripts and the Discord prototype still rely on it.
+
 Use the same actual reasoning YAML for native sessions and the Discord host on one machine. Other checkouts synchronise that file through an explicitly authorised Git remote and branch. The YAML owns predictions and observations; local policy, baseline and delivery-status files are transport metadata. Sharing is not evidence of a predicted benefit or reasoning endorsement.
 
 ## Configure once per checkout
