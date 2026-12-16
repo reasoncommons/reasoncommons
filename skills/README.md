@@ -72,12 +72,12 @@ Acceptance and backlog are separate. A person can accept a useful statement or c
 
 New statements and connections begin as proposals. They become accepted only when a person explicitly endorses the identified item or fragment; silence and moving on do not count. A substantive objection marks the item disputed until it is resolved.
 
-After an accepted change, the helper validates the working YAML and saves one numbered snapshot of that turn's accepted state. It then updates two SVG diagrams for each affected tree:
+A helper script can draw what has been accepted. The skill doesn't run it as you go; ask for the diagrams when you want them. It checks the working YAML and saves one numbered snapshot of the accepted state, then updates two SVG diagrams for each affected tree:
 
 - The full view shows all currently accepted statements and accepted connections.
 - The latest-change view highlights what was added, changed or removed, with enough neighboring context to review the change.
 
-Proposals, disputes and backlog-only edits stay in the working YAML but do not create a new accepted snapshot. The YAML is the source of truth; the diagrams are derived views. The skill normally runs the helper when accepted reasoning changes; ask if you want to see the diagrams. Python with PyYAML is required; the current helper draws its SVG directly without Graphviz or a JavaScript renderer; see [`ltp/references/views.md`](ltp/references/views.md) for details.
+Proposals, disputes and backlog-only edits stay in the working YAML but do not create a new accepted snapshot. The YAML is the source of truth; the diagrams are derived views. Python with PyYAML is required; the current helper draws its SVG directly without Graphviz or a JavaScript renderer; see [`ltp/references/views.md`](ltp/references/views.md) for details.
 
 ### See your commons in the browser
 

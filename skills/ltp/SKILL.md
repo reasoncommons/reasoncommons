@@ -14,7 +14,7 @@ If the user would rather build it up one question at a time, do that instead of 
 **Resuming?** If the user names a state file, or there is a `ltp/reason-commons.yaml` or `reason-commons.yaml` here, read it first, say in a line or two where things stand, and carry on from there. Otherwise:
 
 1. **Find material.** Look for an SCQ (situation, complication, question), a project README, notes or a brief. If there is one, start from it and say which file. If not, ask one question: "In a sentence or two, what are you trying to achieve, and what's getting in the way?"
-2. **Draft at once.** No YAML, state file or participant set-up before the first draft. Set those up once the user accepts the goal.
+2. **Draft at once.** No YAML, state file, participant set-up or tool installs before the first draft; the file comes once the user accepts the goal. The first draft is the goal and its critical success factors only. Never draft several stages at once unless asked.
 3. **Play back dictated or long input** in about three lines before using it, flagging anything that looks mis-transcribed.
 
 ## Order
@@ -30,7 +30,10 @@ Work through the trees in this order. Show a one-line marker at the top of each 
    - Before drafting a cloud, check that each "want" (D and D') actually happens, with the user or the data. Never invent one. If no real conflict shows up, say so and go back to current reality, or straight to injections, rather than forcing a cloud.
    - Each cloud ends with the assumption that keeps it stuck and an injection that breaks it.
    - **One cloud is not the end of the stage.** Before future reality, show the whole table again with every status and ask: "Which others should we draw, or is this list complete?" Move on only when the user says it is complete or tells you to skip ahead. Accepting a cloud, or "go with your recs" on one, is not that. Until then the marker stays `Conflicts [~]`.
-4. **Future reality.** Once the user has agreed the conflict list is complete, give a short summary: the injections, their main effects, the top risks. The user usually doesn't review this closely; offer the full version if they want it.
+4. **Future reality.** Once the user has agreed the conflict list is complete, pull the clouds together in two short sections, then summarise the main effects and top risks of the injections you recommend taking.
+   - **Injections:** a numbered list across all the clouds, each with a short label, a one-line description and a recommendation: take, adapt or drop. End with which ones you would take together, and why. The user decides.
+   - **Assumptions:** one table per cloud: arrow (in plain words, e.g. "beds well kept needs founders to redo jobs"), assumption, does it hold (yes, no, unsure). Mark the weakest `[!]`.
+   - The user usually doesn't review the effects closely; offer the full version if they want it.
 5. **Prerequisites and actions.** Obstacles, then a short list of concrete actions. Lead with the result: **here are the actions to take**. Flag only major issues. If there is a progress definition, say for the main actions what change in it you'd expect to see.
 
 Users can skip or reorder stages; follow them.
@@ -115,7 +118,7 @@ A Grow                                (pieces, ideas, strands)
 
 - **YAML** is the full state. Once the goal is accepted, create it if none exists, per [references/schema.md](references/schema.md) (subject, participants, driver), using the file already in use, the one the user names, or `ltp/reason-commons.yaml` beside the project's material; say where it is once. Write new nodes as `proposed` with who contributed them; mark them `accepted` when the user OKs them ("go", "yes", "go with your recs"). Save after each change; don't narrate saves.
 - **Who said what.** Credit an idea to the person who had it, and to `assistant` only when it was yours. Never guess a speaker; ask. Silence or moving on is not acceptance. A real objection makes a node `disputed`, with the objection kept on it until it is resolved.
-- **Validate** with `python3 <skill-directory>/scripts/update_views.py <state.yaml>`. It needs PyYAML. If `import yaml` fails, make a throwaway venv (`python3 -m venv <tmp>/venv && <tmp>/venv/bin/pip install pyyaml`) and use its python; don't stop the session over it.
+- **No checker in the normal flow.** Re-read what you wrote: every link and reference must name a node that exists, and IDs must be unique. Don't install anything or run a script for this. Only the browser view, sharing and pull-request checks need the scripts; they check the file themselves.
 - **Merging nodes:** when two nodes merge, keep the survivor and add a note on it quoting the merged statement and its contributor, so the merge stays traceable.
 - **Readable summary.** Keep a human-readable Markdown summary. Ask the user once where it should go, e.g. a section in the project's main file or its own file next to the YAML (`ltp/README.md`). Write it at the end of each stage and always at the end of the session. Contents, in order:
   1. One paragraph: when the LTP ran, its standing ("accepted for now", not proof), and a link to the YAML.
@@ -123,8 +126,9 @@ A Grow                                (pieces, ideas, strands)
   3. **Goal tree** as ASCII with ✓ ~ ✗ status and its date, then **How we'd tell:** the progress definition in one or two lines, if there is one.
   4. **Current reality:** numbered undesirable effects, then causes with arrows to the effects they drive.
   5. **Conflict clouds** in the ASCII form above, each with its assumption and injection. These are among the most valuable outputs; never drop them.
-  6. **Future reality and actions.**
-  7. **Open questions.**
+  6. **Injections and assumptions:** the numbered injections with what was decided on each (take, adapt, drop), and the assumptions table for each cloud.
+  7. **Future reality and actions.**
+  8. **Open questions.**
 - Write tree output only to the YAML and the summary, not into other project docs, unless asked.
 - **End of each stage:** commit the YAML and summary if the project is a git repo (push only if the project's instructions say so), then give one status line, e.g. `Saved · committed · not pushed`. Outside a git repo, just `Saved`.
 
@@ -138,7 +142,7 @@ Read the reference only when its case comes up.
 
 | When | Do |
 |---|---|
-| "Show me our commons in the browser" | `python3 <skill-directory>/scripts/open_commons.py <state.yaml>`, then open the workspace it prints; see [references/views.md](references/views.md). It stays on this computer |
+| "Show me our commons in the browser" | `python3 <skill-directory>/scripts/open_commons.py <state.yaml>`, then open the workspace it prints; see [references/views.md](references/views.md). It stays on this computer. The scripts need PyYAML: if `import yaml` fails, make a throwaway venv (`python3 -m venv <tmp>/venv && <tmp>/venv/bin/pip install pyyaml`) and use its python |
 | A rendered diagram is asked for | [references/diagrams.md](references/diagrams.md) |
 | A group wants to share its commons on the Reason Commons site | [references/sharing.md](references/sharing.md), step by step, before doing anything |
 | The YAML is versioned in the repo and the change becomes a pull request that must show its reasoning | [references/pull-requests.md](references/pull-requests.md) |
