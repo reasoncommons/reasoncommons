@@ -15,7 +15,7 @@ Nothing here identifies a person. The Worker stores no IP address, cookie or ful
 
 ## How it runs
 
-`.github/workflows/metrics-snapshot.yml` runs `apps/metrics/snapshot.py` every Monday and commits changes here. Run it by hand from the Actions tab (Run workflow), or locally:
+`.github/workflows/metrics-snapshot.yml` runs `apps/metrics/snapshot.py` every Monday and commits changes here. GitHub traffic comes from a weekly local job instead (see caveats). Run either by hand: the Actions tab (Run workflow), or locally:
 
 ```sh
 GH_TOKEN=$(gh auth token) python3 apps/metrics/snapshot.py
@@ -25,6 +25,6 @@ Each source is independent: if one fails the others are still recorded and the r
 
 ## Status and caveats
 
-- GitHub traffic in Actions needs a `METRICS_TOKEN` repository secret: a fine-grained token for this repository with Administration read. The default Actions token cannot read traffic. Until it exists, traffic is collected only by local runs.
-- skills.sh lists a skill in its search only once it passes its own threshold. `reasoncommons/reasoncommons/ltp` and `ltp-v2` were not listed yet on 2026-12-13; the older `life-itself/reasoncommons/*` ids come from before the repository moved.
+- GitHub traffic needs a token with Administration read on the repository, which the Actions token lacks. It is collected by a weekly launchd job on Rufus's Mac (`apps/metrics/local/`, Thursdays) using his `gh` login; the Monday Action skips it. GitHub keeps 14 days, so a missed week loses nothing; two in a row lose the oldest days. A `METRICS_TOKEN` repository secret (fine-grained, this repository, Administration read) would let the Action collect it instead.
+- skills.sh lists a skill in its search only once it passes its own threshold. `reasoncommons/reasoncommons/ltp` appeared by 2026-12-17; `ltp-v2` not yet. The `life-itself/reasoncommons/*` ids are from before the repository moved.
 - `skill-fetches.csv` starts once the Worker is deployed and the "try it" prompts point at `https://reasoncommons.com/raw/skills/ltp-v2/SKILL.md`. Deploy steps: `apps/metrics/README.md`. Counts can undercount slightly under concurrent hits (KV read-modify-write), and stop increasing above about 1,000 a day on the free plan, while serving carries on. Daily counts expire from KV after 90 days; the weekly snapshot keeps them here. `/raw/_stats.json` is cached for an hour.

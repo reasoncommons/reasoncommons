@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.reasoncommons.metrics</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>HOME_PLACEHOLDER/.local/bin/reasoncommons-metrics-weekly</string>
+  </array>
+  <!-- Thursdays 10:00 local time; launchd runs a missed run when the Mac wakes. -->
+  <key>StartCalendarInterval</key>
+  <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>10</integer><key>Minute</key><integer>0</integer></dict>
+  <key>StandardOutPath</key><string>/tmp/reasoncommons-metrics.log</string>
+  <key>StandardErrorPath</key><string>/tmp/reasoncommons-metrics.log</string>
+</dict>
+</plist>
