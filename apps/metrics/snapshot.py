@@ -10,7 +10,7 @@ Writes CSV files under docs/metrics/ (see docs/metrics/README.md):
   skill-fetch Worker (apps/metrics/worker); skipped until the Worker is live
 
 Standard library only. GitHub traffic needs a token with push/admin read access
-to the repository in GH_TOKEN (or GITHUB_TOKEN). Each source is independent:
+to the repository in GH_TOKEN (or GITHUB_TOKEN); without one it is skipped. Each source is independent:
 one failing does not stop the others. Exit code 2 if any source failed.
 """
 import csv
@@ -72,7 +72,9 @@ def upsert(path, fields, key_fields, new_rows):
 def github_traffic():
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:
-        raise RuntimeError("no GH_TOKEN or GITHUB_TOKEN set")
+        # Expected in Actions until a METRICS_TOKEN secret exists; the weekly local job covers it.
+        print("github-traffic: no token, skipped")
+        return 0
     base = f"https://api.github.com/repos/{REPO}/traffic"
     d = OUT / "github-traffic"
     n = 0

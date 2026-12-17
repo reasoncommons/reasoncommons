@@ -19,11 +19,12 @@ jobs:
           python-version: "3.12"
       - name: Take snapshot
         id: snap
-        # The traffic API needs repository Administration (read). The default
-        # Actions token does not have it, so METRICS_TOKEN is a fine-grained PAT
-        # scoped to this repository. Without it, traffic fails and the rest still runs.
+        # The traffic API needs repository Administration (read), which the default
+        # Actions token lacks. If a METRICS_TOKEN secret (fine-grained PAT, this repo)
+        # exists, traffic is collected here; otherwise it is skipped and the weekly
+        # local job (apps/metrics/local/) collects it.
         env:
-          GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
         run: python3 apps/metrics/snapshot.py
       - name: Commit changes
         if: ${{ !cancelled() }}
