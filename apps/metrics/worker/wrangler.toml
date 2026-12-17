@@ -1,0 +1,11 @@
+# Skill-fetch counter. Deploy: see apps/metrics/README.md.
+name = "reasoncommons-skill-fetch"
+main = "src/index.js"
+compatibility_date = "2026-04-01"
+workers_dev = false
+routes = [{ pattern = "reasoncommons.com/raw/*", zone_name = "reasoncommons.com" }]
+
+[[kv_namespaces]]
+binding = "COUNTS"
+# Created at first deploy with `wrangler kv namespace create COUNTS`; paste the id here.
+id = "REPLACE_AT_DEPLOY"
