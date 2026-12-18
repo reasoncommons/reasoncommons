@@ -72,7 +72,7 @@ def upsert(path, fields, key_fields, new_rows):
 def github_traffic():
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:
-        # Expected in Actions until a METRICS_TOKEN secret exists; the weekly local job covers it.
+        # Expected in Actions until a METRICS_TOKEN secret exists.
         print("github-traffic: no token, skipped")
         return 0
     base = f"https://api.github.com/repos/{REPO}/traffic"

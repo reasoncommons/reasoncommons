@@ -21,8 +21,7 @@ jobs:
         id: snap
         # The traffic API needs repository Administration (read), which the default
         # Actions token lacks. If a METRICS_TOKEN secret (fine-grained PAT, this repo)
-        # exists, traffic is collected here; otherwise it is skipped and the weekly
-        # local job (apps/metrics/local/) collects it.
+        # exists, traffic is collected; otherwise it is skipped and the rest still runs.
         env:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
         run: python3 apps/metrics/snapshot.py
