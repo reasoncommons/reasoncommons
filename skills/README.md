@@ -31,7 +31,7 @@ npx skills use reasoncommons/reasoncommons@ltp
 ```
 
 ```text
-https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md
+https://reasoncommons.com/raw/skills/ltp/SKILL.md
 ```
 
 An installed copy includes the skill's helper script and references, so installation is the best option.

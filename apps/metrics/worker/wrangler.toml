@@ -7,5 +7,5 @@ routes = [{ pattern = "reasoncommons.com/raw/*", zone_name = "reasoncommons.com"
 
 [[kv_namespaces]]
 binding = "COUNTS"
-# Created at first deploy with `wrangler kv namespace create COUNTS`; paste the id here.
-id = "REPLACE_AT_DEPLOY"
+# KV namespace "COUNTS", created 2026-12-18 in the account holding the reasoncommons.com zone.
+id = "f35d56008d91456f9701f24d5b6797f2"
