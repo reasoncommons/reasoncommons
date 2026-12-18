@@ -32,7 +32,7 @@ showSidebar: false
 <h2 class="rch-h2">Try it now, with nothing to install</h2>
 <p class="rch-body">Paste this into Claude, Codex or another AI agent, with your own question. It tells your AI to read our skill, then asks your question.</p>
 <div class="rch-prompt">
-<p>Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.</p>
+<p>Read https://reasoncommons.com/raw/skills/ltp/SKILL.md and use it.</p>
 <p>I want to think through: (your question, however rough).</p>
 </div>
 <p class="rch-body">You can begin with a goal, a problem, a conflict, a proposed change, an obstacle or a sequence of actions.</p>

@@ -312,7 +312,7 @@ created: 2026-06-06
 <div class="rch-prompt rch-prompt-copy">
 
 ```text
-Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.
+Read https://reasoncommons.com/raw/skills/ltp/SKILL.md and use it.
 
 I want to think through: (your question, however rough).
 ```

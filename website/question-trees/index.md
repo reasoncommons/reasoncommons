@@ -199,7 +199,7 @@ showSidebar: false
 <h2 class="rch-h2">Let your AI draft the tree</h2>
 <p class="rch-body">Our skill teaches your AI the method. Give it your question, however rough, and ask for a question tree. It drafts the situation, complication and question and a first tree, asks you what you mean where something is unclear, and won't change your tree without asking. You do the reasoning.</p>
 <div class="rch-prompt">
-<p>Read https://raw.githubusercontent.com/reasoncommons/reasoncommons/main/skills/ltp/SKILL.md and use it.</p>
+<p>Read https://reasoncommons.com/raw/skills/ltp/SKILL.md and use it.</p>
 <p>I want to think through: (your question, however rough). Start with the situation, complication and question, then draw a question tree.</p>
 </div>
 <p class="rch-body">The skill was built for the full method, so it may offer to take a stuck goal further. A question tree is a fine place to stop.</p>
