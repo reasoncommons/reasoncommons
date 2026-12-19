@@ -32,7 +32,7 @@ Work through the trees in this order. Show a one-line marker at the top of each 
    - **One cloud is not the end of the stage.** Before future reality, show the whole table again with every status and ask: "Which others should we draw, or is this list complete?" Move on only when the user says it is complete or tells you to skip ahead. Accepting a cloud, or "go with your recs" on one, is not that. Until then the marker stays `Conflicts [~]`.
 4. **Future reality.** Once the user has agreed the conflict list is complete, pull the clouds together in two short sections, then summarise the main effects and top risks of the injections you recommend taking.
    - **Injections:** a numbered list across all the clouds, each with a short label, a one-line description and a recommendation: take, adapt or drop. End with which ones you would take together, and why. The user decides.
-   - **Assumptions:** one table per cloud: arrow (in plain words, e.g. "beds well kept needs founders to redo jobs"), assumption, does it hold (yes, no, unsure). Mark the weakest `[!]`.
+   - **Assumptions:** one table per drawn cloud: arrow (in plain words, e.g. "beds well kept needs founders to redo jobs"), assumption, does it hold (yes, no, unsure). Mark the weakest `[!]`. An injection that came from current reality rather than a cloud goes in the list but gets no table.
    - The user usually doesn't review the effects closely; offer the full version if they want it.
 5. **Prerequisites and actions.** Obstacles, then a short list of concrete actions. Lead with the result: **here are the actions to take**. Flag only major issues. If there is a progress definition, say for the main actions what change in it you'd expect to see.
 
@@ -116,11 +116,11 @@ A Grow                                (pieces, ideas, strands)
 
 ## Save
 
-- **YAML** is the full state. Once the goal is accepted, create it if none exists, per [references/schema.md](references/schema.md) (subject, participants, driver), using the file already in use, the one the user names, or `ltp/reason-commons.yaml` beside the project's material; say where it is once. Write new nodes as `proposed` with who contributed them; mark them `accepted` when the user OKs them ("go", "yes", "go with your recs"). Save after each change; don't narrate saves.
+- **YAML** is the full state. Once the goal is accepted, create it if none exists, per [references/schema.md](references/schema.md) (subject, participants, driver), using the file already in use, the one the user names, or `ltp/reason-commons.yaml` beside the project's material; say where it is once. Write new nodes as `proposed` with who contributed them; mark them `accepted` when the user OKs them ("go", "yes", "go with your recs"). Save after each change with your file-editing tools, not shell scripts or regex, so a rewind can undo it; don't narrate saves.
 - **Who said what.** Credit an idea to the person who had it, and to `assistant` only when it was yours. Never guess a speaker; ask. Silence or moving on is not acceptance. A real objection makes a node `disputed`, with the objection kept on it until it is resolved.
 - **No checker in the normal flow.** Re-read what you wrote: every link and reference must name a node that exists, and IDs must be unique. Don't install anything or run a script for this. Only the browser view, sharing and pull-request checks need the scripts; they check the file themselves.
 - **Merging nodes:** when two nodes merge, keep the survivor and add a note on it quoting the merged statement and its contributor, so the merge stays traceable.
-- **Readable summary.** Keep a human-readable Markdown summary. Ask the user once where it should go, e.g. a section in the project's main file or its own file next to the YAML (`ltp/README.md`). Write it at the end of each stage and always at the end of the session. Contents, in order:
+- **Readable summary.** Keep a human-readable Markdown summary. Ask the user once where it should go, e.g. a section in the project's main file or its own file next to the YAML (`ltp/README.md`). Rewrite it at the end of each stage and always at the end of the session, so no heading or status is out of date. Contents, in order:
   1. One paragraph: when the LTP ran, its standing ("accepted for now", not proof), and a link to the YAML.
   2. **TL;DR:** goal, likely core drivers, what we'll do.
   3. **Goal tree** as ASCII with ✓ ~ ✗ status and its date, then **How we'd tell:** the progress definition in one or two lines, if there is one.
