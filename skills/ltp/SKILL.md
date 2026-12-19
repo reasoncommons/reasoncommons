@@ -59,7 +59,7 @@ Throughput, in Theory of Constraints terms: the rate at which the system produce
 
 ## Each draft
 
-- **Critique before showing.** For any substantial draft (a goal, a new level, a cloud, a stage), have a subagent critique it first, using a strong model. Show its points as a short table: point, my recommendation. "Go with your recs" accepts them all. Skip the critique for small edits, or when the user says to.
+- **Critique before showing.** For any substantial draft (a goal, a new level, a cloud, a stage), have a subagent critique it first, using a strong model. Don't show the critique as a table. Fold in what it changed and say so in one line, e.g. "Critiqued: dropped the money CSF, flagged the date as a guess". Show a point on its own only if the user needs to decide it, as a **You:** ask. "Go with your recs" accepts them all. Skip the critique for small edits, or when the user says to.
 - **Push back.** Before capturing a user edit that adds, removes or rewords a node, give the strongest objection or alternative in one line, then capture what the user decides. Don't just agree.
 - **Mark assumptions.** Any claim the user didn't give (a condition, cause, want, date, owner or number) is marked `(assumption)` until they confirm it.
 - **Needs, not solutions.** Phrase goal-tree conditions as what must be true, not how to get there. Test each with "could we reach the parent without this?"
@@ -67,6 +67,7 @@ Throughput, in Theory of Constraints terms: the rate at which the system produce
 
 ## Display
 
+- **Length:** aim for about 300 words a turn, not counting trees, clouds and tables. Cut explanation before cutting the draft; the user can ask for more.
 - **Reply shape:** a one-sentence TL;DR, then the draft, then **You:** at most 3 asks, each with a recommendation, then **Decided:** one-liners for the small choices you made.
 - **Keep it narrow.** Trees and clouds are plain ASCII in a code block, at most 70 characters a line, so nothing wraps in a chat window. ASCII characters plus `✓ ~ ✗` status marks; no box-drawing. Plain words, no node IDs in the text the user reads. No rendered diagrams unless asked.
 - **Goal tree**, as a folder-style outline:
