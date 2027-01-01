@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four goals, eight designs</title>
+<meta name="claude:search" content="A showcase of eight websites that show the same living theory of change, four designed by Claude and four by ChatGPT. You compare four approaches (Rooms, Lines, Frames and Levels), read the main design decision behind each site, and open any of them. Small drawings in honey tones show four goals, one inside another. Also a design gallery, a comparison of prototypes, and a way into a set of goal trees.">
+<meta name="description" content="Eight sites that show the same theory of change, four designed by Claude and four by ChatGPT, and the decisions that set them apart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@650&family=Libre+Franklin:wght@400..700&display=swap">
+<style>
+/* Four goals, four tones of honey: the deeper a goal lies, the darker its tone (the lighter, on a dark page). They mean the same everywhere. */
+:root{color-scheme:light dark;
+  --wall:light-dark(#dde4e8,#1a2025);--ink:light-dark(#151c21,#edf1f3);--soft:light-dark(#46535b,#adb9c0);--edge:light-dark(#151c2126,#edf1f326);
+  --g1:light-dark(#f5dc8a,#4b3a13);--g2:light-dark(#e2a928,#87641a);--g3:light-dark(#94600f,#dfab35);--g4:light-dark(#3a270c,#f8e4a4);
+  --on1:light-dark(#2a1f08,#fff);--on2:light-dark(#2a1f08,#fff);--on3:light-dark(#fff,#221804);--on4:light-dark(#fff,#221804);
+  --show:Besley,Clarendon,"Rockwell","Roboto Slab",Georgia,serif;--text:"Libre Franklin","Franklin Gothic Book","Helvetica Neue",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}                /* claude.ai says so when its reader has chosen one */
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--wall);color:var(--ink);font:400 17px/1.52 var(--text);max-width:1360px;margin-inline:auto;padding:clamp(24px,min(3.2vw,4.8vh),52px) clamp(20px,4.2vw,60px) 96px}
+h1,h2,nav b{font-family:var(--show);font-weight:650;letter-spacing:-.022em;text-wrap:balance}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1.5px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:2px}
+b{font-weight:650}
+
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4.4vw,64px);align-items:start}
+h1{font-size:clamp(46px,min(6.1vw,10vh),88px);line-height:1;max-width:7.4em;margin:-.05em 0 .32em}
+header p{font-size:19px;color:var(--soft);max-width:34em;text-wrap:pretty}
+header p+p{margin-top:.75em}
+
+/* the goals, one inside another */
+.goals,.goals ul{list-style:none}
+.goals li{border-radius:3px;padding:10px 14px 14px;font-size:16.5px;line-height:1.35;text-wrap:pretty}
+.goals b{display:block;font-size:14.5px}
+.goals ul{margin:10px 0 0}
+.g1{background:var(--g1);fill:var(--g1)}.g2{background:var(--g2);fill:var(--g2)}.g3{background:var(--g3);fill:var(--g3)}.g4{background:var(--g4);fill:var(--g4)}
+li.g1{color:var(--on1)}li.g2{color:var(--on2)}li.g3{color:var(--on3)}li.g4{color:var(--on4)}
+
+/* the same goals, arranged in four ways */
+nav{margin-top:clamp(32px,min(3.7vw,5vh),56px)}
+nav ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(22px,2.9vw,42px)}
+nav a{display:block;width:fit-content;font-weight:600;padding:4px 0}
+nav span{display:block;color:var(--soft);margin:3px 0 9px}
+nav p{color:var(--soft);margin-top:24px;max-width:46em;text-wrap:pretty}
+.way{width:auto;padding:0;text-decoration:none}
+.way b{display:block;font-size:34px;line-height:1.1;margin-top:13px}
+.way:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.14em}
+svg{display:block;width:100%;height:auto;overflow:visible;font:600 13px/1 var(--text)}
+.i1{fill:var(--on1)}.i2{fill:var(--on2)}.i3{fill:var(--on3)}.i4{fill:var(--on4)}
+.plain{fill:var(--ink)}.wire{fill:none;stroke:var(--ink);stroke-width:1.5}.none{fill:none;stroke:var(--soft);stroke-width:1;opacity:.55}
+.leaf{fill:var(--g1)}.twig{fill:none;stroke:var(--g1);stroke-width:1.6}
+@media(prefers-reduced-motion:no-preference){
+  html:focus-within{scroll-behavior:smooth} /* for a jump within the page, and not when it opens at a place further down */
+  /* once: from one inside another, as above, to where each design puts them */
+  nav rect:is(.g1,.g2,.g3,.g4):not(.late){animation:.95s cubic-bezier(.62,0,.18,1) .45s backwards}
+  nav rect.g1:not(.late){animation-name:out1}nav rect.g2:not(.late){animation-name:out2}nav rect.g3:not(.late){animation-name:out3}nav rect.g4:not(.late){animation-name:out4}
+  nav .late{animation:late .35s ease 1.25s backwards}
+}
+@keyframes out1{from{x:0;y:0;width:276px;height:168px}}
+@keyframes out2{from{x:12px;y:28px;width:252px;height:128px}}
+@keyframes out3{from{x:24px;y:56px;width:228px;height:88px}}
+@keyframes out4{from{x:36px;y:84px;width:204px;height:48px}}
+@keyframes late{from{opacity:0}}
+
+/* idea by idea: what it is, Claude's, ChatGPT's */
+section{display:grid;grid-template-columns:minmax(0,.52fr) minmax(0,1fr) minmax(0,1fr);gap:28px clamp(26px,3.2vw,46px);margin-top:clamp(64px,7.4vw,104px);scroll-margin-top:28px}
+h2{font-size:clamp(34px,3.5vw,46px);line-height:1.04;margin-bottom:.32em}
+section p{text-wrap:pretty}
+.about p{color:var(--soft)}
+h3{font-size:22px;line-height:1.25;font-weight:650;letter-spacing:-.01em;margin-bottom:7px}
+.site{display:block;text-decoration:none}
+.site h3{width:fit-content;margin-top:15px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
+.site:hover h3{text-decoration-thickness:4px}
+img{display:block;width:100%;height:auto;border-radius:3px;background:#fff;box-shadow:0 0 0 1px var(--edge)}
+.site:hover img{box-shadow:0 0 0 3px var(--ink)}
+article p{max-width:36em}
+
+@media(max-width:1060px){
+  nav ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  /* less room: the drawings go beside their links and lose their labels. The goals above say what the tones mean.
+     (Not display:none, or the labels would wait for the opening animation again each time the window gets wider.) */
+  nav li{position:relative;padding-right:44%}nav svg{position:absolute;top:5px;right:0;width:40%}nav text{visibility:hidden}.way b{margin-top:0}
+  section{grid-template-columns:repeat(2,minmax(0,1fr))}.about{grid-column:1/-1}.about p{max-width:38em}
+}
+@media(max-width:860px){header{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+  body{padding-bottom:64px}
+  nav ul,section{grid-template-columns:minmax(0,1fr)}
+  h1{font-size:min(12.6vw,62px)}header p{font-size:18px}.goals li{padding:10px 12px 12px}
+  section{gap:34px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Four goals, eight designs</h1>
+    <p>This living theory of change has four goals, one inside another. Each has seven trees, from what we want to what to do first, and keeps every earlier version of them.</p>
+    <p>Claude and ChatGPT each designed four sites to show this. All eight share one record, so what sets them apart is the design.</p>
+  </div>
+  <ul class="goals"><li class="g1"><b>Seeds of Renaissance</b> A wiser, weller world<ul><li class="g2"><b>Seeds of Renaissance Research</b> We understand how to bring about a wiser, weller world and share that understanding<ul><li class="g3"><b>AI sensemaking and wise action</b> We make sense of AI and respond wisely to the risks and opportunities it creates<ul><li class="g4"><b>Understanding extinction risk</b> We can estimate the probability that autonomous AI causes human extinction within a stated period, with reasons and uncertainty clear enough to guide a decision</li></ul></li></ul></li></ul></li></ul>
+</header>
+
+<nav aria-label="The eight sites">
+  <ul>
+    <li><a class="way" href="#rooms"><svg viewBox="0 0 276 168" aria-hidden="true"><rect class="g1" x="0.0" y="0.0" width="55.5" height="28.0" rx="2"/><text class="i1 late" x="10.0" y="19.0">Seeds</text><rect class="g2" x="56.9" y="0.0" width="76.8" height="28.0" rx="2"/><text class="i2 late" x="66.9" y="19.0">Research</text><rect class="g3" x="0.0" y="34.0" width="276.0" height="134.0" rx="2"/><rect class="g3 late" x="135.2" y="0.0" width="69.7" height="36.0" rx="2"/><text class="i3 late" x="145.2" y="19.0">Wise AI</text><rect class="g4" x="206.3" y="0.0" width="69.7" height="28.0" rx="2"/><text class="i4 late" x="216.3" y="19.0">p(doom)</text><g class="late"><path class="twig" d="M138 68v14M48 94V82h180v12M108 94V82M168 94V82M108 108v20M168 108v20"/><rect class="leaf" x="93" y="54" width="90" height="14" rx="2"/><rect class="leaf" x="22" y="94" width="52" height="14" rx="2"/><rect class="leaf" x="82" y="94" width="52" height="14" rx="2"/><rect class="leaf" x="142" y="94" width="52" height="14" rx="2"/><rect class="leaf" x="202" y="94" width="52" height="14" rx="2"/><rect class="leaf" x="82" y="128" width="52" height="14" rx="2"/><rect class="leaf" x="142" y="128" width="52" height="14" rx="2"/></g></svg><b>Rooms</b></a> <span>One goal at a time</span>
+      <a href="goals-by-claude/Claude-1-Rooms.html" target="_blank" rel="noopener">Claude’s Rooms</a>
+      <a href="goals-by-chatgpt/ChatGPT-1-Rooms.html" target="_blank" rel="noopener">ChatGPT’s Rooms</a></li>
+    <li><a class="way" href="#lines"><svg viewBox="0 0 276 168" aria-hidden="true"><path class="wire late" d="M267 2V166"/><rect class="g1" x="67.0" y="12.0" width="209.0" height="21.0" rx="2"/><text class="plain late" x="0.0" y="27.0">Seeds</text><circle class="i1 late" cx="76.0" cy="22.5" r="2.6"/><circle class="i1 late" cx="83.1" cy="22.5" r="2.6"/><circle class="i1 late" cx="90.1" cy="22.5" r="2.6"/><circle class="i1 late" cx="97.2" cy="22.5" r="2.6"/><circle class="i1 late" cx="111.4" cy="22.5" r="2.6"/><circle class="i1 late" cx="217.5" cy="22.5" r="2.6"/><circle class="i1 late" cx="231.6" cy="22.5" r="2.6"/><circle class="i1 late" cx="267.0" cy="22.5" r="2.6"/><rect class="g2" x="67.0" y="53.0" width="209.0" height="21.0" rx="2"/><text class="plain late" x="0.0" y="68.0">Research</text><circle class="i2 late" cx="76.0" cy="63.5" r="2.6"/><circle class="i2 late" cx="90.1" cy="63.5" r="2.6"/><circle class="i2 late" cx="97.2" cy="63.5" r="2.6"/><circle class="i2 late" cx="104.3" cy="63.5" r="2.6"/><circle class="i2 late" cx="118.4" cy="63.5" r="2.6"/><circle class="i2 late" cx="125.5" cy="63.5" r="2.6"/><circle class="i2 late" cx="132.6" cy="63.5" r="2.6"/><circle class="i2 late" cx="139.7" cy="63.5" r="2.6"/><circle class="i2 late" cx="146.7" cy="63.5" r="2.6"/><circle class="i2 late" cx="153.8" cy="63.5" r="2.6"/><circle class="i2 late" cx="160.9" cy="63.5" r="2.6"/><circle class="i2 late" cx="168.0" cy="63.5" r="2.6"/><circle class="i2 late" cx="175.0" cy="63.5" r="2.6"/><circle class="i2 late" cx="182.1" cy="63.5" r="2.6"/><circle class="i2 late" cx="189.2" cy="63.5" r="2.6"/><circle class="i2 late" cx="217.5" cy="63.5" r="2.6"/><circle class="i2 late" cx="210.4" cy="63.5" r="2.6"/><circle class="i2 late" cx="203.3" cy="63.5" r="2.6"/><circle class="i2 late" cx="203.3" cy="63.5" r="2.6"/><circle class="i2 late" cx="224.6" cy="63.5" r="2.6"/><circle class="i2 late" cx="245.8" cy="63.5" r="2.6"/><circle class="i2 late" cx="252.9" cy="63.5" r="2.6"/><circle class="i2 late" cx="259.9" cy="63.5" r="2.6"/><rect class="g3" x="243.9" y="94.0" width="32.1" height="21.0" rx="2"/><text class="plain late" x="0.0" y="109.0">Wise AI</text><circle class="i3 late" cx="252.9" cy="104.5" r="2.6"/><circle class="i3 late" cx="259.9" cy="104.5" r="2.6"/><rect class="g4" x="187.3" y="135.0" width="88.7" height="21.0" rx="2"/><text class="plain late" x="0.0" y="150.0">p(doom)</text><circle class="i4 late" cx="196.3" cy="145.5" r="2.6"/><circle class="i4 late" cx="238.7" cy="145.5" r="2.6"/><circle class="i4 late" cx="259.9" cy="145.5" r="2.6"/></svg><b>Lines</b></a> <span>Goals on one timeline</span>
+      <a href="goals-by-claude/Claude-2-Lines.html" target="_blank" rel="noopener">Claude’s Lines</a>
+      <a href="goals-by-chatgpt/ChatGPT-2-Lines.html" target="_blank" rel="noopener">ChatGPT’s Lines</a></li>
+    <li><a class="way" href="#frames"><svg viewBox="0 0 276 168" aria-hidden="true"><rect class="g1" x="0.0" y="0.0" width="276.0" height="168.0" rx="2"/><text class="i1 late" x="11.0" y="19.0">Seeds</text><rect class="g2" x="12.0" y="28.0" width="252.0" height="128.0" rx="2"/><text class="i2 late" x="23.0" y="47.0">Research</text><rect class="g3" x="24.0" y="56.0" width="228.0" height="88.0" rx="2"/><text class="i3 late" x="35.0" y="75.0">Wise AI</text><rect class="g4" x="36.0" y="84.0" width="204.0" height="48.0" rx="2"/><text class="i4 late" x="47.0" y="103.0">p(doom)</text></svg><b>Frames</b></a> <span>Goals inside goals</span>
+      <a href="goals-by-claude/Claude-3-Frames.html" target="_blank" rel="noopener">Claude’s Frames</a>
+      <a href="goals-by-chatgpt/ChatGPT-3-Frames.html" target="_blank" rel="noopener">ChatGPT’s Frames</a></li>
+    <li><a class="way" href="#levels"><svg viewBox="0 0 276 168" aria-hidden="true"><text class="plain late" x="0.0" y="24.0">Seeds</text><rect class="g1" x="87.0" y="0.0" width="24.4" height="38.0" rx="2"/><rect class="g1 late" x="114.4" y="0.0" width="24.4" height="38.0" rx="2"/><rect class="g1 late" x="141.9" y="0.0" width="24.4" height="38.0" rx="2"/><rect class="g1 late" x="169.3" y="0.0" width="24.4" height="38.0" rx="2"/><rect class="g1 late" x="196.7" y="0.0" width="24.4" height="38.0" rx="2"/><rect class="g1 late" x="224.1" y="0.0" width="24.4" height="38.0" rx="2"/><rect class="g1 late" x="251.6" y="0.0" width="24.4" height="38.0" rx="2"/><text class="plain late" x="7.0" y="67.0">Research</text><rect class="g2" x="87.0" y="43.0" width="24.4" height="38.0" rx="2"/><rect class="g2 late" x="114.4" y="43.0" width="24.4" height="38.0" rx="2"/><rect class="g2 late" x="141.9" y="43.0" width="24.4" height="38.0" rx="2"/><rect class="g2 late" x="169.3" y="43.0" width="24.4" height="38.0" rx="2"/><rect class="g2 late" x="196.7" y="43.0" width="24.4" height="38.0" rx="2"/><rect class="g2 late" x="224.1" y="43.0" width="24.4" height="38.0" rx="2"/><rect class="g2 late" x="251.6" y="43.0" width="24.4" height="38.0" rx="2"/><text class="plain late" x="14.0" y="110.0">Wise AI</text><rect class="g3" x="87.0" y="86.0" width="24.4" height="38.0" rx="2"/><rect class="g3 late" x="114.4" y="86.0" width="24.4" height="38.0" rx="2"/><rect class="g3 late" x="141.9" y="86.0" width="24.4" height="38.0" rx="2"/><rect class="g3 late" x="169.3" y="86.0" width="24.4" height="38.0" rx="2"/><rect class="g3 late" x="196.7" y="86.0" width="24.4" height="38.0" rx="2"/><rect class="g3 late" x="224.1" y="86.0" width="24.4" height="38.0" rx="2"/><rect class="g3 late" x="251.6" y="86.0" width="24.4" height="38.0" rx="2"/><text class="plain late" x="21.0" y="153.0">p(doom)</text><rect class="g4" x="87.0" y="129.0" width="24.4" height="38.0" rx="2"/><rect class="g4 late" x="114.4" y="129.0" width="24.4" height="38.0" rx="2"/><rect class="g4 late" x="141.9" y="129.0" width="24.4" height="38.0" rx="2"/><rect class="g4 late" x="169.3" y="129.0" width="24.4" height="38.0" rx="2"/><rect class="g4 late" x="196.7" y="129.0" width="24.4" height="38.0" rx="2"/><rect class="g4 late" x="224.1" y="129.0" width="24.4" height="38.0" rx="2"/><rect class="g4 late" x="251.6" y="129.0" width="24.4" height="38.0" rx="2"/></svg><b>Levels</b></a> <span>Goals in one table</span>
+      <a href="goals-by-claude/Claude-4-Levels.html" target="_blank" rel="noopener">Claude’s Levels</a>
+      <a href="goals-by-chatgpt/ChatGPT-4-Levels.html" target="_blank" rel="noopener">ChatGPT’s Levels</a></li>
+  </ul>
+  <p>In all eight you can see when a statement is a goal in its own right, go to it, and go back in time. Each site opens in a new tab, so you can put two side by side.</p>
+</nav>
+
+<main>
+<section id="sets">
+  <div class="about">
+    <h2>Two sets of four</h2>
+    <p>Some decisions were made once, for a whole set. The pictures below all show the same goal as it stands now.</p>
+  </div>
+  <article>
+    <h3>All of Claude’s</h3>
+    <p><b>Four separate sites.</b> Each grew out of an earlier one that followed a single goal, so each has its own pages and its own look. They open on all four goals. Trees are drawings: boxes joined by arrows, with what a version changed marked in them.</p>
+  </article>
+  <article>
+    <h3>All of ChatGPT’s</h3>
+    <p><b>One page to read, four ways to get around.</b> A switch at the top goes from one way to the next and keeps your place. They open on the goal about AI. Trees are text: the goal tree is a numbered outline, and the others read as pairs of statements, such as “this&nbsp;leads&nbsp;to&nbsp;that”.</p>
+  </article>
+</section>
+
+<section id="rooms">
+  <div class="about">
+    <h2>Rooms</h2>
+    <p>You’re in one goal at a time, and the whole page is about it. That keeps a page simple. The other goals are only names until you go to them.</p>
+  </div>
+  <article>
+    <a class="site" href="goals-by-claude/Claude-1-Rooms.html" target="_blank" rel="noopener"><img src="showcase/Claude-1-Rooms.webp" width="1280" height="853" alt=""><h3>Claude’s Rooms</h3></a>
+    <p><b>Boxes inside boxes show where you are.</b> They’re at the top of every page, with your goal filled in. Go to another goal and the site turns with you: overview, trees, open questions and history. It’s the only one of the eight with a page for contributing, though nothing is sent yet.</p>
+  </article>
+  <article>
+    <a class="site" href="goals-by-chatgpt/ChatGPT-1-Rooms.html" target="_blank" rel="noopener"><img src="showcase/ChatGPT-1-Rooms.webp" width="1280" height="853" alt=""><h3>ChatGPT’s Rooms</h3></a>
+    <p><b>One list at the side holds everything.</b> Each goal is indented under the one it serves. Below them are the seven trees of the goal you’re in. No tree of any goal is more than two clicks away.</p>
+  </article>
+</section>
+
+<section id="lines">
+  <div class="about">
+    <h2>Lines</h2>
+    <p>Time comes first. Each goal is a line and each change a mark on it, so you see which goals moved, and when. What they say comes second.</p>
+  </div>
+  <article>
+    <a class="site" href="goals-by-claude/Claude-2-Lines.html" target="_blank" rel="noopener"><img src="showcase/Claude-2-Lines.webp" width="1280" height="853" alt="" loading="lazy"><h3>Claude’s Lines</h3></a>
+    <p><b>You go through the changes one by one.</b> For each, you read what was said, what it changed in the trees and what came of it. If one source changed two goals, a dashed line joins the marks.</p>
+  </article>
+  <article>
+    <a class="site" href="goals-by-chatgpt/ChatGPT-2-Lines.html" target="_blank" rel="noopener"><img src="showcase/ChatGPT-2-Lines.webp" width="1280" height="853" alt="" loading="lazy"><h3>ChatGPT’s Lines</h3></a>
+    <p><b>The lines are a map above the text.</b> Choose a mark, and the tree below shows that goal as it was then. The large marks show where each goal stood on that day.</p>
+  </article>
+</section>
+
+<section id="frames">
+  <div class="about">
+    <h2>Frames</h2>
+    <p>Each goal is drawn inside the one it serves, so you don’t lose sight of why it matters. Every frame takes up room, though, and the page gets busier the deeper you go.</p>
+  </div>
+  <article>
+    <a class="site" href="goals-by-claude/Claude-3-Frames.html" target="_blank" rel="noopener"><img src="showcase/Claude-3-Frames.webp" width="1280" height="853" alt="" loading="lazy"><h3>Claude’s Frames</h3></a>
+    <p><b>A goal opens where it stands.</b> A statement that’s a goal has a frame in the tree. Open it and its own trees unfold right there, so you can have all four goals open on one page. Notes at the side give the source of each change.</p>
+  </article>
+  <article>
+    <a class="site" href="goals-by-chatgpt/ChatGPT-3-Frames.html" target="_blank" rel="noopener"><img src="showcase/ChatGPT-3-Frames.webp" width="1280" height="853" alt="" loading="lazy"><h3>ChatGPT’s Frames</h3></a>
+    <p><b>Only the goal you’re reading is open.</b> The goals around it are borders. Each border names a goal, says what the goal inside it is for, and leads back out. A row of names above them leads straight to any of the four.</p>
+  </article>
+</section>
+
+<section id="levels">
+  <div class="about">
+    <h2>Levels</h2>
+    <p>A row for each goal, a column for each tree. The table shows how much there is in each tree before you read a word. To read, you choose a cell.</p>
+  </div>
+  <article>
+    <a class="site" href="goals-by-claude/Claude-4-Levels.html" target="_blank" rel="noopener"><img src="showcase/Claude-4-Levels.webp" width="1280" height="853" alt="" loading="lazy"><h3>Claude’s Levels</h3></a>
+    <p><b>Every statement is a square, colored by kind:</b> want, obstacle, fact or action. The tree you choose opens between the rows. You can also put the same tree of all four goals on one page, to compare them.</p>
+  </article>
+  <article>
+    <a class="site" href="goals-by-chatgpt/ChatGPT-4-Levels.html" target="_blank" rel="noopener"><img src="showcase/ChatGPT-4-Levels.webp" width="1280" height="853" alt="" loading="lazy"><h3>ChatGPT’s Levels</h3></a>
+    <p><b>Every tree is a number: how many statements it has.</b> Go back in time, and a dash means there were none yet. The table stays small, and the tree you choose is written out below it.</p>
+  </article>
+</section>
+</main>
+</body>
+</html>
