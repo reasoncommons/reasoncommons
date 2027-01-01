@@ -6,7 +6,7 @@
 <title>Living theory: Levels (goals by Claude, 4 of 4)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap">
 <style>
 /* A goal tree with many statements is a list, in all four sites: the goal on top, what it needs in two columns
    beneath it and, under each of those, what it needs in turn, set in (--d). Where there is no room for two
@@ -285,7 +285,7 @@ footer{border-top:1px solid var(--hair);padding-block:18px 48px;color:var(--soft
 }
 @media(max-width:620px){
   :root{--step:14px}
-  .site{gap:2px 24px;padding-block:9px 8px}.mark span{display:none}.mark{order:0}.site nav{order:4;flex-basis:100%;gap:16px}
+  .site{gap:2px 24px;padding-block:9px 8px}.mark span{display:none}.mark{order:0}.site nav{order:4;flex-basis:100%;gap:min(16px,2.6vw);font-size:clamp(13px,4vw,16px)}
   .whose .names{display:none}.whose .few{display:inline;color:var(--soft)}
   .shut .cell{display:none}.shut>.rung{grid-column:1/-1;padding-bottom:10px}
   .open.goal>.treeTabs,.heads .treeTabs{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--edge));padding-inline:var(--edge)}.treeTabs a{flex:0 0 104px}
@@ -294,12 +294,15 @@ footer{border-top:1px solid var(--hair);padding-block:18px 48px;color:var(--soft
   .steps .who{grid-template-columns:30px minmax(0,1fr)}.steps time{grid-column:2;margin:0}.steps .who .tri{grid-row:1/span 2}.join .who{grid-template-columns:auto minmax(0,1fr)}.join time{grid-column:1/-1}
   .answer{margin-inline-start:-4px;padding:12px 18px 15px}.answer .tri{inset-inline-end:-8px}
 }
+
+/* The essay keeps its own look, and lies on this page */
+illustrated-essay{--paper:var(--bg)}
 </style>
 </head>
 <body>
 <header class="wrap site">
   <a class="home" href="#overview"><svg viewBox="0 0 47 14" aria-hidden="true"><rect y="1" width="12" height="12" rx="1.5" fill="var(--do)"/><circle cx="23.5" cy="7" r="6.4" fill="var(--ink)"/><path d="M40 1l6.6 12H33.4z" fill="var(--new)"/></svg>Living theory of change</a>
-  <nav aria-label="Main"><a href="#overview" data-at="overview">Overview</a><a href="#theory" data-at="theory">Theory</a><a href="#questions" data-at="questions">Open questions</a><a href="#history" data-at="history">History</a><a href="#essay" data-at="essay">Essay</a></nav>
+  <nav aria-label="Main"><a href="#overview" data-at="overview">Overview</a><a href="#theory" data-at="theory">Theory</a><a href="#questions" data-at="questions">Open questions</a><a href="#history" data-at="history">History</a><a href="#resolutions" data-at="resolutions">Essay</a></nav>
   <p class="mark"><b>Goals by Claude, 4 of 4: Levels</b> <span>Built on ChatGPT’s Over Time. A row for each goal, a column for each tree.</span></p>
 </header>
 <main class="wrap" id="main"></main>
@@ -708,7 +711,9 @@ function compare(v) {
 }
 const fork = ({ id, fork: x }) => `<div class="fork"><h3>${say(x.ask)}</h3><small>Explore the implications \u00b7 hypothetical choices</small>${x.ways.map(w => `<details name="${id}"><summary>${say(w.t)}</summary><p>${say(w.then)}</p></details>`).join('')}${x.after ? `<p>${say(x.after)}</p>` : ''}${x.see ? see(x.see) : ''}</div>`;
 const tests = x => `<details><summary>${say(x.ask)}</summary>${Object.values(S).filter(s => Array.isArray(s.test)).map(s => `<p><b>${say(s.test[0])}.</b><br>Against the proposal \u2014 ${say(s.test[1])}.</p>`).join('')}${x.count ? `<p>${say(x.count)}</p>` : ''}</details>`;
-/* The essay, as it is written: a short line without a period is a heading, and lines with a tab in them are the rows of a table. */
+/* The essay for anyone who comes here. It keeps its own look: see build_essay.py. */
+const forAnyone = () => '<illustrated-essay></illustrated-essay>';
+/* The essay that is a source of the record, as it is written: a short line without a period is a heading, and lines with a tab in them are the rows of a table. */
 function article() {
   const { v } = THE_ESSAY, text = t => linked(t, esc), row = (t, tag) => `<tr>${t.split('\t').map(x => `<${tag}>${text(x)}</${tag}>`).join('')}</tr>`, lines = essay.split('\n').filter(Boolean), table = t => t?.includes('\t');
   return `<article class="reading"><small>${say(v.author)} \u00b7 ${say(v.status)}</small><h1>${say(v.where)}</h1><h2>In brief</h2>${lines.map((t, i) => { const tag = t.length < 55 && !/[.?!]$/.test(t) ? 'h2' : 'p'; return table(t) ? `${table(lines[i - 1]) ? row(t, 'td') : `<table>${row(t, 'th')}`}${table(lines[i + 1]) ? '' : '</table>'}` : `<${tag}>${text(t)}</${tag}>`; }).join('')}</article>`;
@@ -840,7 +845,7 @@ function read(hash) {
   let [first, spot = '', last] = hash.replace(/^#/, '').split('/');
   if (first === 'theory') { spot = `${spot || GOALS[0].id}.${last || 'want'}`; first = 'now'; last = ''; }
   const m = whenIs(first);
-  if (!m) return { page: ['history', 'questions', 'essay'].includes(first) ? first : 'overview', only: goalOf(spot), m: COUNT, goal: null, part: 'want' };
+  if (!m) return { page: ['history', 'questions', 'essay', 'resolutions'].includes(first) ? first : 'overview', only: goalOf(spot), m: COUNT, goal: null, part: 'want' };
   const own = versionCalled(first), [, id, tree, k] = spot.match(/^(\w+)(?:\.(\w+))?(?::(\w*))?$/) || [], goal = id === 'all' ? null : goalOf(id) || own?.goal || GOALS[0];
   const pick = goal && k && into(goal, m, () => Object.hasOwn(S, k) || Object.hasOwn(L, k)) ? k : '';
   return { page: 'table', m, goal, part: partOf(tree) ? tree : goal && own?.goal === goal ? own.v.focus : 'want', pick, plain: last === 'plain' };
@@ -999,7 +1004,7 @@ function repaint() {
   document.documentElement.style.setProperty('--below', `${$('.below')?.offsetHeight || 0}px`);
 }
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-const PAGES = { history: 'History', questions: 'Open questions', essay: 'Essay' };
+const PAGES = { history: 'History', questions: 'Open questions', essay: THE_ESSAY.v.where, resolutions: 'Essay' };
 
 function render() {
   const was = now, wide = {}; now = read(location.hash);
@@ -1007,7 +1012,7 @@ function render() {
   const shape = x => [x.page, x.goal?.id].join(), kin = x => x.page === 'history' ? 'overview' : x.page, fresh = kin(was) !== kin(now) || !$('#main').innerHTML;
   const draw = () => {
     MARKS = {};
-    $('#main').innerHTML = now.page === 'table' ? now.goal ? table() : column() : { overview: home, history: home, questions, essay: article }[now.page]();
+    $('#main').innerHTML = now.page === 'table' ? now.goal ? table() : column() : { overview: home, history: home, questions, essay: article, resolutions: forAnyone }[now.page]();
     document.title = `${now.page === 'table' ? `${now.goal ? say(now.goal.name) : partOf(now.part).name}${now.m === COUNT ? '' : `, ${MOMENTS[now.m - 1].v.date}`}` : now.page === 'overview' ? Cap(every) : PAGES[now.page]} \u00b7 Living theory: Levels (goals by Claude, 4 of 4)`;
     for (const x of $$('.site nav a')) { x.removeAttribute('aria-current'); if (x.dataset.at === (now.page === 'table' ? 'theory' : now.page)) x.setAttribute('aria-current', 'page'); }
     settle(fresh, wide, was);
@@ -1042,6 +1047,493 @@ render();
 document.fonts.ready.then(repaint);
 document.fonts.onloadingdone = repaint;                     // a font is only fetched once a page that needs it is there
 
+</script>
+<template id="illustrated-essay"><style>
+/* The look of Claude's Rooms, where the figures' boxes, signs and lines come from.
+   Purple = changed, yellow = in question, outline = a place that is still empty, green = helped. */
+:root{color-scheme:light dark}:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:host{
+  --paper:light-dark(#fff,#1b1b1b);--ink:light-dark(#000,#f7f7f5);--soft:light-dark(#575757,#b5b5b1);
+  --line:light-dark(#d4d4d4,#424242);--wire:light-dark(#707070,#a2a2a2);--wash:light-dark(#f1f1f0,#2a2a2a);--deep:light-dark(#e4e4e2,#383838);
+  --ask:light-dark(#ffe14a,#f2d03c);--rev:light-dark(#8a0fb8,#dd9dff);--rev2:light-dark(#f4e4fb,#432850);--want:light-dark(#7fc682,#3fae84);
+  --serif:Alegreya,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Alegreya Sans","Gill Sans Nova","Gill Sans",Candara,"Segoe UI",system-ui,sans-serif;
+  --text:640px}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);padding:20px max(20px,4vw) 72px;overflow-x:clip}
+.essay,body>nav,footer{max-width:1160px;margin-inline:auto;color:var(--ink)}
+.essay{font:400 21.5px/1.5 var(--serif);font-variant-numeric:oldstyle-nums}
+:host{display:block;padding-top:clamp(20px,3.4vw,48px)}:host .essay{margin:0}
+body>nav{font:500 17px/1.4 var(--sans);margin-bottom:clamp(28px,4.4vw,64px)}
+ul{list-style:none}button{font:inherit;color:inherit;background:none;border:0;text-align:start;cursor:pointer}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid light-dark(#0a5cff,#8db4ff);outline-offset:2px;border-radius:2px}
+.sign{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:2;color:var(--wire)}
+
+/* The text */
+.essay header{margin-bottom:clamp(36px,5vw,68px)}
+h1{font-size:clamp(42px,7vw,96px);font-weight:500;line-height:.98;letter-spacing:-.02em;max-width:11.5em;text-wrap:balance}
+.essay header p{font:400 18px/1.45 var(--sans);color:var(--soft);font-variant-numeric:lining-nums;margin-top:clamp(18px,2.4vw,32px)}
+h2{font-size:clamp(28px,3vw,38px);font-weight:500;line-height:1.1;letter-spacing:-.01em;margin:2em 0 .62em}
+.essay>p,.essay>h2,.with>div{max-width:var(--text)}
+.essay p{text-wrap:pretty}
+.essay>p+p,.with p+p,.with+p,p+.with{margin-top:.95em}.with+.with{margin-top:.95em}
+.essay>.wide+p{margin-top:0}
+
+footer{margin-top:clamp(64px,8vw,112px);padding-top:26px;border-top:1.5px solid var(--ink);font:400 19px/1.45 var(--sans);font-variant-numeric:lining-nums}
+footer p{max-width:33em}footer p+p{margin-top:.6em;font-size:22px}
+
+/* The figures */
+figure{font-family:var(--sans);font-variant-numeric:lining-nums}
+figcaption{font:400 17px/1.36 var(--sans);color:var(--soft);margin-top:16px;max-width:38em;text-wrap:pretty}
+figcaption .sign{display:inline-block;vertical-align:-1.5px}
+.side{max-width:460px;margin-block:26px 34px}
+.wide{container-type:inline-size;margin-block:46px 54px}
+@media(min-width:1160px){
+  .with{display:grid;grid-template-columns:var(--text) minmax(0,1fr);column-gap:64px;align-items:start}
+  .side{margin-block:9px 0;max-width:none}
+}
+.tree{position:relative;display:grid;isolation:isolate}
+.tree>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1}
+.box{position:relative;z-index:2;background:var(--wash);border-radius:3px;padding:11px 13px 13px 34px}
+.box>.sign{position:absolute;left:12px;top:15px}
+.st{display:block;font:500 17.5px/1.22 var(--serif);text-wrap:pretty}
+.box small{display:block;font:500 15px/1.25 var(--sans);color:var(--soft);margin-top:6px}
+.big .st{font-size:20px;line-height:1.18}.big>.sign{top:17px}
+.huge .st{font-size:27px;line-height:1.1}.huge>.sign{top:20px}
+.box del{color:var(--soft);text-decoration-color:var(--rev);text-decoration-thickness:1.5px}.box ins{text-decoration:none;color:var(--rev);font-weight:700}
+.box.rev{background:var(--rev2)}
+.box.ask{background:var(--ask);color:#000}.box.ask>.sign{color:#3a3000}
+.none{border:1.5px solid var(--line);border-radius:3px;min-height:64px}
+.none p,.note{font:400 17px/1.32 var(--sans);color:var(--soft)}
+.none p{padding:13px 15px}
+.wire{fill:none;stroke:var(--wire);stroke-width:1.5;stroke-linejoin:round}.hd{fill:var(--wire)}
+.zig{stroke:var(--ink);stroke-width:3.6;stroke-linejoin:miter}
+.zig.gone{stroke:var(--rev);stroke-width:1.8;stroke-dasharray:2 5}
+
+/* The last figure, before any of it is filled in */
+.blank{display:block;width:100%;height:auto;overflow:visible;fill:none;stroke:var(--wire)}.blank *{vector-effect:non-scaling-stroke}
+
+/* A cloud, and the same folded to half the width: the aim goes between the two needs */
+[data-at=aim]{grid-area:aim}[data-at=choose]{grid-area:choose}[data-at=lasts]{grid-area:lasts}[data-at=set]{grid-area:set}[data-at=stop]{grid-area:stop}[data-at=promise]{grid-area:promise}
+.fold,.cloud{grid-template:"choose set" "aim promise" "lasts stop"/minmax(0,1fr) minmax(0,1.12fr);gap:52px 48px}
+.fold.upper{grid-template:"choose set"/minmax(0,1fr) minmax(0,1.12fr)}.fold.lower{grid-template:"lasts stop"/minmax(0,1fr) minmax(0,1.12fr)}
+#two-sides .fold{grid-template:"choose set" "lasts stop"/minmax(0,1fr) minmax(0,1.12fr);row-gap:24px}
+.fold .note{align-self:center;text-align:end}
+.fold .box{padding-right:10px}
+@media(max-width:399.98px){                     /* a small phone, or a page made larger */
+  .fold,.cloud{column-gap:26px!important}.fold .box,.cloud .box{padding:9px 7px 11px 27px}:is(.fold,.cloud) .box>.sign{left:8px}
+  :is(.fold,.cloud) .big .st{font-size:17px}:is(.fold,.cloud) .huge .st{font-size:21px}:is(.fold,.cloud) .big>.sign{top:13px}:is(.fold,.cloud) .huge>.sign{top:15px}
+}
+@container(min-width:820px){
+  .cloud{--bend:side;grid-template:". choose set" "aim . promise" ". lasts stop"/minmax(0,1fr) minmax(0,1.06fr) minmax(0,1.06fr);gap:64px 104px}
+  .cloud .big .st{font-size:23px}.cloud .big>.sign{top:19px}.cloud .big{padding:13px 16px 16px 36px}
+  .cloud .huge .st{font-size:31px}.cloud .huge>.sign{top:23px}.cloud .huge{padding:14px 18px 18px 38px}
+}
+
+/* What somebody wrote down in a year, and the goal it gathers around. In a narrow place the scraps are beside what they want. */
+.attract{--bend:trunk;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px 28px}
+.attract>*{align-self:start}.attract .box{align-self:stretch}
+[data-id=body],[data-id=friends],[data-id=ai]{--in:16px}
+.attract>.box{grid-column:1;margin-left:var(--in,32px)}.attract>.huge{grid-column:1/-1;margin:0}
+.attract>.scrap{grid-column:2}
+.attract>:is([data-id=body]){grid-row:2}.attract>:is([data-id=run],[data-id=shoes]){grid-row:3}.attract>:is([data-id=cook],[data-id=pizza]){grid-row:4}
+.attract>:is([data-id=friends]){grid-row:5}.attract>:is([data-id=hear],[data-id=nodded]){grid-row:6}.attract>:is([data-id=call],[data-id=n]){grid-row:7}
+.attract>:is([data-id=ai]){grid-row:8}.attract>:is([data-id=finish],[data-id=tabs]){grid-row:9}.attract>:is([data-id=differ],[data-id=worried]){grid-row:10}.attract>[data-id=curtains]{grid-row:11}
+.scrap{position:relative;z-index:2;background:var(--paper);border:1px solid var(--wire);padding:7px 11px 10px;transform:rotate(var(--r,-1.4deg))}
+.scrap small{display:block;font:400 14px/1.2 var(--sans);color:var(--soft);margin-bottom:3px}
+.scrap p{font:italic 400 17.5px/1.22 var(--serif)}
+.scrap b{display:block;width:fit-content;font:500 15px/1.25 var(--sans);background:var(--ask);color:#000;padding:1px 7px 2px;margin-top:8px}
+[data-id=pizza]{--r:1.1deg}[data-id=nodded]{--r:-.7deg}[data-id=n]{--r:1.8deg}[data-id=tabs]{--r:-1.9deg}[data-id=worried]{--r:.9deg}[data-id=curtains]{--r:2.6deg}
+@container(min-width:900px){
+  .attract{--bend:bus;grid-template-columns:repeat(7,minmax(0,1fr));gap:54px 14px}
+  .attract>.box,.attract>.huge{margin:0;grid-row:3;grid-column:auto}
+  .attract>.huge{grid-area:1/3/auto/span 2}
+  .attract>[data-id=body]{grid-area:2/1/auto/span 2}.attract>[data-id=friends]{grid-area:2/3/auto/span 2}.attract>[data-id=ai]{grid-area:2/5/auto/span 2}
+  .attract>.box:not(.big,.huge),.attract>.scrap{grid-column:var(--c)}.attract>.scrap{grid-row:4}
+  :is([data-id=run],[data-id=shoes]){--c:1}:is([data-id=cook],[data-id=pizza]){--c:2}:is([data-id=hear],[data-id=nodded]){--c:3}:is([data-id=call],[data-id=n]){--c:4}:is([data-id=finish],[data-id=tabs]){--c:5}:is([data-id=differ],[data-id=worried]){--c:6}[data-id=curtains]{--c:7}
+}
+
+/* A chain, and what hangs from it */
+.chain{position:relative;display:grid;gap:18px;padding:25px 0 0 88px}
+.chain .goal{margin:26px 0 0 -88px}
+.chain>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.ring{fill:none;stroke:var(--ink);stroke-width:8}.ring.thin{stroke-width:2}.halo{fill:none;stroke:var(--paper);stroke-width:14}.halo.thin{stroke-width:7}
+.weak{background:none;box-shadow:inset 0 0 0 2px var(--ink)}.weak small{color:var(--ink);font-weight:700}
+
+/* Complaints, and what they come from */
+.cause{--bend:trunk;gap:14px}
+.cause>.box{margin-left:30px}.cause>.big,.cause>[data-id=drawer]{margin-left:0}.cause>.big{margin-top:14px}.cause>[data-id=drawer]{margin-top:30px;justify-self:start}
+@container(min-width:820px){
+  .cause{--bend:bus;grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 20px}
+  .cause>.box{margin:0}.cause>.big{grid-column:2/span 2}.cause>[data-id=drawer]{grid-column:2/span 2;justify-self:center}
+  .cause>.big .st{font-size:23px}
+}
+
+/* Goals inside goals */
+.room{border:1.5px solid var(--ink);border-radius:5px;padding:14px 15px 15px}
+.room .room{margin-top:14px}
+.room .box{background:none;padding:0 0 0 26px}.room .box>.sign{left:1px;top:5px}
+.room>.note{padding-left:26px;margin-top:3px}
+
+/* Several goals, and what to do now. The frames are goals, what gets in the way of each is below it, and the steps are at the bottom. */
+.frame{border:1.5px solid var(--line);border-radius:5px;pointer-events:none}.frame.on{border-color:var(--ink)}
+.title{display:flex;gap:9px;padding:11px 12px 5px}.title .sign{margin-top:4px}.title .st{font-size:19px;line-height:1.18}
+.title[data-id=thrive]{padding:13px 12px 11px}.title[data-id=thrive] .st{font-size:27px;line-height:1.1}.title[data-id=thrive] .sign{margin-top:9px}
+.wants{padding:3px 12px 12px}
+.want{display:flex;gap:9px;padding:4px 0}.want .sign{margin-top:4px}.want .st{font-size:17px}
+.crown :is(.title,.want):not(.on){color:var(--soft)}
+.crown .on>.sign{color:var(--ink)}.want.on>.sign circle{fill:var(--want)}
+.step{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:9px;width:100%;height:100%;background:var(--wash);border-radius:3px;padding:10px 12px 12px 31px}
+.step>.sign{position:absolute;left:10px;top:13px}.step .st{font-size:16.5px}
+.step:hover{background:var(--deep)}.step.on,.step.on:hover{background:var(--ink);color:var(--paper)}.crown .step.on>.sign{color:inherit}
+.meter{display:flex;gap:6px;margin-left:-20px}.meter b{display:flex;gap:2px}.meter i{width:8px;height:8px;border:1px solid var(--wire)}.meter .on{background:var(--want);border-color:var(--want)}
+.notso{position:relative;display:block;width:fit-content;font:500 15px/1.2 var(--sans);color:var(--soft);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;margin-top:6px}
+.notso::after{content:"";position:absolute;inset:-7px -12px}.notso:hover{color:var(--ink)}
+.box.ask .notso{color:#000;font-weight:700}
+.crown .pale{stroke:var(--line)}.crown .hd.pale{fill:var(--line);stroke:none}
+.crown .lit{stroke:var(--ink);stroke-width:2.6}.crown .hd.lit{fill:var(--ink);stroke:none}
+.result small{display:block;font:500 18px/1.3 var(--sans);color:var(--soft)}
+.result .do{font:500 clamp(34px,4.9vw,60px)/1.02 var(--serif);letter-spacing:-.015em;text-wrap:balance;margin:2px 0 10px}
+.result .tells{font:400 18px/1.4 var(--sans)}
+
+@container(max-width:899.98px){
+  .crown{grid-template:auto auto auto auto 10px auto auto auto 10px auto auto auto 8px auto auto auto 10px 10px 30px auto 24px auto 26px auto/22px 10px minmax(0,1fr) 10px 10px}
+  .frame[data-goal=thrive]{grid-area:1/1/19/-1}.frame[data-goal=body]{grid-area:2/2/5/5}.frame[data-goal=friends]{grid-area:6/2/9/5}.frame[data-goal=ai]{grid-area:10/2/18/5}.frame[data-goal=risk]{grid-area:14/3/17/4}
+  .title,.wants,.crown>.box{grid-column:2/5}.title[data-id=thrive]{grid-area:1/1/2/-1}
+  .title[data-id=body]{grid-row:2}.wants[data-of=body]{grid-row:3}.crown>.box[data-in=body]{grid-row:4}
+  .title[data-id=friends]{grid-row:6}.wants[data-of=friends]{grid-row:7}.crown>.box[data-in=friends]{grid-row:8}
+  .title[data-id=ai]{grid-row:10}.wants[data-of=ai]{grid-row:11}.crown>.box[data-in=ai]{grid-row:12}
+  .title[data-id=risk]{grid-area:14/3}.wants[data-of=risk]{grid-area:15/3}.crown>.box[data-in=risk]{grid-area:16/3}
+  .crown>.box[data-in]{margin:0 10px 11px;padding-block:8px 10px}.crown>.box[data-in]>.sign{top:11px}.wants{padding-bottom:9px}
+  .crown>.box.big{grid-area:20/2/21/-1}
+  .steps{grid-area:22/2/23/-1;display:grid;gap:6px}.step{flex-direction:row;align-items:center;gap:12px;padding-block:8px 10px}.step>.sign{top:11px}.meter{margin:0;flex:none;gap:4px}.meter b{gap:1.5px}
+  .result{grid-area:24/1/25/-1}
+}
+@container(min-width:900px){
+  .crown{grid-template:auto auto auto 18px 50px auto 58px auto 60px auto 44px auto/18px minmax(0,1fr) 20px minmax(0,1.1fr) 20px minmax(0,1.34fr) 8px minmax(0,1.2fr) 12px 18px}
+  .frame[data-goal=thrive]{grid-area:1/1/5/-1}.frame[data-goal=body]{grid-area:2/2/4/3}.frame[data-goal=friends]{grid-area:2/4/4/5}.frame[data-goal=ai]{grid-area:2/6/4/10}.frame[data-goal=risk]{grid-area:2/8/4/9;margin:12px 0}
+  .title[data-id=thrive]{grid-area:1/1/2/-1;padding:16px 18px 14px}
+  .title[data-id=body]{grid-area:2/2}.title[data-id=friends]{grid-area:2/4}.title[data-id=ai]{grid-area:2/6}.title[data-id=risk]{grid-area:2/8;margin-top:12px}
+  .wants[data-of=body]{grid-area:3/2}.wants[data-of=friends]{grid-area:3/4}.wants[data-of=ai]{grid-area:3/6}.wants[data-of=risk]{grid-area:3/8}
+  .crown>.box{grid-row:6}.crown>.box[data-in=body]{grid-column:2;margin-left:28px}.crown>.box[data-in=friends]{grid-column:4;margin-left:28px}.crown>.box[data-in=ai]{grid-column:6;margin-right:28px}.crown>.box[data-in=risk]{grid-column:8;margin-right:28px}
+  .crown>.box.big{grid-area:8/1/9/-1;justify-self:center;max-width:38cqi}
+  .steps{grid-area:10/1/11/-1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+  .result{grid-area:12/1/13/-1;text-align:center}
+}
+
+/* Once, when the steps come into view: each shows how far it reaches, the one that reaches farthest is chosen, and from there the lines run up into every goal */
+.step,.want,.title,.frame,.box{transition:background-color .2s,color .2s,border-color .2s}
+@media(prefers-reduced-motion:no-preference){
+  .play .meter .on{animation:blank .4s .2s backwards}
+  .play .step.on{animation:plain .3s 1s backwards}
+  .play .lit{animation:show .15s backwards}.play .wire.lit,.again .wire.lit{stroke-dasharray:1;animation:run .45s linear backwards}
+  .play .wire.s0{animation-delay:1.2s}.play .hd.s0{animation-delay:1.6s}.play .wire.s1{animation-delay:1.65s}.play .hd.s1{animation-delay:2.05s}.play .wire.s2{animation-delay:2.1s;animation-duration:.3s}.play .hd.s2{animation-delay:2.35s}
+  .play .frame.on{animation:faint .3s 2.4s backwards}.play .want.on,.play .title.on{animation:dim .3s 2.4s backwards}.play .on>.sign{animation:dim .3s 2.4s backwards}.play .want.on circle{animation:hollow .3s 2.4s backwards}
+  .play .result{animation:show .7s 2.9s backwards}
+  .before *{animation-play-state:paused!important}
+  .again .wire.lit{animation-duration:.35s}.again .hd.lit{animation:show .1s .3s backwards}
+}
+@keyframes run{from{stroke-dashoffset:1}}
+@keyframes show{from{opacity:0}}
+@keyframes blank{from{background:none;border-color:var(--wire)}}
+@keyframes plain{from{background:var(--wash);color:var(--ink)}}
+@keyframes faint{from{border-color:var(--line)}}
+@keyframes dim{from{color:var(--soft)}}
+@keyframes hollow{from{fill:transparent}}
+</style>
+<article class="essay">
+<header>
+<h1>What to do with New Year’s resolutions in 2027</h1>
+<p>David Joseph<br><time datetime="2027-01-01">1 January 2027</time></p>
+</header>
+<div class="with">
+<div>
+<p>Believe it or not, we are entering a considerably more complex—and probably chaotic—landscape for making New Year’s resolutions. As if the preceding years weren’t enough, we now have to take seriously the prospect of an intelligence explosion that, if Yuval Noah Harari is right, will make 2027 the last somewhat normal year of our lifetimes.</p>
+<p>Respectable commentators in respectable publications now openly weigh whether AI could end human life as we know it. Under the circumstances, the annual ritual of setting personal goals might feel pointless. Or, depending on what you make of this moment, all the more imperative.</p>
+<p>I’m writing for the latter camp—for those whose sense of purpose rises to meet the scale of the threats and opportunities before us. That sense of purpose will also have to survive February, which is where the trouble starts.</p>
+</div>
+<figure id="empty" class="side">
+  <svg class="blank" viewBox="0 0 1160 752" aria-hidden="true"><rect x="0" y="0" width="1160" height="322" rx="4"/><rect x="18" y="60" width="229" height="244" rx="4"/><rect x="267" y="60" width="252" height="244" rx="4"/><rect x="540" y="60" width="602" height="244" rx="4"/><rect x="855" y="72" width="275" height="220" rx="4"/><rect x="46" y="372" width="201" height="91" rx="4"/><rect x="295" y="372" width="224" height="91" rx="4"/><rect x="540" y="372" width="279" height="91" rx="4"/><rect x="855" y="372" width="247" height="91" rx="4"/><rect x="375" y="521" width="410" height="72" rx="4"/><rect x="0" y="652" width="157" height="99" rx="4"/><rect x="167" y="652" width="157" height="99" rx="4"/><rect x="334" y="652" width="157" height="99" rx="4"/><rect x="502" y="652" width="157" height="99" rx="4"/><rect x="669" y="652" width="157" height="99" rx="4"/><rect x="836" y="652" width="157" height="99" rx="4"/><rect x="1003" y="652" width="157" height="99" rx="4"/><circle cx="25" cy="32" r="6"/><circle cx="37" cy="82" r="6"/><circle cx="37" cy="151" r="6"/><circle cx="37" cy="179" r="6"/><circle cx="286" cy="82" r="6"/><circle cx="286" cy="151" r="6"/><circle cx="286" cy="179" r="6"/><circle cx="286" cy="208" r="6"/><circle cx="559" cy="82" r="6"/><circle cx="559" cy="151" r="6"/><circle cx="559" cy="179" r="6"/><circle cx="559" cy="208" r="6"/><circle cx="559" cy="257" r="6"/><circle cx="874" cy="94" r="6"/><circle cx="874" cy="151" r="6"/><circle cx="874" cy="179" r="6"/></svg>
+  <figcaption>The first of January. Nothing has been filled in yet.</figcaption>
+</figure>
+</div>
+<h2>Why resolutions fail</h2>
+<p>If you’re the type to resolve, once a year, to change your life, you may hear snide remarks from those who’ve given up on the ritual. The change we want usually lies upstream, and for some of us, the older we get, the less inclined we are to swim.</p>
+<div class="with">
+<div>
+<p>Nobody with a fresh set of resolutions wants to hear jaded curmudgeons shitting on their dreams. But what if the curmudgeons have a point? Maybe they’re not just self-righteously lazy and self-satisfied. Maybe they’re expressing hard-won wisdom that you’re bound to come by once enough of your own resolutions have failed.</p>
+<p>They also have company. A sizeable group of experts who are neither lazy nor self-satisfied agree that resolutions, and goals as they are typically authored, are not helpful. <i>Systems over goals</i> is their mantra. Thinkers like James Clear make the point that it’s our environments, and the habits they promote, that most determine our conduct. So engineer an environment for yourself that accords with who you want to be.</p>
+</div>
+<figure id="two-sides" class="side">
+  <div class="tree fold" data-links="">
+    <i class="none" data-at="choose"></i><div class="box big" data-id="set" data-at="set"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Set goals</p></div>
+    <i class="none" data-at="lasts"></i><div class="box big" data-id="stop" data-at="stop"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Stop setting goals, and work on our surroundings</p></div>
+  </div>
+  <figcaption>Two pieces of advice. The empty places are for what each of them is good for.</figcaption>
+</figure>
+</div>
+<p>This perspective contains something important, and something congruent with the human psyche, as the story of Odysseus and the sirens shows us. Odysseus did not resolve to resist their song. He had himself tied to the mast. But must we give up aiming because most of our shots miss the mark? Or might there be a different way of learning from feedback?</p>
+<h2>The evaporating cloud</h2>
+<div class="with">
+<div>
+<p>Let’s look more closely at the two sides of this conflict. On the one hand, we’d like some say in who we become. The habits and circumstances that made us who we are will go on shaping us whether or not we have something else in mind, and these days they have help from parties with designs of their own on our attention. To set a goal is to register an objection: we mean to go somewhere in particular.</p>
+</div>
+<figure id="one-hand" class="side">
+  <div class="tree fold upper" data-links="set>choose"><div class="box big" data-id="choose" data-at="choose"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">We choose where we’re going</p></div><div class="box big" data-id="set" data-at="set"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Set goals</p></div></div>
+  <figcaption>A ring <svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg> is something we want, a wedge <svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg> something we do. To choose where we’re going, it seems, we have to set goals.</figcaption>
+</figure>
+</div>
+<div class="with">
+<div>
+<p>On the other hand, we’d like whatever we change to stay changed, and wanting it, as most of us have had occasion to learn, isn’t enough. What we do on a Tuesday in February owes a great deal more to our surroundings than to anything we promised ourselves on the first of January, and every promise we break makes the next one harder to believe. So stop making them, say the advocates of systems, and work on the surroundings instead.</p>
+</div>
+<figure id="other-hand" class="side">
+  <div class="tree fold lower" data-links="stop>lasts"><div class="box big" data-id="lasts" data-at="lasts"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">What we change stays changed</p></div><div class="box big" data-id="stop" data-at="stop"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Stop setting goals, and work on our surroundings</p></div></div>
+  <figcaption>And to make a change stay, it seems, we have to stop setting them.</figcaption>
+</figure>
+</div>
+<p>Set goals, or stop setting them: put like that, all we can do is pick a side. But the Theory of Constraints, a school of thought founded by the physicist Eliyahu Goldratt, has a tool for conflicts of this kind. It’s called the evaporating cloud, after a scene in Richard Bach’s novel <i>Illusions</i> in which clouds are made to vanish by thought alone. Its premise is that when sensible people demand opposite things, each demand is usually there to protect something both sides need. So we write down what both sides want, what each is protecting and what each demands, and ask of every link why it has to be so. Somewhere among the answers there tends to be an assumption nobody has examined, and without it the conflict disappears.</p>
+<p>Here, what both sides want is to change our lives on purpose. The advocates of goals are protecting the purpose: if we never choose a direction, whatever becomes of us can hardly be called our doing. The advocates of systems are protecting the change: if it doesn’t last, our purpose was only a wish.</p>
+<figure id="cloud" class="wide">
+  <div class="tree cloud" data-links="choose>aim lasts>aim set>choose stop>lasts set~stop:promise">
+    <div class="box huge" data-id="aim" data-at="aim"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">We change our lives on purpose</p></div><div class="box big" data-id="choose" data-at="choose"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">We choose where we’re going</p></div><div class="box big" data-id="lasts" data-at="lasts"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">What we change stays changed</p></div><div class="box big" data-id="set" data-at="set"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Set goals</p></div><div class="box big" data-id="stop" data-at="stop"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Stop setting goals, and work on our surroundings</p></div>
+    <div class="none" data-at="promise"><p>The two clash, but only if …</p></div>
+  </div>
+  <figcaption>To change our lives on purpose we need both of these, so it seems we have to do both of these. We can’t. One place is still empty.</figcaption>
+</figure>
+<p>We need both, and so did Odysseus. He asked for the ropes because he knew what his resolve would be worth once he could hear the sirens. But the mast was on a ship, and the ship was bound for Ithaca. Without the ropes he’d never have made it past the island; without Ithaca he’d have had no reason to want to.</p>
+<div class="with">
+<div>
+<p>So why would making a change last require us to stop setting goals? That our surroundings govern our conduct is a good reason to work on our surroundings, but it’s no reason to stop aiming. The real case against aiming is what missing does to us, and that rests on an assumption so familiar that I was able to slip it in a few paragraphs ago without, I suspect, anyone objecting: I called a resolution a promise.</p>
+<p>That is how resolutions are typically authored. On the first of January, knowing what we know on the first of January, we give our word about the rest of the year, and after that we can only keep it or break it. To reconsider is to weaken, to fall short is to fail, and anyone who has failed often enough would be wise to stop giving their word. If that’s what a goal is, then the curmudgeons do have a point.</p>
+</div>
+<figure id="assumption" class="side">
+  <div class="tree fold" data-links="set~stop:promise">
+    <div class="box big" data-id="set" data-at="set"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Set goals</p></div><div class="box big ask" data-id="promise" data-at="promise"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><p class="st">A goal is a promise</p></div><div class="box big" data-id="stop" data-at="stop"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Stop setting goals, and work on our surroundings</p></div>
+    <p class="note" data-at="aim">The two clash, but only if</p>
+  </div>
+  <figcaption>Now it’s filled. A bar <svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg> is something in the way, and yellow marks what’s in question.</figcaption>
+</figure>
+</div>
+<p>But nothing obliges us to author them that way. A goal can also be a conjecture: here is where I’d like to be, and here, as far as I can tell today, is what would get me there. When a conjecture turns out to be wrong, nobody has been let down, and we’ve learned something: that the routine never suited us, or that the house is full of sirens, or that we didn’t want the thing as much as we thought. James Clear leaves goals the job of pointing the way and trusts the rest to systems. A good system, presumably, will raise a flag when something is off. But off by what measure? An archer whose arrow lands low and to the left knows how to correct the next shot only because there was a target.</p>
+<figure id="evaporated" class="wide">
+  <div class="tree cloud" data-links="choose>aim lasts>aim set>choose stop>lasts set~stop:promise/gone">
+    <div class="box huge" data-id="aim" data-at="aim"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">We change our lives on purpose</p></div><div class="box big" data-id="choose" data-at="choose"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">We choose where we’re going</p></div><div class="box big" data-id="lasts" data-at="lasts"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">What we change stays changed</p></div><div class="box big" data-id="set" data-at="set"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Set goals</p></div>
+    <div class="box big rev fact" data-id="promise" data-at="promise"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2h10v10H2z" fill="currentColor" stroke="none"/></svg><p class="st">A goal is a <del>promise</del> <ins>conjecture</ins></p></div>
+    <div class="box big rev" data-id="stop" data-at="stop"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st"><del>Stop setting goals, and work</del> <ins>Work</ins> on our surroundings</p></div>
+  </div>
+  <figcaption>The same cloud, with one word changed, and what follows from it. Purple marks what’s different. Nothing that either side needed has been given up.</figcaption>
+</figure>
+<p>This also settles, for me, whether goals are pointless in a year like this one or all the more imperative. If they’re promises, I can hardly think of a worse year to make them, since none of us knows what we’d be promising. If they’re conjectures, then the less we can foresee, the more we depend on finding out quickly where we’re wrong. And since there’s no shortage of forces that would happily choose a direction for us, we had better have one of our own.</p>
+<p>None of this lets us off easily. A goal we’re free to revise is also one we’re free to wriggle out of, and an archer who paints the target around wherever the arrow landed will learn nothing from it. So there is still something to commit to: saying in advance what we expect to happen, and why, and then looking honestly at what does. That much we can promise on the first of January, whatever the year turns out to be.</p>
+<h2>Goals that attract</h2>
+<p>A goal held this way is a learning instrument: a technology, of sorts, for making progress mean something, so that we can say whether we’re making it. That brings it closer to goals as the Theory of Constraints conceives of them. In management, where the theory has been behind successful turnarounds for at least four decades, you write the goal down first, and then you ask what would have to be true for you to reach it.</p>
+<p>Suppose the goal is simply to thrive. That sounds too vague to be of any use, and by itself it is. But ask what it would take, and answers begin to arrive: a body that keeps up with you, friendships that go both ways, some idea of what to make of the world, AI included. Ask the same of each answer, and before long you have something like a tree, with one vague goal at the top and, further down, things particular enough to do something about.</p>
+<p>This is where the goal begins to attract. The desire to change doesn’t express itself only on the first of January. It leaves traces all year long, in todo lists, in journal entries, in browser tabs we can’t bring ourselves to close. Taken one at a time they’re a nuisance, and taken together they’re a reproach. But each of them wants something, and once there is a goal that has said what it needs, most of them turn out to have a place in it, and take it up like iron filings near a magnet. The few that don’t are instructive, too: either the goal has left something out, or we can let them go.</p>
+<figure id="attract" class="wide">
+  <div class="tree attract" data-links="body>thrive friends>thrive ai>thrive run>body cook>body hear>friends call>friends finish>ai differ>ai shoes>run pizza>cook nodded>hear n>call tabs>finish worried>differ">
+    <div class="box huge" data-id="thrive" data-at="thrive"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><p class="st">I thrive</p></div>
+    <div class="box big" data-id="body" data-at="body"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><p class="st">My body keeps up with me</p></div><div class="box big" data-id="friends" data-at="friends"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><p class="st">I’m the friend I’d like to have</p></div><div class="box big" data-id="ai" data-at="ai"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><p class="st">I make sense of AI</p></div>
+    <div class="box" data-id="run" data-at="run"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I run twice a week</p></div><div class="box" data-id="cook" data-at="cook"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I cook more than I order in</p></div><div class="box" data-id="hear" data-at="hear"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I hear people out</p></div><div class="box" data-id="call" data-at="call"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I call before it’s been too long</p></div><div class="box" data-id="finish" data-at="finish"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I finish what I start reading</p></div><div class="box" data-id="differ" data-at="differ"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I talk it over with people who see it differently</p></div>
+    <div class="scrap todo" data-id="shoes"><small>To do</small><p>New running shoes</p></div>
+    <div class="scrap" data-id="pizza"><small>Journal</small><p>Pizza again.</p></div>
+    <div class="scrap" data-id="nodded"><small>Journal</small><p>I nodded. I have no idea what she said.</p></div>
+    <div class="scrap todo" data-id="n"><small>To do</small><p>Call N. back!!</p></div>
+    <div class="scrap web" data-id="tabs"><small>Browser</small><p>41 open tabs</p></div>
+    <div class="scrap" data-id="worried"><small>Journal</small><p>Why isn’t S. worried?</p></div>
+    <div class="scrap todo lost" data-id="curtains"><small>To do</small><p>New curtains</p><b>No place for it so far</b></div>
+  </div>
+  <figcaption>The person in this figure and the ones after it is made up. What they wrote down in the course of a year is on the slips of paper. A ring with a dot <svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg> is a goal. Read from the top: to have this, I need this.</figcaption>
+</figure>
+<p>What attracts me about this is the thought that I can have my cake and eat it too. I can aim for the things I want, honoring rather than shunning my desire to change and the multitudinous ways it expresses itself. And I can also forget about these things, and trust the wisdom of a well-designed system. With such a system, I wouldn’t have to second-guess where it is taking me, or whether what is truly important to me is part of it, because I could look.</p>
+<h2>Leverage</h2>
+<div class="with">
+<div>
+<p>Having your cake and eating it too is, of course, impossible. To many who have tried and failed to change, so is changing. And yet it does happen. A lucky, anecdotal few get the change they want: they set impossible goals, and they may even exceed their own expectations. We hear tell of some leverage they found. Frustratingly, their leverage, what worked for them, is not our leverage, what would work for us.</p>
+<p>Leverage is the thing you could do that would actually help you more than anything else. Typically, it’s also something you can’t see. (If you could see it, you wouldn’t feel stuck.) But goals that attract have a special property, and it comes with the feedback: they make leverage discoverable. A goal that has gathered up everything it needs can be held against how things actually went, and then it begins to show where the trouble is.</p>
+<p>Think of your goal as hanging by a chain whose links are the various factors necessary for success. All of them have to hold, and the chain is only as strong as the weakest. That one is where the leverage is, the one and only link you can improve to improve the whole. Put your effort into any of the others, and the chain will break exactly where it broke last year.</p>
+</div>
+<figure id="chain" class="side">
+  <div class="chain">
+    <div class="box" data-id="trust" data-at="trust"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I know which sources to trust</p><small>Last year: two newsletters</small></div><div class="box weak" data-id="finish" data-at="finish"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I finish what I start reading</p><small>Last year: nothing</small></div><div class="box" data-id="differ" data-at="differ"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I talk it over with people who see it differently</p><small>Last year: a reading group</small></div><div class="box" data-id="allow" data-at="allow"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">I know what I’d let it do for me, and what I wouldn’t</p><small>Last year: a list of rules</small></div>
+    <div class="box big goal" data-id="ai" data-at="ai"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><p class="st">I make sense of AI</p></div>
+  </div>
+  <figcaption>What the goal hangs by, and what was done about each link last year.</figcaption>
+</figure>
+</div>
+<h2>Back to the beginning</h2>
+<p>But how do we find it? Is leverage a needle in a haystack, one we’d be better off not looking for, while the stories of those who found theirs send the rest of us off on a mindless search? The Theory of Constraints turns the search into a science, and the image of the chain breaking at its weakest link, the <i>constraint</i>, is already a clue. If we’re honest with ourselves, we don’t really look for our weakest link. We wear ourselves out trying to improve every link, or at least the ones most visible.</p>
+<p>A more promising place to look is our complaints, of which there is rarely a shortage. Write them down, ask of each what brings it about, ask the same of the answer, and they have a way of running together. What looked like four problems, deserving of four resolutions, may turn out to have one cause.</p>
+<figure id="cause" class="wide">
+  <div class="tree cause" data-links="unread>january unread>forget unread>thread unread>last drawer>unread">
+    <div class="box" data-id="january" data-at="january"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><p class="st">Every January I start running again</p><small>2023: I resolve to run more</small></div><div class="box" data-id="forget" data-at="forget"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><p class="st">I forget to call back</p><small>2024: I resolve to be a better friend</small></div><div class="box" data-id="thread" data-at="thread"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><p class="st">I lose the thread of anything long</p><small>2025: I resolve to read more books</small></div><div class="box" data-id="last" data-at="last"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><p class="st">I believe whatever I read last</p><small>2026: I resolve to think for myself</small></div>
+    <div class="box big" data-id="unread" data-at="unread"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><p class="st">Whatever I write down, I never look at again</p></div>
+    <div class="box" data-id="drawer" data-at="drawer"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2h10v10H2z" fill="currentColor" stroke="none"/></svg><p class="st">The notebook lives in a drawer</p></div>
+  </div>
+  <figcaption>Four complaints, and the resolution that each of them got. Read from the bottom, where a square <svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2h10v10H2z" fill="currentColor" stroke="none"/></svg> is a fact: this leads to this.</figcaption>
+</figure>
+<p>Not everyone can become a systems scientist, however. Are the rest of us doomed to wasted effort? I don’t think so. As brilliant and original as the Theory of Constraints is, it is also rather systematic, almost algorithmic: given inputs that accurately represent the domain you’d like to improve, it works like a charm. If you faithfully hand over your goals, obstacles, actions and so on to a capable Theory of Constraints consultant, chances are they can help you make progress. Nor does the discipline have a monopoly on leverage. Cyberneticians, brief therapists, and capable, empathetic change makers applying no particular methodology have also had much success in finding it. What they all depend on is the inputs. Somebody has to give a faithful account of how things are, and where your life is concerned, there is only one candidate.</p>
+<p>So we’re back at the beginning, with the todo lists and the journal entries, with last year’s resolution and the reason it didn’t last. None of it has to be tidied up first. It has to be true, and it has to be written down. Sorting it, seeing what belongs where and what leads to what, used to take a consultant, and AI can now do a fair amount of it. What matters to us, and whether any of it is so, remains for us to say.</p>
+<h2>Putting it all together</h2>
+<p>So far I’ve written as though each of us had one goal. We have many, and having many things to achieve often means that we achieve few of them. If we had a solution to that (the Theory of Constraints would call it an <i>injection</i>), we might feel better equipped to deal with this moment.</p>
+<div class="with">
+<div>
+<p>It would begin with one overarching goal, representative of our values: something that truly stands for our ultimate concern. The others are contained by this one, because they’re necessitated by it. If your goal is to thrive, for instance, then a goal within it might be to make sense of AI, and a goal within that might be to understand the existential risk it represents. The reasoning is simple. If there’s a fire in your house, none of your other goals matter: you must put it out. Then you get your house in order, to prevent future fires. Then you worry about everything else.</p>
+</div>
+<figure id="nested" class="side">
+  <div class="nested">
+    <div class="room"><div class="box big" data-id="thrive" data-at="thrive"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><p class="st">I thrive</p></div><p class="note">Then you worry about everything else</p>
+      <div class="room"><div class="box big" data-id="ai" data-at="ai"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><p class="st">I make sense of AI</p></div><p class="note">Then you get your house in order</p>
+        <div class="room"><div class="box big" data-id="risk" data-at="risk"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><p class="st">I understand the existential risk it represents</p></div><p class="note">First you put out the fire</p></div>
+      </div>
+    </div>
+  </div>
+  <figcaption>A goal is drawn inside the one it’s needed for.</figcaption>
+</figure>
+</div>
+<div class="with">
+<div>
+<p>Facing this new year with courage, with wisdom and with acceptance means making sense of AI, and possibly even coming to terms with a force that could change what it means to be human. With this great potential for tragedy comes great hope: the hope that our values, our vision and our goals could be in line. For that we’d have to resolve a conflict that has been lying underneath this essay all along, the one between AI and human agency. Either we let AI tell us what to do, or we decide for ourselves and do without its help. But by now we know what to ask of a choice like that. It assumes that to take advice is to take it on faith. If we could follow the reasoning from a piece of advice to what we care about, and object to any step of it, we could have the help and still call our lives our own doing.</p>
+</div>
+<figure id="agency" class="side">
+  <div class="tree fold" data-links="help>both ours>both obey>help alone>ours obey~alone:faith/gone">
+    <div class="box" data-id="help" data-at="choose"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">We get help with what we can’t see</p></div><div class="box" data-id="both" data-at="aim"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">We thrive in a world with AI</p></div><div class="box" data-id="ours" data-at="lasts"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><p class="st">Our lives are our own doing</p></div>
+    <div class="box rev" data-id="obey" data-at="set"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Let AI tell us what <del>to do</del> <ins>it would do, and why</ins></p></div>
+    <div class="box rev fact" data-id="faith" data-at="promise"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2h10v10H2z" fill="currentColor" stroke="none"/></svg><p class="st">Taking advice means <del>taking it on faith</del> <ins>checking its reasons</ins></p></div>
+    <div class="box rev" data-id="alone" data-at="stop"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><p class="st">Decide for ourselves<del>, without it</del></p></div>
+  </div>
+  <figcaption>One more cloud, as it evaporates.</figcaption>
+</figure>
+</div>
+<p>Now imagine being able to balance all of these goals: to feel, somehow, that the impossibly complicated task of sorting out what is worthy of your attention won’t, itself, demand a staggering attentional effort. People who think about AI like to ask one another for their p(doom), the probability that all of this ends in catastrophe. What I’m after I call p(thrive), and it’s less a number than a system: one for taking what we care about, in all its messy completeness (or lack thereof), and determining, simply but traceably, where the leverage lies.</p>
+<figure id="now" class="wide">
+  <div class="tree crown"><i class="frame on" data-goal="thrive"></i><i class="frame on" data-goal="body"></i><i class="frame on" data-goal="friends"></i><i class="frame on" data-goal="ai"></i><i class="frame on" data-goal="risk"></i><p class="title on" data-id="thrive"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><span class="st">I thrive</span></p><p class="title on" data-id="body"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><span class="st">My body keeps up with me</span></p><ul class="wants" data-of="body"><li class="want on" data-id="run"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I run twice a week</span></li><li class="want" data-id="cook"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I cook more than I order in</span></li></ul><div class="box on" data-id="january" data-in="body"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><span class="st">Every January I start running again</span></div><p class="title on" data-id="friends"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><span class="st">I’m the friend I’d like to have</span></p><ul class="wants" data-of="friends"><li class="want" data-id="hear"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I hear people out</span></li><li class="want on" data-id="call"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I call before it’s been too long</span></li><li class="want" data-id="ahead"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">We have something to look forward to</span></li></ul><div class="box on" data-id="forget" data-in="friends"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><span class="st">I forget to call back</span></div><p class="title on" data-id="ai"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><span class="st">I make sense of AI</span></p><ul class="wants" data-of="ai"><li class="want" data-id="trust"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I know which sources to trust</span></li><li class="want on" data-id="finish"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I finish what I start reading</span></li><li class="want" data-id="differ"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I talk it over with people who see it differently</span></li><li class="want" data-id="allow"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I know what I’d let it do for me, and what I wouldn’t</span></li></ul><div class="box on" data-id="thread" data-in="ai"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><span class="st">I lose the thread of anything long</span></div><p class="title on" data-id="risk"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.9" stroke-width="1.7"/><circle cx="7" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg><span class="st">I understand the existential risk it represents</span></p><ul class="wants" data-of="risk"><li class="want on" data-id="say"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I can say what I believe, and why</span></li><li class="want on" data-id="mind"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/></svg><span class="st">I know what would change my mind</span></li></ul><div class="box on" data-id="last" data-in="risk"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><span class="st">I believe whatever I read last</span></div><div class="box big on" data-id="unread"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12" stroke-width="4.4"/></svg><span class="st">Whatever I write down, I never look at again</span></div><ul class="steps"><li><button type="button" class="step" data-id="race" aria-pressed="false"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><span class="st">Sign up for a race in May</span><span class="meter" aria-hidden="true"><b><i class=on data-want="run"></i><i data-want="cook"></i></b><b><i data-want="hear"></i><i data-want="call"></i><i data-want="ahead"></i></b><b><i data-want="trust"></i><i data-want="finish"></i><i data-want="differ"></i><i data-want="allow"></i></b><b><i data-want="say"></i><i data-want="mind"></i></b></span></button></li><li><button type="button" class="step" data-id="dinner" aria-pressed="false"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><span class="st">Have friends over on Sunday and cook</span><span class="meter" aria-hidden="true"><b><i data-want="run"></i><i class=on data-want="cook"></i></b><b><i data-want="hear"></i><i data-want="call"></i><i class=on data-want="ahead"></i></b><b><i data-want="trust"></i><i data-want="finish"></i><i data-want="differ"></i><i data-want="allow"></i></b><b><i data-want="say"></i><i data-want="mind"></i></b></span></button></li><li><button type="button" class="step" data-id="back" aria-pressed="false"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><span class="st">Call N. back</span><span class="meter" aria-hidden="true"><b><i data-want="run"></i><i data-want="cook"></i></b><b><i data-want="hear"></i><i class=on data-want="call"></i><i data-want="ahead"></i></b><b><i data-want="trust"></i><i data-want="finish"></i><i data-want="differ"></i><i data-want="allow"></i></b><b><i data-want="say"></i><i data-want="mind"></i></b></span></button></li><li><button type="button" class="step on" data-id="tie" aria-pressed="true"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><span class="st">Tie the notebook to the coffee maker</span><span class="meter" aria-hidden="true"><b><i class=on data-want="run"></i><i data-want="cook"></i></b><b><i data-want="hear"></i><i class=on data-want="call"></i><i data-want="ahead"></i></b><b><i data-want="trust"></i><i class=on data-want="finish"></i><i data-want="differ"></i><i data-want="allow"></i></b><b><i class=on data-want="say"></i><i class=on data-want="mind"></i></b></span></button></li><li><button type="button" class="step" data-id="book" aria-pressed="false"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><span class="st">Buy another book on AI</span><span class="meter" aria-hidden="true"><b><i data-want="run"></i><i data-want="cook"></i></b><b><i data-want="hear"></i><i data-want="call"></i><i data-want="ahead"></i></b><b><i data-want="trust"></i><i data-want="finish"></i><i data-want="differ"></i><i data-want="allow"></i></b><b><i data-want="say"></i><i data-want="mind"></i></b></span></button></li><li><button type="button" class="step" data-id="letter" aria-pressed="false"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><span class="st">Let AI write one letter for me</span><span class="meter" aria-hidden="true"><b><i data-want="run"></i><i data-want="cook"></i></b><b><i data-want="hear"></i><i data-want="call"></i><i data-want="ahead"></i></b><b><i data-want="trust"></i><i data-want="finish"></i><i data-want="differ"></i><i class=on data-want="allow"></i></b><b><i data-want="say"></i><i data-want="mind"></i></b></span></button></li><li><button type="button" class="step" data-id="lunch" aria-pressed="false"><svg class="sign" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.6 1.2 12.8 7 2.6 12.8z" fill="currentColor" stroke="none"/></svg><span class="st">Ask someone who disagrees with me to lunch</span><span class="meter" aria-hidden="true"><b><i data-want="run"></i><i data-want="cook"></i></b><b><i data-want="hear"></i><i data-want="call"></i><i data-want="ahead"></i></b><b><i data-want="trust"></i><i data-want="finish"></i><i class=on data-want="differ"></i><i data-want="allow"></i></b><b><i class=on data-want="say"></i><i class=on data-want="mind"></i></b></span></button></li></ul><div class="result" aria-live="polite"><small>Now</small><p class="do">Tie the notebook to the coffee maker</p><p class="tells">It would help with five of these eleven things, in all five goals. Look again on Tuesday 16 February.</p></div><script type="application/json">{"links": {"tie": ["unread"], "unread": ["january", "forget", "thread", "last"], "january": ["run"], "forget": ["call"], "thread": ["finish"], "last": ["say", "mind"], "race": ["run"], "dinner": ["cook", "ahead"], "back": ["call"], "letter": ["allow"], "lunch": ["differ", "say", "mind"]}, "goals": {"thrive": {}, "body": {"in": "thrive", "wants": ["run", "cook"], "way": "january"}, "friends": {"in": "thrive", "wants": ["hear", "call", "ahead"], "way": "forget"}, "ai": {"in": "thrive", "wants": ["trust", "finish", "differ", "allow"], "way": "thread"}, "risk": {"in": "ai", "wants": ["say", "mind"], "way": "last"}}, "cause": "unread", "steps": ["race", "dinner", "back", "tie", "book", "letter", "lunch"], "nothing": {"book": "I’d lose the thread of it, as I did of the others."}, "again": "Look again on Tuesday 16 February.", "number": ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]}</script></div>
+  <figcaption>Eleven things that one person wants, in five goals, and seven things they could do next. The small squares stand for the eleven things, and green marks the ones that a step would help with.</figcaption>
+</figure>
+<p>It may look like an anticlimax. A whole life goes in, with the possible end of the species somewhere in the middle of it, and what comes out is a notebook, tied to the coffee maker. But you can follow the line from there to every goal on the page, and you can see each of the places where it might turn out to be wrong. It isn’t a promise. It’s a conjecture, and by some Tuesday in February it will have taught us something either way.</p>
+<p>Odysseus, for his part, had a war behind him, a kingdom ahead of him, and gods on both sides of the question. What he needed, when it came to it, was a length of rope.</p>
+</article>
+</template>
+<script>
+/* The lines of the figures, worked out from where their boxes ended up, and what a reader can do with the last one.
+   In data-links a>b is an arrow, and a~b:c is a clash between a and b, with c between them.
+   root is what the essay is in. What comes back is a function that stops it. */
+const illustrate = root => {
+const $$ = (q, r) => [...r.querySelectorAll(q)];
+const round = (pts, r = 8) => { let p = `M${pts[0]}`; for (let i = 1; i < pts.length - 1; i++) { const [a, b, c] = [pts[i - 1], pts[i], pts[i + 1]], cut = (u, w) => { const n = Math.hypot(w[0] - u[0], w[1] - u[1]) || 1, m = Math.min(r, n / 2); return [u[0] + (w[0] - u[0]) * m / n, u[1] + (w[1] - u[1]) * m / n]; }; p += `L${cut(b, a)}Q${b} ${cut(b, c)}`; } return p + `L${pts.at(-1)}`; };
+const barb = ([x0, y0], [x, y]) => { const n = Math.hypot(x - x0, y - y0) || 1, u = (x - x0) / n, w = (y - y0) / n; return `M${x} ${y}L${x - u * 10 - w * 4.6} ${y - w * 10 + u * 4.6}L${x - u * 10 + w * 4.6} ${y - w * 10 - u * 4.6}z`; };
+const places = tree => { const o = tree.getBoundingClientRect(); return Object.fromEntries($$('[data-id],[data-at]', tree).map(b => { const w = b.offsetWidth, h = b.offsetHeight, r = b.getBoundingClientRect(), l = r.left - o.left + (r.width - w) / 2, t = r.top - o.top + (r.height - h) / 2; return [b.dataset.id || b.dataset.at, { l, t, r: l + w, b: t + h, x: l + w / 2, y: t + h / 2, w }]; })); };
+
+/* From one box to another: straight if it can be, and otherwise around a corner. */
+function way(a, b, bend) {
+  const up = a.t > b.t, top = Math.max(a.t, b.t), low = Math.min(a.b, b.b), l = Math.max(a.l, b.l) + 12, r = Math.min(a.r, b.r) - 12;
+  if (low - top > 10) { const y = (top + low) / 2; return a.x < b.x ? [[a.r, y], [b.l, y]] : [[a.l, y], [b.r, y]]; }
+  if (bend === 'trunk' && Math.abs(a.l - b.l) > 8) { const root = a.l < b.l ? a : b, x = root.l + 8, edge = up === (root === a) ? root.t : root.b; return root === a ? [[x, edge], [x, b.y], [b.l, b.y]] : [[a.l, a.y], [x, a.y], [x, edge]]; }
+  if (l <= r && bend !== 'bus') { const x = Math.min(r, Math.max(l, a.w < b.w ? a.x : b.x)); return [[x, up ? a.t : a.b], [x, up ? b.b : b.t]]; }
+  if (bend === 'side') return [[a.x < b.x ? a.r : a.l, a.y], [b.x, a.y], [b.x, up ? b.b : b.t]];
+  const y = up ? b.b + 26 : b.t - 26;
+  return Math.abs(a.x - b.x) < 3 ? [[a.x, up ? a.t : a.b], [a.x, up ? b.b : b.t]] : [[a.x, up ? a.t : a.b], [a.x, y], [b.x, y], [b.x, up ? b.b : b.t]];
+}
+const arrow = (pts, also = '') => `<path class="wire${also}" pathLength="1" d="${round(pts)}"/><path class="hd${also}" d="${barb(pts.at(-2), pts.at(-1))}"/>`;
+const bolt = (x, y0, y1, also = '') => { const h = y1 - y0; return `<path class="wire zig${also}" d="M${x + 5} ${y0}L${x - 11} ${y0 + h * .58}L${x + 11} ${y0 + h * .42}L${x - 5} ${y1}"/>`; };
+
+const sheet = tree => tree.querySelector(':scope>svg') || tree.appendChild(document.createElementNS('http://www.w3.org/2000/svg', 'svg'));
+function lines(tree) {
+  const R = places(tree), bend = getComputedStyle(tree).getPropertyValue('--bend').trim();
+  sheet(tree).innerHTML = (tree.dataset.links || '').split(' ').filter(Boolean).map(x => {
+    const [, a, how, b, c, tone] = x.match(/^([\w-]+)([>~])([\w-]+)(?::([\w-]+))?(?:\/(\w+))?$/), also = tone ? ' ' + tone : '';
+    return how === '>' ? arrow(way(R[a], R[b], bend), also) : bolt(R[a].x, R[a].b + 7, R[c].t - 7, also) + bolt(R[a].x, R[c].b + 7, R[b].t - 7, also);
+  }).join('');
+}
+
+/* A chain: a link beside each box, one through the next, and the goal hanging from the last. */
+function links(chain) {
+  const R = places(chain), boxes = $$('.box', chain), goal = R[boxes.pop().dataset.id], x = 20, w = 44, all = boxes.map(b => ({ ...R[b.dataset.id], thin: b.classList.contains('weak') ? ' thin' : '' })).map(b => ({ y0: b.t - 20, y1: b.b + 20, thin: b.thin }));
+  const ring = ({ y0, y1 }) => `M${x} ${y0 + w / 2}a${w / 2} ${w / 2} 0 0 1 ${w} 0V${y1 - w / 2}a${w / 2} ${w / 2} 0 0 1 ${-w} 0z`, both = (halo, thin, d = halo) => `<path class="halo${thin}" d="${halo}"/><path class="ring${thin}" d="${d}"/>`;
+  const over = ({ y1 }, more = 0) => `M${x} ${y1 - w / 2 - 14 - more}V${y1 - w / 2}a${w / 2} ${w / 2} 0 0 0 ${w / 2 - 3} ${w / 2 - .2}`;             // the left half of a link's foot goes over the next one, and the right half under it
+  sheet(chain).innerHTML = `<path class="ring" d="M${x - 14} ${all[0].y0 - 2}h${w + 28}"/>` + all.map((l, i) => both(ring(l), l.thin) + (i ? both(over(all[i - 1]), all[i - 1].thin, over(all[i - 1], 1)) : '')).join('') + `<path class="ring" d="M${x + w / 2} ${all.at(-1).y1 - 4}V${goal.t}"/>`;
+}
+/* Several goals, and what to do now: whatever helps most, by way of the links that nobody has denied. */
+function crown(el) {
+  const { links, goals, cause, steps, nothing, again, number } = JSON.parse(el.querySelector('script').textContent), denied = new Set();
+  const home = Object.fromEntries(Object.entries(goals).flatMap(([g, x]) => (x.wants || []).map(w => [w, g]))), around = g => [g, ...goals[g].in ? around(goals[g].in) : []];
+  const at = id => el.querySelector(`[data-id="${id}"]`), says = id => at(id).querySelector('.st').textContent, all = Object.keys(home).length;
+  const reach = s => { const found = [], ways = [], ahead = [s]; while (ahead.length) { const a = ahead.shift(); for (const b of links[a] || []) if (!denied.has(b)) { ways.push([a, b]); if (!found.includes(b)) { found.push(b); ahead.push(b); } } } return { ways, found, helped: found.filter(x => home[x]) }; };
+  const first = () => steps.reduce((a, b) => reach(b).helped.length > reach(a).helped.length ? b : a);
+  let picked = null;
+
+  function tells(s) {
+    const { helped } = reach(s), inside = new Set(helped.flatMap(w => around(home[w]))), n = Object.keys(goals).length;
+    if (!helped.length) return `It would help with none of these ${number[all]} things.${nothing[s] ? ' ' + nothing[s] : ''}`;
+    return `It would help with ${number[helped.length]} of these ${number[all]} things, ${inside.size === n ? `in all ${number[n]} goals` : `in ${number[inside.size]} of the ${number[n]} goals`}.${s === first() ? ' ' + again : ''}`;
+  }
+  function show() {
+    const now = first(), s = picked ?? now, { found, helped } = reach(s), lit = new Set([s, ...found, ...helped.flatMap(w => around(home[w]))]);
+    for (const x of $$('[data-id]', el)) x.classList.toggle('on', lit.has(x.dataset.id));
+    for (const x of $$('.frame', el)) x.classList.toggle('on', lit.has(x.dataset.goal));
+    for (const x of $$('.step', el)) { x.setAttribute('aria-pressed', x.dataset.id === s); const h = reach(x.dataset.id).helped; for (const i of $$('.meter i', x)) i.classList.toggle('on', h.includes(i.dataset.want)); }
+    for (const x of $$('.notso', el)) { const no = denied.has(x.parentNode.dataset.id); x.setAttribute('aria-pressed', no); x.parentNode.classList.toggle('ask', no); }
+    const [what, step, words] = el.querySelector('.result').children;
+    what.textContent = s === now ? 'Now' : 'You could also'; step.textContent = says(s); words.textContent = tells(s);
+    draw(s);
+  }
+  /* How far each step reaches, as lines up into the goals, in three stages: from the step, from the cause, and from what gets in the way.
+     If there's room, the other steps have theirs too, in grey. If there isn't, the lines go up along the left edge. */
+  function draw(s = picked ?? first()) {
+    const R = places(el), C = R[cause], wide = el.clientWidth >= 900, edge = 11, above = Math.max(...links[cause].map(x => R[x].b)) + 30;
+    const frame = g => { const f = el.querySelector(`.frame[data-goal=${g}]`); return { l: f.offsetLeft, b: f.offsetTop + f.offsetHeight }; };
+    const lane = g => { const T = R[g], W = R[goals[g].way]; return W.l - T.l > T.r - W.r ? T.l + 13 : T.r - 13; };      // past what gets in the way, on the side where there's room
+    const middle = g => { const w = el.querySelector(`.wants[data-of=${g}]`); return w.offsetTop + w.offsetHeight / 2; };
+    const runs = step => {
+      const out = [], into = {};
+      for (const [a, b] of reach(step).ways) {
+        const A = R[a], B = R[b];
+        if (home[b]) into[a + ' ' + home[b]] = [a, home[b]];                                    // one line to each goal, however many of its wants it helps with
+        else if (a === cause) out.push([1, wide ? [[C.x, C.t], [C.x, above], [B.x, above], [B.x, B.b]] : [[C.l, C.y - 7], [edge, C.y - 7], [edge, B.y], [B.l, B.y]]]);
+        else out.push([0, wide ? way(A, C, 'bus') : [[A.l, A.y], [edge, A.y], [edge, C.y + 7], [C.l, C.y + 7]]]);
+      }
+      for (const [a, g] of Object.values(into)) {
+        const A = R[a], G = frame(g), y = wide ? C.b + 30 : middle(g), x = lane(g);
+        if (a === step) out.push([0, wide ? [[A.x, A.t], [A.x, y], [x, y], [x, G.b]] : [[A.l, A.y], [edge, A.y], [edge, y], [G.l, y]]]);
+        else if (wide) out.push([2, [[A.x, A.t], [A.x, G.b]]]);
+      }
+      return out;
+    };
+    const others = wide ? steps.filter(x => x !== s).flatMap(runs) : [];
+    sheet(el).innerHTML = others.map(([, r]) => arrow(r, ' pale')).join('') + runs(s).map(([n, r]) => arrow(r, ' lit s' + n)).join('');
+  }
+  for (const id of [cause, ...links[cause]]) { const b = document.createElement('button'); b.type = 'button'; b.className = 'notso'; b.textContent = 'Not so'; b.setAttribute('aria-label', 'Not so: ' + says(id)); b.onclick = () => { denied.has(id) ? denied.delete(id) : denied.add(id); picked = null; change(); }; at(id).append(b); }
+  for (const b of $$('.step', el)) b.onclick = () => { picked = b.dataset.id === first() ? null : b.dataset.id; change(); };
+  el.closest('figure').querySelector('figcaption').append(' Choose another step to see how far it reaches. Or say \u201cNot so\u201d to anything that\u2019s in the way, and the figure counts again.');
+  show(); el.draw = draw;
+
+  /* The first time the steps come into view, the answer is worked out before the reader's eyes. */
+  let rest; const change = () => { el.classList.remove('before', 'play'); el.classList.add('again'); clearTimeout(rest); rest = setTimeout(() => el.classList.remove('again'), 700); show(); };
+  if (matchMedia('(prefers-reduced-motion:no-preference)').matches && 'IntersectionObserver' in window) {
+    el.classList.add('before', 'play');
+    const eye = new IntersectionObserver(seen => { if (seen.some(x => x.isIntersecting)) { eye.disconnect(); el.classList.remove('before'); rest = setTimeout(() => el.classList.remove('play'), 4200); } }, { threshold: .5 });
+    eye.observe(el.querySelector('.steps'));
+  }
+}
+
+for (const el of $$('.crown', root)) crown(el);
+const figures = $$('.tree,.chain', root), drawing = el => el.draw ? el.draw() : el.classList.contains('chain') ? links(el) : lines(el);
+const size = new ResizeObserver(all => all.forEach(x => drawing(x.target))), fonts = () => figures.forEach(drawing);      // a font that arrives late can move a box and leave the figure as large as it was
+figures.forEach(f => size.observe(f)); document.fonts.addEventListener('loadingdone', fonts);
+return () => { size.disconnect(); document.fonts.removeEventListener('loadingdone', fonts); };
+};
+
+/* In another site, the essay is an element of its own. Its look stays in there, and the site's look stays out. */
+customElements.define('illustrated-essay', class extends HTMLElement {
+  connectedCallback() {
+    if (this.shadowRoot) return;
+    this.attachShadow({ mode: 'open' }).append(document.getElementById('illustrated-essay').content.cloneNode(true));
+    this.stop = illustrate(this.shadowRoot);
+  }
+  disconnectedCallback() { this.stop(); }
+});
 </script>
 </body>
 </html>
